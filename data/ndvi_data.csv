@@ -1,0 +1,3651 @@
+date,district,ndvi,rainfall_mm,soil_moisture
+2022-01-01,Mashonaland East,0.791,158.0,0.63
+2022-01-02,Mashonaland East,0.811,110.4,0.42
+2022-01-03,Mashonaland East,0.803,142.3,0.33
+2022-01-04,Mashonaland East,0.804,109.2,0.63
+2022-01-05,Mashonaland East,0.8,153.2,0.5
+2022-01-06,Mashonaland East,0.892,106.7,0.3
+2022-01-07,Mashonaland East,0.826,189.2,0.59
+2022-01-08,Mashonaland East,0.715,69.7,0.64
+2022-01-09,Mashonaland East,0.795,142.1,0.29
+2022-01-10,Mashonaland East,0.794,95.2,0.69
+2022-01-11,Mashonaland East,0.885,178.6,0.71
+2022-01-12,Mashonaland East,0.9,50.8,0.62
+2022-01-13,Mashonaland East,0.805,114.4,0.33
+2022-01-14,Mashonaland East,0.712,93.3,0.79
+2022-01-15,Mashonaland East,0.825,94.1,0.28
+2022-01-16,Mashonaland East,0.684,60.5,0.36
+2022-01-17,Mashonaland East,0.825,154.7,0.36
+2022-01-18,Mashonaland East,0.872,77.1,0.77
+2022-01-19,Mashonaland East,0.758,122.8,0.68
+2022-01-20,Mashonaland East,0.878,133.0,0.61
+2022-01-21,Mashonaland East,0.783,162.4,0.65
+2022-01-22,Mashonaland East,0.826,117.8,0.22
+2022-01-23,Mashonaland East,0.768,124.7,0.39
+2022-01-24,Mashonaland East,0.73,120.9,0.53
+2022-01-25,Mashonaland East,0.791,99.6,0.45
+2022-01-26,Mashonaland East,0.774,161.1,0.66
+2022-01-27,Mashonaland East,0.762,179.9,0.54
+2022-01-28,Mashonaland East,0.791,102.0,0.22
+2022-01-29,Mashonaland East,0.756,159.3,0.31
+2022-01-30,Mashonaland East,0.833,194.2,0.55
+2022-01-31,Mashonaland East,0.777,158.2,0.62
+2022-02-01,Mashonaland East,0.795,125.2,0.42
+2022-02-02,Mashonaland East,0.766,169.6,0.33
+2022-02-03,Mashonaland East,0.735,83.8,0.78
+2022-02-04,Mashonaland East,0.831,155.8,0.49
+2022-02-05,Mashonaland East,0.827,53.3,0.59
+2022-02-06,Mashonaland East,0.81,181.5,0.57
+2022-02-07,Mashonaland East,0.79,126.4,0.59
+2022-02-08,Mashonaland East,0.859,78.8,0.43
+2022-02-09,Mashonaland East,0.768,177.6,0.2
+2022-02-10,Mashonaland East,0.828,84.2,0.64
+2022-02-11,Mashonaland East,0.733,80.0,0.77
+2022-02-12,Mashonaland East,0.721,105.8,0.35
+2022-02-13,Mashonaland East,0.727,113.5,0.28
+2022-02-14,Mashonaland East,0.856,116.4,0.3
+2022-02-15,Mashonaland East,0.662,76.0,0.35
+2022-02-16,Mashonaland East,0.798,178.5,0.65
+2022-02-17,Mashonaland East,0.878,97.6,0.7
+2022-02-18,Mashonaland East,0.86,106.6,0.24
+2022-02-19,Mashonaland East,0.806,174.2,0.67
+2022-02-20,Mashonaland East,0.746,58.2,0.51
+2022-02-21,Mashonaland East,0.881,103.5,0.61
+2022-02-22,Mashonaland East,0.87,72.8,0.47
+2022-02-23,Mashonaland East,0.868,166.5,0.24
+2022-02-24,Mashonaland East,0.703,71.2,0.59
+2022-02-25,Mashonaland East,0.847,195.8,0.56
+2022-02-26,Mashonaland East,0.818,153.7,0.5
+2022-02-27,Mashonaland East,0.812,96.7,0.42
+2022-02-28,Mashonaland East,0.77,132.7,0.74
+2022-03-01,Mashonaland East,0.835,141.7,0.7
+2022-03-02,Mashonaland East,0.744,111.3,0.37
+2022-03-03,Mashonaland East,0.75,108.6,0.48
+2022-03-04,Mashonaland East,0.816,112.1,0.35
+2022-03-05,Mashonaland East,0.775,55.5,0.52
+2022-03-06,Mashonaland East,0.771,126.1,0.2
+2022-03-07,Mashonaland East,0.817,69.6,0.34
+2022-03-08,Mashonaland East,0.739,156.2,0.64
+2022-03-09,Mashonaland East,0.77,102.4,0.37
+2022-03-10,Mashonaland East,0.79,150.0,0.74
+2022-03-11,Mashonaland East,0.834,111.3,0.62
+2022-03-12,Mashonaland East,0.771,188.4,0.63
+2022-03-13,Mashonaland East,0.808,66.5,0.44
+2022-03-14,Mashonaland East,0.705,56.5,0.61
+2022-03-15,Mashonaland East,0.785,131.2,0.65
+2022-03-16,Mashonaland East,0.78,71.1,0.74
+2022-03-17,Mashonaland East,0.851,96.7,0.65
+2022-03-18,Mashonaland East,0.725,81.7,0.4
+2022-03-19,Mashonaland East,0.854,59.6,0.39
+2022-03-20,Mashonaland East,0.842,147.2,0.21
+2022-03-21,Mashonaland East,0.794,103.3,0.43
+2022-03-22,Mashonaland East,0.83,185.0,0.3
+2022-03-23,Mashonaland East,0.9,141.2,0.6
+2022-03-24,Mashonaland East,0.788,146.5,0.26
+2022-03-25,Mashonaland East,0.889,143.3,0.39
+2022-03-26,Mashonaland East,0.786,83.2,0.59
+2022-03-27,Mashonaland East,0.836,97.5,0.5
+2022-03-28,Mashonaland East,0.879,168.1,0.53
+2022-03-29,Mashonaland East,0.777,198.6,0.6
+2022-03-30,Mashonaland East,0.806,182.2,0.54
+2022-03-31,Mashonaland East,0.803,104.4,0.64
+2022-04-01,Mashonaland East,0.47,32.2,0.76
+2022-04-02,Mashonaland East,0.519,35.5,0.42
+2022-04-03,Mashonaland East,0.536,44.8,0.43
+2022-04-04,Mashonaland East,0.421,48.3,0.74
+2022-04-05,Mashonaland East,0.526,39.7,0.44
+2022-04-06,Mashonaland East,0.439,23.1,0.59
+2022-04-07,Mashonaland East,0.519,18.7,0.52
+2022-04-08,Mashonaland East,0.445,29.6,0.73
+2022-04-09,Mashonaland East,0.474,13.5,0.35
+2022-04-10,Mashonaland East,0.547,3.2,0.69
+2022-04-11,Mashonaland East,0.586,14.6,0.47
+2022-04-12,Mashonaland East,0.453,0.9,0.75
+2022-04-13,Mashonaland East,0.496,7.9,0.43
+2022-04-14,Mashonaland East,0.471,13.6,0.64
+2022-04-15,Mashonaland East,0.511,9.6,0.73
+2022-04-16,Mashonaland East,0.493,35.8,0.67
+2022-04-17,Mashonaland East,0.497,5.4,0.39
+2022-04-18,Mashonaland East,0.479,9.1,0.26
+2022-04-19,Mashonaland East,0.511,0.3,0.66
+2022-04-20,Mashonaland East,0.515,24.3,0.72
+2022-04-21,Mashonaland East,0.484,35.2,0.7
+2022-04-22,Mashonaland East,0.577,12.5,0.53
+2022-04-23,Mashonaland East,0.491,10.0,0.62
+2022-04-24,Mashonaland East,0.528,43.0,0.44
+2022-04-25,Mashonaland East,0.48,31.4,0.68
+2022-04-26,Mashonaland East,0.437,4.6,0.42
+2022-04-27,Mashonaland East,0.475,27.3,0.75
+2022-04-28,Mashonaland East,0.507,42.5,0.44
+2022-04-29,Mashonaland East,0.506,32.3,0.69
+2022-04-30,Mashonaland East,0.536,34.6,0.42
+2022-05-01,Mashonaland East,0.579,6.6,0.28
+2022-05-02,Mashonaland East,0.499,45.8,0.79
+2022-05-03,Mashonaland East,0.483,35.4,0.24
+2022-05-04,Mashonaland East,0.455,37.6,0.76
+2022-05-05,Mashonaland East,0.487,5.2,0.62
+2022-05-06,Mashonaland East,0.459,20.9,0.47
+2022-05-07,Mashonaland East,0.46,8.9,0.44
+2022-05-08,Mashonaland East,0.524,4.6,0.43
+2022-05-09,Mashonaland East,0.51,11.4,0.65
+2022-05-10,Mashonaland East,0.48,38.2,0.76
+2022-05-11,Mashonaland East,0.555,32.8,0.8
+2022-05-12,Mashonaland East,0.469,20.9,0.71
+2022-05-13,Mashonaland East,0.634,22.9,0.47
+2022-05-14,Mashonaland East,0.364,19.5,0.73
+2022-05-15,Mashonaland East,0.479,20.7,0.36
+2022-05-16,Mashonaland East,0.475,37.9,0.39
+2022-05-17,Mashonaland East,0.488,43.6,0.56
+2022-05-18,Mashonaland East,0.575,10.8,0.77
+2022-05-19,Mashonaland East,0.506,25.6,0.43
+2022-05-20,Mashonaland East,0.414,26.5,0.79
+2022-05-21,Mashonaland East,0.56,46.0,0.5
+2022-05-22,Mashonaland East,0.474,34.1,0.79
+2022-05-23,Mashonaland East,0.477,7.6,0.54
+2022-05-24,Mashonaland East,0.429,13.3,0.68
+2022-05-25,Mashonaland East,0.42,27.4,0.54
+2022-05-26,Mashonaland East,0.495,9.0,0.74
+2022-05-27,Mashonaland East,0.512,36.6,0.41
+2022-05-28,Mashonaland East,0.489,38.6,0.45
+2022-05-29,Mashonaland East,0.47,29.0,0.52
+2022-05-30,Mashonaland East,0.43,16.6,0.42
+2022-05-31,Mashonaland East,0.495,19.1,0.52
+2022-06-01,Mashonaland East,0.509,7.6,0.55
+2022-06-02,Mashonaland East,0.549,6.4,0.36
+2022-06-03,Mashonaland East,0.529,49.1,0.2
+2022-06-04,Mashonaland East,0.557,7.7,0.26
+2022-06-05,Mashonaland East,0.394,46.3,0.51
+2022-06-06,Mashonaland East,0.514,11.2,0.29
+2022-06-07,Mashonaland East,0.459,49.7,0.67
+2022-06-08,Mashonaland East,0.427,2.0,0.74
+2022-06-09,Mashonaland East,0.476,37.7,0.46
+2022-06-10,Mashonaland East,0.558,31.3,0.58
+2022-06-11,Mashonaland East,0.491,36.7,0.45
+2022-06-12,Mashonaland East,0.512,45.1,0.68
+2022-06-13,Mashonaland East,0.483,13.7,0.78
+2022-06-14,Mashonaland East,0.448,36.1,0.54
+2022-06-15,Mashonaland East,0.405,18.2,0.26
+2022-06-16,Mashonaland East,0.584,0.3,0.27
+2022-06-17,Mashonaland East,0.463,9.6,0.29
+2022-06-18,Mashonaland East,0.521,44.5,0.5
+2022-06-19,Mashonaland East,0.526,7.7,0.67
+2022-06-20,Mashonaland East,0.479,43.3,0.28
+2022-06-21,Mashonaland East,0.521,48.2,0.49
+2022-06-22,Mashonaland East,0.468,48.8,0.42
+2022-06-23,Mashonaland East,0.435,33.0,0.26
+2022-06-24,Mashonaland East,0.495,47.2,0.35
+2022-06-25,Mashonaland East,0.42,2.9,0.62
+2022-06-26,Mashonaland East,0.553,37.1,0.29
+2022-06-27,Mashonaland East,0.604,49.1,0.45
+2022-06-28,Mashonaland East,0.495,14.9,0.39
+2022-06-29,Mashonaland East,0.528,28.5,0.65
+2022-06-30,Mashonaland East,0.437,41.9,0.56
+2022-07-01,Mashonaland East,0.574,32.0,0.53
+2022-07-02,Mashonaland East,0.463,42.4,0.23
+2022-07-03,Mashonaland East,0.476,22.3,0.23
+2022-07-04,Mashonaland East,0.51,37.0,0.63
+2022-07-05,Mashonaland East,0.514,35.1,0.49
+2022-07-06,Mashonaland East,0.51,19.7,0.24
+2022-07-07,Mashonaland East,0.541,4.4,0.51
+2022-07-08,Mashonaland East,0.518,43.0,0.23
+2022-07-09,Mashonaland East,0.499,7.5,0.32
+2022-07-10,Mashonaland East,0.533,32.1,0.41
+2022-07-11,Mashonaland East,0.525,32.3,0.26
+2022-07-12,Mashonaland East,0.481,44.8,0.66
+2022-07-13,Mashonaland East,0.494,38.4,0.57
+2022-07-14,Mashonaland East,0.465,42.1,0.44
+2022-07-15,Mashonaland East,0.608,4.3,0.33
+2022-07-16,Mashonaland East,0.441,10.8,0.61
+2022-07-17,Mashonaland East,0.406,37.6,0.39
+2022-07-18,Mashonaland East,0.401,32.6,0.64
+2022-07-19,Mashonaland East,0.573,35.8,0.78
+2022-07-20,Mashonaland East,0.441,36.3,0.73
+2022-07-21,Mashonaland East,0.486,0.3,0.21
+2022-07-22,Mashonaland East,0.433,5.5,0.68
+2022-07-23,Mashonaland East,0.49,40.0,0.21
+2022-07-24,Mashonaland East,0.528,0.9,0.22
+2022-07-25,Mashonaland East,0.442,27.6,0.22
+2022-07-26,Mashonaland East,0.563,19.0,0.32
+2022-07-27,Mashonaland East,0.519,7.6,0.41
+2022-07-28,Mashonaland East,0.51,37.3,0.68
+2022-07-29,Mashonaland East,0.474,26.7,0.29
+2022-07-30,Mashonaland East,0.461,30.5,0.3
+2022-07-31,Mashonaland East,0.509,30.4,0.23
+2022-08-01,Mashonaland East,0.5,26.0,0.38
+2022-08-02,Mashonaland East,0.573,9.9,0.38
+2022-08-03,Mashonaland East,0.421,43.1,0.72
+2022-08-04,Mashonaland East,0.516,18.2,0.21
+2022-08-05,Mashonaland East,0.53,24.7,0.73
+2022-08-06,Mashonaland East,0.479,35.9,0.5
+2022-08-07,Mashonaland East,0.436,10.1,0.26
+2022-08-08,Mashonaland East,0.529,35.4,0.39
+2022-08-09,Mashonaland East,0.505,41.4,0.73
+2022-08-10,Mashonaland East,0.571,30.4,0.3
+2022-08-11,Mashonaland East,0.586,44.1,0.45
+2022-08-12,Mashonaland East,0.519,45.8,0.32
+2022-08-13,Mashonaland East,0.453,43.3,0.27
+2022-08-14,Mashonaland East,0.492,13.8,0.31
+2022-08-15,Mashonaland East,0.553,7.8,0.31
+2022-08-16,Mashonaland East,0.337,15.5,0.6
+2022-08-17,Mashonaland East,0.485,26.8,0.26
+2022-08-18,Mashonaland East,0.537,22.6,0.57
+2022-08-19,Mashonaland East,0.572,26.2,0.28
+2022-08-20,Mashonaland East,0.535,20.5,0.78
+2022-08-21,Mashonaland East,0.44,22.9,0.2
+2022-08-22,Mashonaland East,0.452,5.9,0.46
+2022-08-23,Mashonaland East,0.43,43.3,0.76
+2022-08-24,Mashonaland East,0.561,19.8,0.37
+2022-08-25,Mashonaland East,0.527,13.8,0.46
+2022-08-26,Mashonaland East,0.494,32.1,0.21
+2022-08-27,Mashonaland East,0.431,16.5,0.64
+2022-08-28,Mashonaland East,0.516,3.4,0.23
+2022-08-29,Mashonaland East,0.523,47.5,0.77
+2022-08-30,Mashonaland East,0.502,24.3,0.45
+2022-08-31,Mashonaland East,0.562,18.8,0.78
+2022-09-01,Mashonaland East,0.502,42.7,0.32
+2022-09-02,Mashonaland East,0.478,17.0,0.44
+2022-09-03,Mashonaland East,0.493,31.0,0.57
+2022-09-04,Mashonaland East,0.521,39.2,0.71
+2022-09-05,Mashonaland East,0.438,45.5,0.54
+2022-09-06,Mashonaland East,0.514,27.4,0.64
+2022-09-07,Mashonaland East,0.48,28.9,0.77
+2022-09-08,Mashonaland East,0.538,45.0,0.67
+2022-09-09,Mashonaland East,0.456,49.0,0.75
+2022-09-10,Mashonaland East,0.424,36.3,0.41
+2022-09-11,Mashonaland East,0.467,16.0,0.28
+2022-09-12,Mashonaland East,0.487,28.1,0.72
+2022-09-13,Mashonaland East,0.432,24.7,0.53
+2022-09-14,Mashonaland East,0.486,0.1,0.25
+2022-09-15,Mashonaland East,0.503,47.0,0.23
+2022-09-16,Mashonaland East,0.543,1.9,0.37
+2022-09-17,Mashonaland East,0.468,31.3,0.34
+2022-09-18,Mashonaland East,0.492,32.0,0.31
+2022-09-19,Mashonaland East,0.491,25.8,0.68
+2022-09-20,Mashonaland East,0.472,16.1,0.72
+2022-09-21,Mashonaland East,0.584,39.9,0.48
+2022-09-22,Mashonaland East,0.388,39.0,0.33
+2022-09-23,Mashonaland East,0.448,13.0,0.6
+2022-09-24,Mashonaland East,0.572,15.4,0.71
+2022-09-25,Mashonaland East,0.549,43.0,0.52
+2022-09-26,Mashonaland East,0.616,34.8,0.73
+2022-09-27,Mashonaland East,0.567,29.8,0.51
+2022-09-28,Mashonaland East,0.47,28.4,0.35
+2022-09-29,Mashonaland East,0.373,25.8,0.41
+2022-09-30,Mashonaland East,0.46,2.7,0.51
+2022-10-01,Mashonaland East,0.465,44.8,0.48
+2022-10-02,Mashonaland East,0.501,18.4,0.75
+2022-10-03,Mashonaland East,0.505,1.3,0.64
+2022-10-04,Mashonaland East,0.496,6.1,0.5
+2022-10-05,Mashonaland East,0.477,35.2,0.26
+2022-10-06,Mashonaland East,0.566,15.1,0.66
+2022-10-07,Mashonaland East,0.402,38.3,0.47
+2022-10-08,Mashonaland East,0.47,42.1,0.38
+2022-10-09,Mashonaland East,0.486,33.0,0.2
+2022-10-10,Mashonaland East,0.5,16.7,0.5
+2022-10-11,Mashonaland East,0.567,3.8,0.51
+2022-10-12,Mashonaland East,0.43,35.9,0.3
+2022-10-13,Mashonaland East,0.425,32.0,0.72
+2022-10-14,Mashonaland East,0.575,28.1,0.39
+2022-10-15,Mashonaland East,0.582,6.7,0.44
+2022-10-16,Mashonaland East,0.49,27.4,0.67
+2022-10-17,Mashonaland East,0.475,48.2,0.54
+2022-10-18,Mashonaland East,0.52,19.7,0.39
+2022-10-19,Mashonaland East,0.462,12.0,0.61
+2022-10-20,Mashonaland East,0.559,48.0,0.6
+2022-10-21,Mashonaland East,0.449,7.1,0.36
+2022-10-22,Mashonaland East,0.548,38.8,0.69
+2022-10-23,Mashonaland East,0.459,38.9,0.41
+2022-10-24,Mashonaland East,0.566,46.9,0.53
+2022-10-25,Mashonaland East,0.429,26.1,0.68
+2022-10-26,Mashonaland East,0.461,13.5,0.79
+2022-10-27,Mashonaland East,0.497,27.5,0.61
+2022-10-28,Mashonaland East,0.47,32.2,0.55
+2022-10-29,Mashonaland East,0.509,17.6,0.69
+2022-10-30,Mashonaland East,0.518,12.7,0.7
+2022-10-31,Mashonaland East,0.519,47.7,0.39
+2022-11-01,Mashonaland East,0.85,117.3,0.55
+2022-11-02,Mashonaland East,0.696,78.6,0.69
+2022-11-03,Mashonaland East,0.76,165.6,0.54
+2022-11-04,Mashonaland East,0.885,109.6,0.74
+2022-11-05,Mashonaland East,0.819,184.2,0.61
+2022-11-06,Mashonaland East,0.769,135.6,0.48
+2022-11-07,Mashonaland East,0.664,152.2,0.51
+2022-11-08,Mashonaland East,0.875,187.0,0.67
+2022-11-09,Mashonaland East,0.9,175.8,0.79
+2022-11-10,Mashonaland East,0.732,134.5,0.78
+2022-11-11,Mashonaland East,0.767,91.9,0.21
+2022-11-12,Mashonaland East,0.711,122.0,0.53
+2022-11-13,Mashonaland East,0.707,79.4,0.68
+2022-11-14,Mashonaland East,0.825,145.5,0.5
+2022-11-15,Mashonaland East,0.828,158.3,0.48
+2022-11-16,Mashonaland East,0.817,141.3,0.5
+2022-11-17,Mashonaland East,0.767,159.5,0.2
+2022-11-18,Mashonaland East,0.9,91.9,0.68
+2022-11-19,Mashonaland East,0.777,73.4,0.78
+2022-11-20,Mashonaland East,0.811,130.6,0.31
+2022-11-21,Mashonaland East,0.775,123.0,0.29
+2022-11-22,Mashonaland East,0.892,138.9,0.31
+2022-11-23,Mashonaland East,0.78,191.0,0.25
+2022-11-24,Mashonaland East,0.799,125.7,0.6
+2022-11-25,Mashonaland East,0.847,88.2,0.49
+2022-11-26,Mashonaland East,0.811,183.5,0.33
+2022-11-27,Mashonaland East,0.82,72.5,0.76
+2022-11-28,Mashonaland East,0.892,95.2,0.37
+2022-11-29,Mashonaland East,0.718,166.1,0.58
+2022-11-30,Mashonaland East,0.79,143.6,0.27
+2022-12-01,Mashonaland East,0.775,53.2,0.77
+2022-12-02,Mashonaland East,0.807,139.3,0.7
+2022-12-03,Mashonaland East,0.807,134.2,0.42
+2022-12-04,Mashonaland East,0.877,111.0,0.45
+2022-12-05,Mashonaland East,0.763,173.3,0.27
+2022-12-06,Mashonaland East,0.739,112.3,0.33
+2022-12-07,Mashonaland East,0.744,68.3,0.71
+2022-12-08,Mashonaland East,0.759,120.0,0.45
+2022-12-09,Mashonaland East,0.798,88.6,0.54
+2022-12-10,Mashonaland East,0.806,117.5,0.46
+2022-12-11,Mashonaland East,0.742,141.5,0.45
+2022-12-12,Mashonaland East,0.877,84.8,0.43
+2022-12-13,Mashonaland East,0.789,93.1,0.44
+2022-12-14,Mashonaland East,0.79,92.8,0.48
+2022-12-15,Mashonaland East,0.682,131.2,0.67
+2022-12-16,Mashonaland East,0.838,138.0,0.68
+2022-12-17,Mashonaland East,0.827,71.4,0.65
+2022-12-18,Mashonaland East,0.807,59.2,0.45
+2022-12-19,Mashonaland East,0.882,133.2,0.28
+2022-12-20,Mashonaland East,0.858,72.6,0.58
+2022-12-21,Mashonaland East,0.824,59.6,0.79
+2022-12-22,Mashonaland East,0.844,197.8,0.25
+2022-12-23,Mashonaland East,0.864,51.8,0.39
+2022-12-24,Mashonaland East,0.851,124.5,0.38
+2022-12-25,Mashonaland East,0.835,94.0,0.64
+2022-12-26,Mashonaland East,0.774,143.3,0.22
+2022-12-27,Mashonaland East,0.777,105.1,0.22
+2022-12-28,Mashonaland East,0.738,144.4,0.38
+2022-12-29,Mashonaland East,0.801,120.1,0.57
+2022-12-30,Mashonaland East,0.817,94.4,0.32
+2022-12-31,Mashonaland East,0.795,96.5,0.42
+2023-01-01,Mashonaland East,0.806,66.3,0.27
+2023-01-02,Mashonaland East,0.736,172.2,0.74
+2023-01-03,Mashonaland East,0.783,174.6,0.64
+2023-01-04,Mashonaland East,0.771,78.1,0.74
+2023-01-05,Mashonaland East,0.68,103.9,0.38
+2023-01-06,Mashonaland East,0.85,141.4,0.51
+2023-01-07,Mashonaland East,0.858,187.2,0.21
+2023-01-08,Mashonaland East,0.749,98.0,0.73
+2023-01-09,Mashonaland East,0.827,136.9,0.33
+2023-01-10,Mashonaland East,0.82,192.7,0.48
+2023-01-11,Mashonaland East,0.88,167.8,0.77
+2023-01-12,Mashonaland East,0.758,169.9,0.26
+2023-01-13,Mashonaland East,0.794,98.5,0.62
+2023-01-14,Mashonaland East,0.833,69.5,0.24
+2023-01-15,Mashonaland East,0.755,92.5,0.28
+2023-01-16,Mashonaland East,0.76,172.6,0.21
+2023-01-17,Mashonaland East,0.866,99.4,0.69
+2023-01-18,Mashonaland East,0.77,101.8,0.66
+2023-01-19,Mashonaland East,0.801,95.8,0.21
+2023-01-20,Mashonaland East,0.823,120.6,0.33
+2023-01-21,Mashonaland East,0.776,169.5,0.72
+2023-01-22,Mashonaland East,0.877,129.9,0.23
+2023-01-23,Mashonaland East,0.72,158.1,0.37
+2023-01-24,Mashonaland East,0.741,173.0,0.67
+2023-01-25,Mashonaland East,0.806,139.2,0.63
+2023-01-26,Mashonaland East,0.755,130.1,0.51
+2023-01-27,Mashonaland East,0.831,157.8,0.51
+2023-01-28,Mashonaland East,0.792,154.4,0.36
+2023-01-29,Mashonaland East,0.833,198.8,0.64
+2023-01-30,Mashonaland East,0.888,136.1,0.79
+2023-01-31,Mashonaland East,0.813,79.6,0.53
+2023-02-01,Mashonaland East,0.793,177.6,0.35
+2023-02-02,Mashonaland East,0.845,108.8,0.45
+2023-02-03,Mashonaland East,0.718,65.8,0.7
+2023-02-04,Mashonaland East,0.812,89.9,0.67
+2023-02-05,Mashonaland East,0.82,57.2,0.45
+2023-02-06,Mashonaland East,0.84,102.8,0.58
+2023-02-07,Mashonaland East,0.899,114.8,0.69
+2023-02-08,Mashonaland East,0.841,109.3,0.64
+2023-02-09,Mashonaland East,0.809,90.3,0.2
+2023-02-10,Mashonaland East,0.778,94.5,0.66
+2023-02-11,Mashonaland East,0.84,106.3,0.23
+2023-02-12,Mashonaland East,0.778,98.8,0.63
+2023-02-13,Mashonaland East,0.756,65.0,0.25
+2023-02-14,Mashonaland East,0.781,113.8,0.44
+2023-02-15,Mashonaland East,0.764,118.4,0.22
+2023-02-16,Mashonaland East,0.829,137.3,0.67
+2023-02-17,Mashonaland East,0.781,187.8,0.26
+2023-02-18,Mashonaland East,0.747,69.6,0.7
+2023-02-19,Mashonaland East,0.807,143.9,0.71
+2023-02-20,Mashonaland East,0.751,168.0,0.22
+2023-02-21,Mashonaland East,0.849,130.7,0.49
+2023-02-22,Mashonaland East,0.791,180.4,0.63
+2023-02-23,Mashonaland East,0.698,86.9,0.22
+2023-02-24,Mashonaland East,0.818,146.2,0.72
+2023-02-25,Mashonaland East,0.733,115.0,0.74
+2023-02-26,Mashonaland East,0.791,156.8,0.75
+2023-02-27,Mashonaland East,0.793,100.2,0.46
+2023-02-28,Mashonaland East,0.7,65.5,0.31
+2023-03-01,Mashonaland East,0.856,180.2,0.22
+2023-03-02,Mashonaland East,0.82,122.8,0.78
+2023-03-03,Mashonaland East,0.764,75.2,0.68
+2023-03-04,Mashonaland East,0.717,88.2,0.76
+2023-03-05,Mashonaland East,0.756,58.4,0.42
+2023-03-06,Mashonaland East,0.87,186.0,0.57
+2023-03-07,Mashonaland East,0.774,111.9,0.39
+2023-03-08,Mashonaland East,0.764,101.2,0.35
+2023-03-09,Mashonaland East,0.829,97.5,0.36
+2023-03-10,Mashonaland East,0.722,88.2,0.39
+2023-03-11,Mashonaland East,0.817,87.0,0.28
+2023-03-12,Mashonaland East,0.707,89.6,0.46
+2023-03-13,Mashonaland East,0.736,157.0,0.67
+2023-03-14,Mashonaland East,0.832,83.3,0.5
+2023-03-15,Mashonaland East,0.833,111.5,0.59
+2023-03-16,Mashonaland East,0.758,69.1,0.58
+2023-03-17,Mashonaland East,0.863,57.6,0.8
+2023-03-18,Mashonaland East,0.811,78.6,0.63
+2023-03-19,Mashonaland East,0.68,140.0,0.59
+2023-03-20,Mashonaland East,0.774,171.8,0.7
+2023-03-21,Mashonaland East,0.791,138.2,0.68
+2023-03-22,Mashonaland East,0.776,125.3,0.67
+2023-03-23,Mashonaland East,0.844,158.4,0.25
+2023-03-24,Mashonaland East,0.735,136.9,0.44
+2023-03-25,Mashonaland East,0.768,65.2,0.32
+2023-03-26,Mashonaland East,0.785,129.4,0.74
+2023-03-27,Mashonaland East,0.832,50.8,0.39
+2023-03-28,Mashonaland East,0.828,80.0,0.24
+2023-03-29,Mashonaland East,0.799,76.2,0.25
+2023-03-30,Mashonaland East,0.648,62.0,0.71
+2023-03-31,Mashonaland East,0.783,185.6,0.32
+2023-04-01,Mashonaland East,0.495,17.7,0.69
+2023-04-02,Mashonaland East,0.506,8.8,0.4
+2023-04-03,Mashonaland East,0.51,29.2,0.27
+2023-04-04,Mashonaland East,0.441,40.6,0.25
+2023-04-05,Mashonaland East,0.462,21.4,0.71
+2023-04-06,Mashonaland East,0.483,40.9,0.32
+2023-04-07,Mashonaland East,0.471,31.5,0.69
+2023-04-08,Mashonaland East,0.551,17.8,0.7
+2023-04-09,Mashonaland East,0.5,48.0,0.42
+2023-04-10,Mashonaland East,0.508,37.0,0.66
+2023-04-11,Mashonaland East,0.443,2.6,0.42
+2023-04-12,Mashonaland East,0.414,19.7,0.54
+2023-04-13,Mashonaland East,0.471,47.6,0.58
+2023-04-14,Mashonaland East,0.406,27.2,0.39
+2023-04-15,Mashonaland East,0.521,33.7,0.39
+2023-04-16,Mashonaland East,0.46,22.1,0.6
+2023-04-17,Mashonaland East,0.414,44.0,0.53
+2023-04-18,Mashonaland East,0.461,32.1,0.66
+2023-04-19,Mashonaland East,0.461,41.3,0.55
+2023-04-20,Mashonaland East,0.495,5.9,0.47
+2023-04-21,Mashonaland East,0.506,1.5,0.33
+2023-04-22,Mashonaland East,0.553,8.9,0.45
+2023-04-23,Mashonaland East,0.561,45.3,0.29
+2023-04-24,Mashonaland East,0.435,41.8,0.6
+2023-04-25,Mashonaland East,0.52,17.0,0.46
+2023-04-26,Mashonaland East,0.484,46.9,0.41
+2023-04-27,Mashonaland East,0.46,43.2,0.42
+2023-04-28,Mashonaland East,0.543,35.3,0.43
+2023-04-29,Mashonaland East,0.495,46.1,0.8
+2023-04-30,Mashonaland East,0.446,43.1,0.75
+2023-05-01,Mashonaland East,0.455,44.0,0.53
+2023-05-02,Mashonaland East,0.421,0.8,0.45
+2023-05-03,Mashonaland East,0.547,14.5,0.25
+2023-05-04,Mashonaland East,0.501,42.7,0.24
+2023-05-05,Mashonaland East,0.439,49.4,0.73
+2023-05-06,Mashonaland East,0.53,30.1,0.37
+2023-05-07,Mashonaland East,0.456,21.7,0.33
+2023-05-08,Mashonaland East,0.604,35.7,0.74
+2023-05-09,Mashonaland East,0.461,1.9,0.76
+2023-05-10,Mashonaland East,0.414,39.9,0.57
+2023-05-11,Mashonaland East,0.444,47.2,0.51
+2023-05-12,Mashonaland East,0.46,42.2,0.6
+2023-05-13,Mashonaland East,0.487,46.0,0.28
+2023-05-14,Mashonaland East,0.405,48.9,0.53
+2023-05-15,Mashonaland East,0.522,25.7,0.4
+2023-05-16,Mashonaland East,0.487,10.3,0.64
+2023-05-17,Mashonaland East,0.533,23.1,0.6
+2023-05-18,Mashonaland East,0.568,0.8,0.31
+2023-05-19,Mashonaland East,0.581,5.5,0.62
+2023-05-20,Mashonaland East,0.444,20.9,0.49
+2023-05-21,Mashonaland East,0.509,13.6,0.3
+2023-05-22,Mashonaland East,0.508,10.7,0.78
+2023-05-23,Mashonaland East,0.559,23.3,0.58
+2023-05-24,Mashonaland East,0.468,37.6,0.76
+2023-05-25,Mashonaland East,0.491,28.3,0.47
+2023-05-26,Mashonaland East,0.566,11.8,0.51
+2023-05-27,Mashonaland East,0.46,13.3,0.67
+2023-05-28,Mashonaland East,0.435,49.2,0.57
+2023-05-29,Mashonaland East,0.396,41.9,0.34
+2023-05-30,Mashonaland East,0.537,39.7,0.28
+2023-05-31,Mashonaland East,0.5,36.5,0.36
+2023-06-01,Mashonaland East,0.507,45.9,0.29
+2023-06-02,Mashonaland East,0.502,8.4,0.2
+2023-06-03,Mashonaland East,0.567,39.2,0.57
+2023-06-04,Mashonaland East,0.548,7.3,0.67
+2023-06-05,Mashonaland East,0.511,46.0,0.59
+2023-06-06,Mashonaland East,0.521,36.6,0.59
+2023-06-07,Mashonaland East,0.463,47.7,0.37
+2023-06-08,Mashonaland East,0.555,7.1,0.51
+2023-06-09,Mashonaland East,0.443,31.6,0.25
+2023-06-10,Mashonaland East,0.55,46.1,0.31
+2023-06-11,Mashonaland East,0.519,20.1,0.36
+2023-06-12,Mashonaland East,0.418,11.2,0.64
+2023-06-13,Mashonaland East,0.459,22.3,0.55
+2023-06-14,Mashonaland East,0.476,21.6,0.27
+2023-06-15,Mashonaland East,0.487,33.2,0.6
+2023-06-16,Mashonaland East,0.46,48.2,0.32
+2023-06-17,Mashonaland East,0.539,10.4,0.69
+2023-06-18,Mashonaland East,0.547,38.7,0.49
+2023-06-19,Mashonaland East,0.528,37.7,0.61
+2023-06-20,Mashonaland East,0.514,31.8,0.71
+2023-06-21,Mashonaland East,0.474,20.3,0.55
+2023-06-22,Mashonaland East,0.539,36.1,0.46
+2023-06-23,Mashonaland East,0.514,2.3,0.39
+2023-06-24,Mashonaland East,0.359,39.9,0.22
+2023-06-25,Mashonaland East,0.428,31.7,0.65
+2023-06-26,Mashonaland East,0.44,23.4,0.72
+2023-06-27,Mashonaland East,0.465,15.2,0.75
+2023-06-28,Mashonaland East,0.551,19.1,0.23
+2023-06-29,Mashonaland East,0.526,40.3,0.77
+2023-06-30,Mashonaland East,0.445,24.8,0.35
+2023-07-01,Mashonaland East,0.538,18.5,0.41
+2023-07-02,Mashonaland East,0.451,39.1,0.52
+2023-07-03,Mashonaland East,0.523,35.6,0.35
+2023-07-04,Mashonaland East,0.531,30.0,0.8
+2023-07-05,Mashonaland East,0.525,2.1,0.66
+2023-07-06,Mashonaland East,0.587,24.8,0.55
+2023-07-07,Mashonaland East,0.547,22.3,0.23
+2023-07-08,Mashonaland East,0.556,33.5,0.51
+2023-07-09,Mashonaland East,0.527,11.0,0.43
+2023-07-10,Mashonaland East,0.518,4.2,0.72
+2023-07-11,Mashonaland East,0.475,27.6,0.69
+2023-07-12,Mashonaland East,0.584,41.9,0.6
+2023-07-13,Mashonaland East,0.518,39.1,0.26
+2023-07-14,Mashonaland East,0.503,31.9,0.4
+2023-07-15,Mashonaland East,0.548,24.8,0.67
+2023-07-16,Mashonaland East,0.484,29.6,0.41
+2023-07-17,Mashonaland East,0.442,16.4,0.34
+2023-07-18,Mashonaland East,0.574,33.5,0.69
+2023-07-19,Mashonaland East,0.425,12.9,0.63
+2023-07-20,Mashonaland East,0.424,45.5,0.22
+2023-07-21,Mashonaland East,0.437,12.7,0.41
+2023-07-22,Mashonaland East,0.472,10.9,0.25
+2023-07-23,Mashonaland East,0.404,11.1,0.26
+2023-07-24,Mashonaland East,0.567,23.2,0.29
+2023-07-25,Mashonaland East,0.421,35.8,0.31
+2023-07-26,Mashonaland East,0.458,4.2,0.51
+2023-07-27,Mashonaland East,0.46,39.3,0.57
+2023-07-28,Mashonaland East,0.507,35.1,0.58
+2023-07-29,Mashonaland East,0.419,44.4,0.3
+2023-07-30,Mashonaland East,0.496,17.4,0.43
+2023-07-31,Mashonaland East,0.456,33.8,0.66
+2023-08-01,Mashonaland East,0.501,27.1,0.3
+2023-08-02,Mashonaland East,0.393,20.3,0.8
+2023-08-03,Mashonaland East,0.53,14.5,0.25
+2023-08-04,Mashonaland East,0.574,2.7,0.37
+2023-08-05,Mashonaland East,0.489,15.9,0.26
+2023-08-06,Mashonaland East,0.43,13.5,0.34
+2023-08-07,Mashonaland East,0.501,47.8,0.27
+2023-08-08,Mashonaland East,0.426,26.9,0.59
+2023-08-09,Mashonaland East,0.527,45.5,0.55
+2023-08-10,Mashonaland East,0.521,2.1,0.31
+2023-08-11,Mashonaland East,0.511,25.3,0.31
+2023-08-12,Mashonaland East,0.468,40.8,0.34
+2023-08-13,Mashonaland East,0.47,6.8,0.43
+2023-08-14,Mashonaland East,0.492,14.9,0.22
+2023-08-15,Mashonaland East,0.464,39.5,0.34
+2023-08-16,Mashonaland East,0.412,1.6,0.45
+2023-08-17,Mashonaland East,0.454,38.6,0.56
+2023-08-18,Mashonaland East,0.471,23.4,0.74
+2023-08-19,Mashonaland East,0.425,41.3,0.69
+2023-08-20,Mashonaland East,0.567,21.1,0.42
+2023-08-21,Mashonaland East,0.534,2.4,0.52
+2023-08-22,Mashonaland East,0.592,31.5,0.77
+2023-08-23,Mashonaland East,0.497,21.3,0.3
+2023-08-24,Mashonaland East,0.539,23.0,0.3
+2023-08-25,Mashonaland East,0.506,27.6,0.3
+2023-08-26,Mashonaland East,0.491,13.2,0.22
+2023-08-27,Mashonaland East,0.511,40.9,0.39
+2023-08-28,Mashonaland East,0.633,29.4,0.36
+2023-08-29,Mashonaland East,0.543,24.8,0.67
+2023-08-30,Mashonaland East,0.528,19.8,0.4
+2023-08-31,Mashonaland East,0.54,27.4,0.68
+2023-09-01,Mashonaland East,0.43,31.5,0.56
+2023-09-02,Mashonaland East,0.568,47.6,0.58
+2023-09-03,Mashonaland East,0.434,31.6,0.4
+2023-09-04,Mashonaland East,0.451,24.0,0.76
+2023-09-05,Mashonaland East,0.522,1.0,0.39
+2023-09-06,Mashonaland East,0.488,18.5,0.21
+2023-09-07,Mashonaland East,0.405,42.5,0.44
+2023-09-08,Mashonaland East,0.544,48.0,0.76
+2023-09-09,Mashonaland East,0.509,13.6,0.38
+2023-09-10,Mashonaland East,0.49,13.0,0.63
+2023-09-11,Mashonaland East,0.564,35.0,0.42
+2023-09-12,Mashonaland East,0.517,42.3,0.67
+2023-09-13,Mashonaland East,0.542,0.9,0.52
+2023-09-14,Mashonaland East,0.57,5.9,0.29
+2023-09-15,Mashonaland East,0.48,5.4,0.29
+2023-09-16,Mashonaland East,0.527,39.4,0.59
+2023-09-17,Mashonaland East,0.496,9.7,0.71
+2023-09-18,Mashonaland East,0.523,11.4,0.23
+2023-09-19,Mashonaland East,0.513,38.0,0.35
+2023-09-20,Mashonaland East,0.52,47.1,0.46
+2023-09-21,Mashonaland East,0.576,5.2,0.54
+2023-09-22,Mashonaland East,0.448,31.5,0.72
+2023-09-23,Mashonaland East,0.486,4.4,0.31
+2023-09-24,Mashonaland East,0.575,30.0,0.3
+2023-09-25,Mashonaland East,0.521,11.7,0.76
+2023-09-26,Mashonaland East,0.511,30.0,0.73
+2023-09-27,Mashonaland East,0.575,23.2,0.42
+2023-09-28,Mashonaland East,0.554,7.5,0.73
+2023-09-29,Mashonaland East,0.516,20.7,0.56
+2023-09-30,Mashonaland East,0.586,11.0,0.74
+2023-10-01,Mashonaland East,0.431,9.3,0.24
+2023-10-02,Mashonaland East,0.478,34.1,0.48
+2023-10-03,Mashonaland East,0.543,35.8,0.26
+2023-10-04,Mashonaland East,0.505,46.1,0.58
+2023-10-05,Mashonaland East,0.557,1.3,0.47
+2023-10-06,Mashonaland East,0.454,34.4,0.44
+2023-10-07,Mashonaland East,0.535,30.7,0.42
+2023-10-08,Mashonaland East,0.424,26.5,0.74
+2023-10-09,Mashonaland East,0.537,7.1,0.33
+2023-10-10,Mashonaland East,0.423,33.7,0.71
+2023-10-11,Mashonaland East,0.485,31.2,0.69
+2023-10-12,Mashonaland East,0.518,41.6,0.64
+2023-10-13,Mashonaland East,0.502,23.2,0.65
+2023-10-14,Mashonaland East,0.448,36.6,0.28
+2023-10-15,Mashonaland East,0.447,44.3,0.32
+2023-10-16,Mashonaland East,0.541,30.7,0.3
+2023-10-17,Mashonaland East,0.476,4.6,0.54
+2023-10-18,Mashonaland East,0.527,21.0,0.42
+2023-10-19,Mashonaland East,0.579,23.2,0.78
+2023-10-20,Mashonaland East,0.505,5.9,0.59
+2023-10-21,Mashonaland East,0.586,45.5,0.61
+2023-10-22,Mashonaland East,0.455,6.6,0.63
+2023-10-23,Mashonaland East,0.472,20.3,0.53
+2023-10-24,Mashonaland East,0.507,37.5,0.26
+2023-10-25,Mashonaland East,0.498,26.4,0.73
+2023-10-26,Mashonaland East,0.474,39.6,0.3
+2023-10-27,Mashonaland East,0.478,11.3,0.45
+2023-10-28,Mashonaland East,0.453,29.0,0.42
+2023-10-29,Mashonaland East,0.554,35.7,0.32
+2023-10-30,Mashonaland East,0.462,6.8,0.56
+2023-10-31,Mashonaland East,0.48,36.6,0.44
+2023-11-01,Mashonaland East,0.851,66.3,0.47
+2023-11-02,Mashonaland East,0.809,106.6,0.41
+2023-11-03,Mashonaland East,0.753,140.0,0.27
+2023-11-04,Mashonaland East,0.837,124.7,0.62
+2023-11-05,Mashonaland East,0.811,191.9,0.59
+2023-11-06,Mashonaland East,0.787,74.4,0.23
+2023-11-07,Mashonaland East,0.782,135.7,0.41
+2023-11-08,Mashonaland East,0.802,192.6,0.57
+2023-11-09,Mashonaland East,0.821,61.7,0.56
+2023-11-10,Mashonaland East,0.746,94.1,0.23
+2023-11-11,Mashonaland East,0.745,184.2,0.21
+2023-11-12,Mashonaland East,0.791,84.4,0.76
+2023-11-13,Mashonaland East,0.746,119.3,0.55
+2023-11-14,Mashonaland East,0.851,149.3,0.7
+2023-11-15,Mashonaland East,0.867,96.9,0.48
+2023-11-16,Mashonaland East,0.717,175.0,0.46
+2023-11-17,Mashonaland East,0.778,185.3,0.61
+2023-11-18,Mashonaland East,0.783,172.4,0.55
+2023-11-19,Mashonaland East,0.811,53.4,0.68
+2023-11-20,Mashonaland East,0.781,170.4,0.5
+2023-11-21,Mashonaland East,0.821,79.7,0.75
+2023-11-22,Mashonaland East,0.835,197.6,0.6
+2023-11-23,Mashonaland East,0.78,162.9,0.61
+2023-11-24,Mashonaland East,0.864,113.8,0.75
+2023-11-25,Mashonaland East,0.828,193.0,0.3
+2023-11-26,Mashonaland East,0.86,69.9,0.43
+2023-11-27,Mashonaland East,0.835,123.1,0.33
+2023-11-28,Mashonaland East,0.797,63.1,0.66
+2023-11-29,Mashonaland East,0.877,194.6,0.47
+2023-11-30,Mashonaland East,0.783,108.7,0.67
+2023-12-01,Mashonaland East,0.787,57.6,0.75
+2023-12-02,Mashonaland East,0.721,179.6,0.32
+2023-12-03,Mashonaland East,0.786,88.4,0.54
+2023-12-04,Mashonaland East,0.81,110.7,0.38
+2023-12-05,Mashonaland East,0.882,150.2,0.59
+2023-12-06,Mashonaland East,0.9,136.7,0.3
+2023-12-07,Mashonaland East,0.816,155.1,0.78
+2023-12-08,Mashonaland East,0.758,66.0,0.73
+2023-12-09,Mashonaland East,0.725,58.3,0.57
+2023-12-10,Mashonaland East,0.786,167.5,0.22
+2023-12-11,Mashonaland East,0.797,85.9,0.28
+2023-12-12,Mashonaland East,0.696,163.6,0.41
+2023-12-13,Mashonaland East,0.83,114.1,0.73
+2023-12-14,Mashonaland East,0.749,190.5,0.29
+2023-12-15,Mashonaland East,0.847,96.7,0.56
+2023-12-16,Mashonaland East,0.783,162.9,0.25
+2023-12-17,Mashonaland East,0.778,93.6,0.71
+2023-12-18,Mashonaland East,0.814,59.3,0.76
+2023-12-19,Mashonaland East,0.715,91.0,0.2
+2023-12-20,Mashonaland East,0.759,157.3,0.42
+2023-12-21,Mashonaland East,0.8,159.5,0.26
+2023-12-22,Mashonaland East,0.808,77.3,0.42
+2023-12-23,Mashonaland East,0.796,187.6,0.5
+2023-12-24,Mashonaland East,0.814,60.3,0.4
+2023-12-25,Mashonaland East,0.804,114.7,0.67
+2023-12-26,Mashonaland East,0.796,172.9,0.74
+2023-12-27,Mashonaland East,0.799,133.7,0.57
+2023-12-28,Mashonaland East,0.8,61.5,0.28
+2023-12-29,Mashonaland East,0.785,104.6,0.29
+2023-12-30,Mashonaland East,0.83,56.5,0.64
+2023-12-31,Mashonaland East,0.739,93.9,0.79
+2022-01-01,Mashonaland West,0.813,158.5,0.29
+2022-01-02,Mashonaland West,0.765,185.6,0.34
+2022-01-03,Mashonaland West,0.848,95.6,0.42
+2022-01-04,Mashonaland West,0.83,53.6,0.62
+2022-01-05,Mashonaland West,0.805,111.7,0.46
+2022-01-06,Mashonaland West,0.819,65.1,0.48
+2022-01-07,Mashonaland West,0.768,164.8,0.57
+2022-01-08,Mashonaland West,0.866,190.4,0.33
+2022-01-09,Mashonaland West,0.817,89.9,0.34
+2022-01-10,Mashonaland West,0.837,184.6,0.54
+2022-01-11,Mashonaland West,0.772,111.6,0.64
+2022-01-12,Mashonaland West,0.855,188.3,0.25
+2022-01-13,Mashonaland West,0.755,53.8,0.43
+2022-01-14,Mashonaland West,0.808,185.1,0.48
+2022-01-15,Mashonaland West,0.792,116.6,0.53
+2022-01-16,Mashonaland West,0.774,131.4,0.33
+2022-01-17,Mashonaland West,0.806,71.1,0.72
+2022-01-18,Mashonaland West,0.75,151.6,0.5
+2022-01-19,Mashonaland West,0.858,141.7,0.69
+2022-01-20,Mashonaland West,0.886,146.1,0.77
+2022-01-21,Mashonaland West,0.844,162.0,0.62
+2022-01-22,Mashonaland West,0.821,184.1,0.52
+2022-01-23,Mashonaland West,0.772,113.8,0.71
+2022-01-24,Mashonaland West,0.861,196.7,0.44
+2022-01-25,Mashonaland West,0.833,86.9,0.63
+2022-01-26,Mashonaland West,0.731,82.1,0.21
+2022-01-27,Mashonaland West,0.826,97.5,0.25
+2022-01-28,Mashonaland West,0.79,144.7,0.32
+2022-01-29,Mashonaland West,0.769,51.6,0.34
+2022-01-30,Mashonaland West,0.817,89.6,0.45
+2022-01-31,Mashonaland West,0.852,164.7,0.32
+2022-02-01,Mashonaland West,0.835,85.6,0.72
+2022-02-02,Mashonaland West,0.844,165.7,0.54
+2022-02-03,Mashonaland West,0.815,87.3,0.75
+2022-02-04,Mashonaland West,0.796,157.5,0.32
+2022-02-05,Mashonaland West,0.715,94.9,0.51
+2022-02-06,Mashonaland West,0.88,91.6,0.34
+2022-02-07,Mashonaland West,0.878,187.9,0.21
+2022-02-08,Mashonaland West,0.796,159.7,0.21
+2022-02-09,Mashonaland West,0.794,99.5,0.31
+2022-02-10,Mashonaland West,0.819,196.6,0.62
+2022-02-11,Mashonaland West,0.839,187.5,0.4
+2022-02-12,Mashonaland West,0.828,124.8,0.75
+2022-02-13,Mashonaland West,0.749,89.4,0.58
+2022-02-14,Mashonaland West,0.736,157.9,0.74
+2022-02-15,Mashonaland West,0.794,63.8,0.66
+2022-02-16,Mashonaland West,0.807,81.1,0.44
+2022-02-17,Mashonaland West,0.716,104.7,0.38
+2022-02-18,Mashonaland West,0.9,53.3,0.63
+2022-02-19,Mashonaland West,0.778,74.7,0.65
+2022-02-20,Mashonaland West,0.798,85.5,0.57
+2022-02-21,Mashonaland West,0.72,123.8,0.56
+2022-02-22,Mashonaland West,0.833,189.0,0.65
+2022-02-23,Mashonaland West,0.831,195.0,0.29
+2022-02-24,Mashonaland West,0.836,63.8,0.4
+2022-02-25,Mashonaland West,0.825,52.0,0.53
+2022-02-26,Mashonaland West,0.89,192.9,0.55
+2022-02-27,Mashonaland West,0.753,94.6,0.26
+2022-02-28,Mashonaland West,0.81,120.8,0.56
+2022-03-01,Mashonaland West,0.762,185.8,0.71
+2022-03-02,Mashonaland West,0.8,103.0,0.61
+2022-03-03,Mashonaland West,0.739,142.1,0.54
+2022-03-04,Mashonaland West,0.799,96.3,0.69
+2022-03-05,Mashonaland West,0.77,194.7,0.33
+2022-03-06,Mashonaland West,0.758,82.3,0.55
+2022-03-07,Mashonaland West,0.845,161.8,0.48
+2022-03-08,Mashonaland West,0.863,79.4,0.26
+2022-03-09,Mashonaland West,0.9,111.4,0.74
+2022-03-10,Mashonaland West,0.757,112.3,0.64
+2022-03-11,Mashonaland West,0.839,191.6,0.3
+2022-03-12,Mashonaland West,0.799,82.3,0.22
+2022-03-13,Mashonaland West,0.799,73.1,0.49
+2022-03-14,Mashonaland West,0.873,163.3,0.28
+2022-03-15,Mashonaland West,0.833,94.9,0.64
+2022-03-16,Mashonaland West,0.76,168.3,0.23
+2022-03-17,Mashonaland West,0.825,76.3,0.42
+2022-03-18,Mashonaland West,0.807,188.4,0.51
+2022-03-19,Mashonaland West,0.854,129.6,0.64
+2022-03-20,Mashonaland West,0.806,144.9,0.76
+2022-03-21,Mashonaland West,0.787,64.9,0.46
+2022-03-22,Mashonaland West,0.776,176.8,0.4
+2022-03-23,Mashonaland West,0.753,94.9,0.58
+2022-03-24,Mashonaland West,0.858,117.5,0.26
+2022-03-25,Mashonaland West,0.854,75.1,0.48
+2022-03-26,Mashonaland West,0.825,120.0,0.22
+2022-03-27,Mashonaland West,0.817,76.4,0.62
+2022-03-28,Mashonaland West,0.83,87.0,0.74
+2022-03-29,Mashonaland West,0.735,75.9,0.21
+2022-03-30,Mashonaland West,0.756,148.5,0.29
+2022-03-31,Mashonaland West,0.739,131.8,0.48
+2022-04-01,Mashonaland West,0.472,49.4,0.76
+2022-04-02,Mashonaland West,0.507,30.0,0.31
+2022-04-03,Mashonaland West,0.449,7.5,0.65
+2022-04-04,Mashonaland West,0.522,47.7,0.38
+2022-04-05,Mashonaland West,0.444,43.2,0.3
+2022-04-06,Mashonaland West,0.477,28.4,0.48
+2022-04-07,Mashonaland West,0.481,47.1,0.69
+2022-04-08,Mashonaland West,0.504,32.6,0.32
+2022-04-09,Mashonaland West,0.427,39.2,0.57
+2022-04-10,Mashonaland West,0.541,23.6,0.77
+2022-04-11,Mashonaland West,0.545,23.4,0.26
+2022-04-12,Mashonaland West,0.465,40.3,0.58
+2022-04-13,Mashonaland West,0.545,14.2,0.32
+2022-04-14,Mashonaland West,0.507,12.0,0.61
+2022-04-15,Mashonaland West,0.484,41.5,0.36
+2022-04-16,Mashonaland West,0.483,12.8,0.68
+2022-04-17,Mashonaland West,0.449,3.1,0.46
+2022-04-18,Mashonaland West,0.428,28.5,0.36
+2022-04-19,Mashonaland West,0.548,1.0,0.58
+2022-04-20,Mashonaland West,0.506,17.2,0.7
+2022-04-21,Mashonaland West,0.571,7.6,0.6
+2022-04-22,Mashonaland West,0.488,5.1,0.67
+2022-04-23,Mashonaland West,0.467,46.6,0.28
+2022-04-24,Mashonaland West,0.539,21.5,0.4
+2022-04-25,Mashonaland West,0.439,1.7,0.47
+2022-04-26,Mashonaland West,0.463,24.0,0.34
+2022-04-27,Mashonaland West,0.503,9.0,0.46
+2022-04-28,Mashonaland West,0.519,34.9,0.25
+2022-04-29,Mashonaland West,0.491,42.9,0.38
+2022-04-30,Mashonaland West,0.517,32.3,0.21
+2022-05-01,Mashonaland West,0.529,45.6,0.43
+2022-05-02,Mashonaland West,0.45,39.8,0.39
+2022-05-03,Mashonaland West,0.529,43.2,0.34
+2022-05-04,Mashonaland West,0.43,48.8,0.42
+2022-05-05,Mashonaland West,0.497,22.6,0.75
+2022-05-06,Mashonaland West,0.447,11.5,0.33
+2022-05-07,Mashonaland West,0.452,17.9,0.27
+2022-05-08,Mashonaland West,0.527,26.3,0.43
+2022-05-09,Mashonaland West,0.574,38.9,0.47
+2022-05-10,Mashonaland West,0.532,27.8,0.61
+2022-05-11,Mashonaland West,0.459,3.9,0.65
+2022-05-12,Mashonaland West,0.57,1.3,0.35
+2022-05-13,Mashonaland West,0.49,29.2,0.6
+2022-05-14,Mashonaland West,0.552,34.9,0.62
+2022-05-15,Mashonaland West,0.523,39.6,0.75
+2022-05-16,Mashonaland West,0.467,40.4,0.77
+2022-05-17,Mashonaland West,0.49,16.6,0.62
+2022-05-18,Mashonaland West,0.479,23.0,0.78
+2022-05-19,Mashonaland West,0.496,27.0,0.21
+2022-05-20,Mashonaland West,0.556,3.2,0.36
+2022-05-21,Mashonaland West,0.585,27.7,0.45
+2022-05-22,Mashonaland West,0.473,9.7,0.66
+2022-05-23,Mashonaland West,0.538,38.1,0.23
+2022-05-24,Mashonaland West,0.532,28.5,0.35
+2022-05-25,Mashonaland West,0.476,33.2,0.32
+2022-05-26,Mashonaland West,0.512,18.4,0.29
+2022-05-27,Mashonaland West,0.571,34.5,0.38
+2022-05-28,Mashonaland West,0.501,40.0,0.7
+2022-05-29,Mashonaland West,0.589,25.7,0.62
+2022-05-30,Mashonaland West,0.482,31.7,0.36
+2022-05-31,Mashonaland West,0.47,35.3,0.77
+2022-06-01,Mashonaland West,0.542,38.7,0.58
+2022-06-02,Mashonaland West,0.508,12.8,0.77
+2022-06-03,Mashonaland West,0.602,25.6,0.3
+2022-06-04,Mashonaland West,0.517,35.1,0.73
+2022-06-05,Mashonaland West,0.5,38.7,0.22
+2022-06-06,Mashonaland West,0.486,7.6,0.74
+2022-06-07,Mashonaland West,0.564,48.8,0.41
+2022-06-08,Mashonaland West,0.523,12.4,0.47
+2022-06-09,Mashonaland West,0.578,35.4,0.43
+2022-06-10,Mashonaland West,0.459,0.6,0.8
+2022-06-11,Mashonaland West,0.478,3.5,0.48
+2022-06-12,Mashonaland West,0.533,14.2,0.5
+2022-06-13,Mashonaland West,0.427,38.8,0.29
+2022-06-14,Mashonaland West,0.445,38.6,0.36
+2022-06-15,Mashonaland West,0.511,28.9,0.7
+2022-06-16,Mashonaland West,0.45,30.1,0.27
+2022-06-17,Mashonaland West,0.375,49.1,0.35
+2022-06-18,Mashonaland West,0.582,29.9,0.42
+2022-06-19,Mashonaland West,0.501,1.7,0.38
+2022-06-20,Mashonaland West,0.518,47.4,0.76
+2022-06-21,Mashonaland West,0.389,33.5,0.28
+2022-06-22,Mashonaland West,0.479,45.6,0.36
+2022-06-23,Mashonaland West,0.517,18.7,0.67
+2022-06-24,Mashonaland West,0.528,13.8,0.59
+2022-06-25,Mashonaland West,0.536,49.8,0.24
+2022-06-26,Mashonaland West,0.429,38.3,0.74
+2022-06-27,Mashonaland West,0.459,15.7,0.32
+2022-06-28,Mashonaland West,0.471,23.7,0.26
+2022-06-29,Mashonaland West,0.456,4.7,0.4
+2022-06-30,Mashonaland West,0.465,0.6,0.26
+2022-07-01,Mashonaland West,0.503,42.8,0.79
+2022-07-02,Mashonaland West,0.514,34.1,0.35
+2022-07-03,Mashonaland West,0.48,20.7,0.67
+2022-07-04,Mashonaland West,0.568,40.3,0.78
+2022-07-05,Mashonaland West,0.395,4.8,0.24
+2022-07-06,Mashonaland West,0.518,28.7,0.72
+2022-07-07,Mashonaland West,0.451,28.2,0.45
+2022-07-08,Mashonaland West,0.563,13.8,0.57
+2022-07-09,Mashonaland West,0.514,47.6,0.65
+2022-07-10,Mashonaland West,0.462,32.5,0.73
+2022-07-11,Mashonaland West,0.506,15.3,0.71
+2022-07-12,Mashonaland West,0.479,11.7,0.71
+2022-07-13,Mashonaland West,0.43,49.5,0.66
+2022-07-14,Mashonaland West,0.596,44.0,0.39
+2022-07-15,Mashonaland West,0.477,41.3,0.54
+2022-07-16,Mashonaland West,0.462,39.0,0.45
+2022-07-17,Mashonaland West,0.509,31.8,0.58
+2022-07-18,Mashonaland West,0.448,17.2,0.61
+2022-07-19,Mashonaland West,0.463,17.8,0.26
+2022-07-20,Mashonaland West,0.483,30.1,0.35
+2022-07-21,Mashonaland West,0.549,22.1,0.53
+2022-07-22,Mashonaland West,0.478,29.5,0.78
+2022-07-23,Mashonaland West,0.519,31.5,0.38
+2022-07-24,Mashonaland West,0.488,35.2,0.24
+2022-07-25,Mashonaland West,0.499,40.8,0.5
+2022-07-26,Mashonaland West,0.567,21.8,0.44
+2022-07-27,Mashonaland West,0.525,7.5,0.39
+2022-07-28,Mashonaland West,0.598,27.0,0.69
+2022-07-29,Mashonaland West,0.478,36.0,0.2
+2022-07-30,Mashonaland West,0.426,6.7,0.23
+2022-07-31,Mashonaland West,0.507,13.9,0.71
+2022-08-01,Mashonaland West,0.547,23.3,0.59
+2022-08-02,Mashonaland West,0.426,7.9,0.48
+2022-08-03,Mashonaland West,0.528,47.3,0.44
+2022-08-04,Mashonaland West,0.507,3.2,0.45
+2022-08-05,Mashonaland West,0.429,19.5,0.63
+2022-08-06,Mashonaland West,0.495,18.4,0.76
+2022-08-07,Mashonaland West,0.466,46.4,0.34
+2022-08-08,Mashonaland West,0.571,42.1,0.67
+2022-08-09,Mashonaland West,0.481,3.0,0.37
+2022-08-10,Mashonaland West,0.489,34.3,0.3
+2022-08-11,Mashonaland West,0.534,33.0,0.74
+2022-08-12,Mashonaland West,0.48,30.1,0.31
+2022-08-13,Mashonaland West,0.455,10.9,0.37
+2022-08-14,Mashonaland West,0.517,35.8,0.7
+2022-08-15,Mashonaland West,0.46,34.1,0.39
+2022-08-16,Mashonaland West,0.455,17.4,0.77
+2022-08-17,Mashonaland West,0.476,46.1,0.6
+2022-08-18,Mashonaland West,0.497,38.7,0.64
+2022-08-19,Mashonaland West,0.531,45.1,0.75
+2022-08-20,Mashonaland West,0.54,23.9,0.26
+2022-08-21,Mashonaland West,0.554,27.0,0.49
+2022-08-22,Mashonaland West,0.591,19.1,0.63
+2022-08-23,Mashonaland West,0.528,8.7,0.79
+2022-08-24,Mashonaland West,0.429,46.4,0.43
+2022-08-25,Mashonaland West,0.49,24.6,0.32
+2022-08-26,Mashonaland West,0.504,23.7,0.38
+2022-08-27,Mashonaland West,0.536,3.1,0.77
+2022-08-28,Mashonaland West,0.479,18.6,0.75
+2022-08-29,Mashonaland West,0.492,25.5,0.67
+2022-08-30,Mashonaland West,0.525,18.5,0.6
+2022-08-31,Mashonaland West,0.476,31.7,0.56
+2022-09-01,Mashonaland West,0.424,21.4,0.38
+2022-09-02,Mashonaland West,0.579,38.5,0.67
+2022-09-03,Mashonaland West,0.516,33.7,0.67
+2022-09-04,Mashonaland West,0.535,47.9,0.63
+2022-09-05,Mashonaland West,0.501,14.0,0.43
+2022-09-06,Mashonaland West,0.627,48.9,0.23
+2022-09-07,Mashonaland West,0.479,15.9,0.41
+2022-09-08,Mashonaland West,0.552,44.6,0.28
+2022-09-09,Mashonaland West,0.522,45.1,0.59
+2022-09-10,Mashonaland West,0.579,43.4,0.47
+2022-09-11,Mashonaland West,0.518,34.7,0.71
+2022-09-12,Mashonaland West,0.467,4.6,0.48
+2022-09-13,Mashonaland West,0.506,13.2,0.73
+2022-09-14,Mashonaland West,0.53,19.7,0.46
+2022-09-15,Mashonaland West,0.577,22.3,0.32
+2022-09-16,Mashonaland West,0.581,15.0,0.7
+2022-09-17,Mashonaland West,0.508,8.0,0.28
+2022-09-18,Mashonaland West,0.404,29.2,0.44
+2022-09-19,Mashonaland West,0.423,29.0,0.63
+2022-09-20,Mashonaland West,0.517,12.0,0.58
+2022-09-21,Mashonaland West,0.452,18.0,0.53
+2022-09-22,Mashonaland West,0.509,0.1,0.35
+2022-09-23,Mashonaland West,0.559,7.4,0.76
+2022-09-24,Mashonaland West,0.53,9.1,0.25
+2022-09-25,Mashonaland West,0.45,6.2,0.27
+2022-09-26,Mashonaland West,0.49,30.0,0.79
+2022-09-27,Mashonaland West,0.483,43.4,0.26
+2022-09-28,Mashonaland West,0.52,25.9,0.34
+2022-09-29,Mashonaland West,0.523,15.1,0.67
+2022-09-30,Mashonaland West,0.495,0.6,0.49
+2022-10-01,Mashonaland West,0.485,18.7,0.31
+2022-10-02,Mashonaland West,0.498,37.9,0.65
+2022-10-03,Mashonaland West,0.502,19.3,0.3
+2022-10-04,Mashonaland West,0.467,36.3,0.61
+2022-10-05,Mashonaland West,0.455,46.0,0.46
+2022-10-06,Mashonaland West,0.547,39.6,0.46
+2022-10-07,Mashonaland West,0.505,10.2,0.46
+2022-10-08,Mashonaland West,0.453,2.2,0.71
+2022-10-09,Mashonaland West,0.501,36.5,0.35
+2022-10-10,Mashonaland West,0.528,0.7,0.21
+2022-10-11,Mashonaland West,0.474,2.9,0.33
+2022-10-12,Mashonaland West,0.464,47.0,0.47
+2022-10-13,Mashonaland West,0.527,28.7,0.39
+2022-10-14,Mashonaland West,0.507,39.4,0.55
+2022-10-15,Mashonaland West,0.51,43.9,0.34
+2022-10-16,Mashonaland West,0.501,8.4,0.59
+2022-10-17,Mashonaland West,0.466,43.0,0.47
+2022-10-18,Mashonaland West,0.623,2.4,0.8
+2022-10-19,Mashonaland West,0.512,0.9,0.62
+2022-10-20,Mashonaland West,0.461,16.0,0.65
+2022-10-21,Mashonaland West,0.375,11.6,0.48
+2022-10-22,Mashonaland West,0.437,17.8,0.39
+2022-10-23,Mashonaland West,0.515,20.4,0.42
+2022-10-24,Mashonaland West,0.427,32.1,0.44
+2022-10-25,Mashonaland West,0.452,28.9,0.32
+2022-10-26,Mashonaland West,0.399,10.7,0.29
+2022-10-27,Mashonaland West,0.542,17.2,0.56
+2022-10-28,Mashonaland West,0.572,47.9,0.22
+2022-10-29,Mashonaland West,0.444,37.7,0.22
+2022-10-30,Mashonaland West,0.541,42.1,0.75
+2022-10-31,Mashonaland West,0.546,32.3,0.72
+2022-11-01,Mashonaland West,0.854,137.5,0.21
+2022-11-02,Mashonaland West,0.774,75.9,0.37
+2022-11-03,Mashonaland West,0.86,112.7,0.5
+2022-11-04,Mashonaland West,0.835,94.9,0.6
+2022-11-05,Mashonaland West,0.757,147.4,0.4
+2022-11-06,Mashonaland West,0.813,140.3,0.56
+2022-11-07,Mashonaland West,0.778,145.4,0.49
+2022-11-08,Mashonaland West,0.828,99.4,0.59
+2022-11-09,Mashonaland West,0.823,175.3,0.38
+2022-11-10,Mashonaland West,0.808,57.2,0.75
+2022-11-11,Mashonaland West,0.8,120.3,0.71
+2022-11-12,Mashonaland West,0.829,77.1,0.32
+2022-11-13,Mashonaland West,0.723,99.9,0.37
+2022-11-14,Mashonaland West,0.84,159.5,0.44
+2022-11-15,Mashonaland West,0.804,176.6,0.56
+2022-11-16,Mashonaland West,0.814,124.1,0.51
+2022-11-17,Mashonaland West,0.803,56.2,0.72
+2022-11-18,Mashonaland West,0.773,74.2,0.36
+2022-11-19,Mashonaland West,0.841,110.2,0.24
+2022-11-20,Mashonaland West,0.771,73.7,0.6
+2022-11-21,Mashonaland West,0.801,145.7,0.47
+2022-11-22,Mashonaland West,0.807,181.9,0.6
+2022-11-23,Mashonaland West,0.837,126.9,0.72
+2022-11-24,Mashonaland West,0.722,175.7,0.24
+2022-11-25,Mashonaland West,0.758,74.3,0.43
+2022-11-26,Mashonaland West,0.84,120.3,0.42
+2022-11-27,Mashonaland West,0.859,165.9,0.36
+2022-11-28,Mashonaland West,0.679,61.4,0.74
+2022-11-29,Mashonaland West,0.859,65.2,0.33
+2022-11-30,Mashonaland West,0.84,191.8,0.77
+2022-12-01,Mashonaland West,0.809,167.7,0.3
+2022-12-02,Mashonaland West,0.839,134.1,0.53
+2022-12-03,Mashonaland West,0.9,79.6,0.69
+2022-12-04,Mashonaland West,0.827,58.1,0.62
+2022-12-05,Mashonaland West,0.782,162.0,0.65
+2022-12-06,Mashonaland West,0.855,53.1,0.44
+2022-12-07,Mashonaland West,0.886,108.0,0.7
+2022-12-08,Mashonaland West,0.847,131.7,0.62
+2022-12-09,Mashonaland West,0.818,154.2,0.6
+2022-12-10,Mashonaland West,0.856,59.0,0.69
+2022-12-11,Mashonaland West,0.778,193.8,0.79
+2022-12-12,Mashonaland West,0.792,178.6,0.59
+2022-12-13,Mashonaland West,0.731,78.5,0.5
+2022-12-14,Mashonaland West,0.734,79.4,0.49
+2022-12-15,Mashonaland West,0.9,176.6,0.78
+2022-12-16,Mashonaland West,0.891,181.7,0.72
+2022-12-17,Mashonaland West,0.831,177.2,0.31
+2022-12-18,Mashonaland West,0.835,171.9,0.41
+2022-12-19,Mashonaland West,0.79,186.7,0.66
+2022-12-20,Mashonaland West,0.745,157.1,0.7
+2022-12-21,Mashonaland West,0.822,165.0,0.28
+2022-12-22,Mashonaland West,0.698,80.7,0.77
+2022-12-23,Mashonaland West,0.804,184.6,0.32
+2022-12-24,Mashonaland West,0.811,110.3,0.78
+2022-12-25,Mashonaland West,0.837,194.2,0.62
+2022-12-26,Mashonaland West,0.662,161.9,0.49
+2022-12-27,Mashonaland West,0.767,107.7,0.35
+2022-12-28,Mashonaland West,0.83,192.8,0.57
+2022-12-29,Mashonaland West,0.797,95.6,0.21
+2022-12-30,Mashonaland West,0.885,95.0,0.54
+2022-12-31,Mashonaland West,0.825,118.9,0.61
+2023-01-01,Mashonaland West,0.745,101.5,0.26
+2023-01-02,Mashonaland West,0.88,74.3,0.78
+2023-01-03,Mashonaland West,0.843,162.4,0.54
+2023-01-04,Mashonaland West,0.853,60.5,0.65
+2023-01-05,Mashonaland West,0.845,135.5,0.76
+2023-01-06,Mashonaland West,0.848,74.1,0.67
+2023-01-07,Mashonaland West,0.839,189.5,0.64
+2023-01-08,Mashonaland West,0.756,180.2,0.71
+2023-01-09,Mashonaland West,0.728,80.7,0.26
+2023-01-10,Mashonaland West,0.727,110.2,0.35
+2023-01-11,Mashonaland West,0.806,168.3,0.3
+2023-01-12,Mashonaland West,0.84,104.3,0.5
+2023-01-13,Mashonaland West,0.785,148.3,0.4
+2023-01-14,Mashonaland West,0.782,80.4,0.33
+2023-01-15,Mashonaland West,0.78,59.4,0.25
+2023-01-16,Mashonaland West,0.821,84.3,0.77
+2023-01-17,Mashonaland West,0.801,165.9,0.63
+2023-01-18,Mashonaland West,0.774,161.5,0.55
+2023-01-19,Mashonaland West,0.783,193.6,0.57
+2023-01-20,Mashonaland West,0.815,141.8,0.31
+2023-01-21,Mashonaland West,0.774,185.8,0.39
+2023-01-22,Mashonaland West,0.774,97.8,0.35
+2023-01-23,Mashonaland West,0.735,168.5,0.54
+2023-01-24,Mashonaland West,0.858,134.2,0.6
+2023-01-25,Mashonaland West,0.714,104.6,0.26
+2023-01-26,Mashonaland West,0.783,116.5,0.7
+2023-01-27,Mashonaland West,0.807,70.6,0.62
+2023-01-28,Mashonaland West,0.775,54.2,0.24
+2023-01-29,Mashonaland West,0.858,138.4,0.61
+2023-01-30,Mashonaland West,0.785,192.2,0.51
+2023-01-31,Mashonaland West,0.841,59.0,0.75
+2023-02-01,Mashonaland West,0.804,136.6,0.42
+2023-02-02,Mashonaland West,0.869,167.5,0.78
+2023-02-03,Mashonaland West,0.799,73.2,0.68
+2023-02-04,Mashonaland West,0.81,137.0,0.68
+2023-02-05,Mashonaland West,0.775,165.9,0.63
+2023-02-06,Mashonaland West,0.808,143.5,0.42
+2023-02-07,Mashonaland West,0.805,76.7,0.48
+2023-02-08,Mashonaland West,0.824,134.4,0.72
+2023-02-09,Mashonaland West,0.766,127.5,0.47
+2023-02-10,Mashonaland West,0.724,85.7,0.58
+2023-02-11,Mashonaland West,0.802,114.8,0.21
+2023-02-12,Mashonaland West,0.739,173.2,0.48
+2023-02-13,Mashonaland West,0.791,90.4,0.35
+2023-02-14,Mashonaland West,0.758,189.1,0.66
+2023-02-15,Mashonaland West,0.843,84.3,0.35
+2023-02-16,Mashonaland West,0.816,122.8,0.48
+2023-02-17,Mashonaland West,0.756,69.6,0.36
+2023-02-18,Mashonaland West,0.762,135.9,0.61
+2023-02-19,Mashonaland West,0.786,179.5,0.78
+2023-02-20,Mashonaland West,0.803,183.8,0.37
+2023-02-21,Mashonaland West,0.806,137.4,0.72
+2023-02-22,Mashonaland West,0.816,175.2,0.68
+2023-02-23,Mashonaland West,0.876,177.1,0.67
+2023-02-24,Mashonaland West,0.81,196.1,0.33
+2023-02-25,Mashonaland West,0.842,177.0,0.28
+2023-02-26,Mashonaland West,0.846,164.2,0.73
+2023-02-27,Mashonaland West,0.742,179.7,0.66
+2023-02-28,Mashonaland West,0.867,108.4,0.72
+2023-03-01,Mashonaland West,0.704,87.9,0.71
+2023-03-02,Mashonaland West,0.761,75.1,0.79
+2023-03-03,Mashonaland West,0.845,183.4,0.22
+2023-03-04,Mashonaland West,0.797,182.6,0.71
+2023-03-05,Mashonaland West,0.843,70.1,0.66
+2023-03-06,Mashonaland West,0.846,194.0,0.62
+2023-03-07,Mashonaland West,0.823,187.9,0.5
+2023-03-08,Mashonaland West,0.9,65.2,0.48
+2023-03-09,Mashonaland West,0.833,190.1,0.69
+2023-03-10,Mashonaland West,0.822,68.2,0.27
+2023-03-11,Mashonaland West,0.785,184.5,0.47
+2023-03-12,Mashonaland West,0.843,175.8,0.69
+2023-03-13,Mashonaland West,0.839,131.7,0.61
+2023-03-14,Mashonaland West,0.754,175.4,0.67
+2023-03-15,Mashonaland West,0.779,174.1,0.76
+2023-03-16,Mashonaland West,0.818,112.2,0.2
+2023-03-17,Mashonaland West,0.822,134.1,0.43
+2023-03-18,Mashonaland West,0.874,91.3,0.29
+2023-03-19,Mashonaland West,0.792,57.0,0.21
+2023-03-20,Mashonaland West,0.854,183.9,0.64
+2023-03-21,Mashonaland West,0.745,50.7,0.35
+2023-03-22,Mashonaland West,0.826,119.1,0.56
+2023-03-23,Mashonaland West,0.864,182.2,0.34
+2023-03-24,Mashonaland West,0.799,120.5,0.32
+2023-03-25,Mashonaland West,0.787,72.0,0.63
+2023-03-26,Mashonaland West,0.771,191.4,0.75
+2023-03-27,Mashonaland West,0.789,162.5,0.76
+2023-03-28,Mashonaland West,0.841,75.4,0.23
+2023-03-29,Mashonaland West,0.777,118.4,0.54
+2023-03-30,Mashonaland West,0.746,129.8,0.64
+2023-03-31,Mashonaland West,0.795,197.5,0.64
+2023-04-01,Mashonaland West,0.535,24.6,0.59
+2023-04-02,Mashonaland West,0.516,0.2,0.64
+2023-04-03,Mashonaland West,0.496,2.9,0.75
+2023-04-04,Mashonaland West,0.488,19.7,0.24
+2023-04-05,Mashonaland West,0.564,3.7,0.79
+2023-04-06,Mashonaland West,0.469,23.8,0.29
+2023-04-07,Mashonaland West,0.504,42.9,0.31
+2023-04-08,Mashonaland West,0.523,35.6,0.73
+2023-04-09,Mashonaland West,0.501,12.7,0.32
+2023-04-10,Mashonaland West,0.451,42.8,0.64
+2023-04-11,Mashonaland West,0.549,0.8,0.55
+2023-04-12,Mashonaland West,0.447,3.8,0.41
+2023-04-13,Mashonaland West,0.39,33.2,0.44
+2023-04-14,Mashonaland West,0.452,4.5,0.53
+2023-04-15,Mashonaland West,0.466,28.7,0.32
+2023-04-16,Mashonaland West,0.542,9.5,0.25
+2023-04-17,Mashonaland West,0.545,21.5,0.21
+2023-04-18,Mashonaland West,0.452,39.2,0.79
+2023-04-19,Mashonaland West,0.575,44.0,0.36
+2023-04-20,Mashonaland West,0.458,30.9,0.28
+2023-04-21,Mashonaland West,0.439,6.9,0.4
+2023-04-22,Mashonaland West,0.458,23.1,0.29
+2023-04-23,Mashonaland West,0.578,33.0,0.47
+2023-04-24,Mashonaland West,0.481,10.7,0.52
+2023-04-25,Mashonaland West,0.543,1.6,0.56
+2023-04-26,Mashonaland West,0.42,30.7,0.76
+2023-04-27,Mashonaland West,0.502,10.9,0.35
+2023-04-28,Mashonaland West,0.423,7.9,0.72
+2023-04-29,Mashonaland West,0.498,48.7,0.72
+2023-04-30,Mashonaland West,0.434,4.6,0.53
+2023-05-01,Mashonaland West,0.51,44.6,0.3
+2023-05-02,Mashonaland West,0.506,34.9,0.33
+2023-05-03,Mashonaland West,0.486,47.6,0.66
+2023-05-04,Mashonaland West,0.487,43.1,0.46
+2023-05-05,Mashonaland West,0.443,11.5,0.31
+2023-05-06,Mashonaland West,0.524,7.2,0.23
+2023-05-07,Mashonaland West,0.475,48.5,0.55
+2023-05-08,Mashonaland West,0.556,32.0,0.77
+2023-05-09,Mashonaland West,0.538,39.9,0.3
+2023-05-10,Mashonaland West,0.442,44.6,0.23
+2023-05-11,Mashonaland West,0.452,42.0,0.67
+2023-05-12,Mashonaland West,0.538,1.9,0.78
+2023-05-13,Mashonaland West,0.443,32.4,0.41
+2023-05-14,Mashonaland West,0.529,1.6,0.59
+2023-05-15,Mashonaland West,0.5,5.8,0.21
+2023-05-16,Mashonaland West,0.535,30.2,0.75
+2023-05-17,Mashonaland West,0.543,18.0,0.79
+2023-05-18,Mashonaland West,0.41,32.2,0.27
+2023-05-19,Mashonaland West,0.463,6.3,0.44
+2023-05-20,Mashonaland West,0.507,39.7,0.31
+2023-05-21,Mashonaland West,0.527,42.6,0.7
+2023-05-22,Mashonaland West,0.474,15.9,0.2
+2023-05-23,Mashonaland West,0.472,44.3,0.54
+2023-05-24,Mashonaland West,0.51,11.3,0.32
+2023-05-25,Mashonaland West,0.552,23.2,0.72
+2023-05-26,Mashonaland West,0.542,27.0,0.5
+2023-05-27,Mashonaland West,0.547,47.4,0.59
+2023-05-28,Mashonaland West,0.464,49.6,0.26
+2023-05-29,Mashonaland West,0.415,23.3,0.51
+2023-05-30,Mashonaland West,0.467,10.2,0.41
+2023-05-31,Mashonaland West,0.453,47.5,0.44
+2023-06-01,Mashonaland West,0.507,34.2,0.69
+2023-06-02,Mashonaland West,0.489,3.7,0.78
+2023-06-03,Mashonaland West,0.543,47.8,0.71
+2023-06-04,Mashonaland West,0.49,48.9,0.79
+2023-06-05,Mashonaland West,0.468,5.8,0.54
+2023-06-06,Mashonaland West,0.42,28.9,0.22
+2023-06-07,Mashonaland West,0.593,13.4,0.22
+2023-06-08,Mashonaland West,0.483,35.1,0.32
+2023-06-09,Mashonaland West,0.5,46.6,0.26
+2023-06-10,Mashonaland West,0.51,9.6,0.54
+2023-06-11,Mashonaland West,0.559,41.2,0.75
+2023-06-12,Mashonaland West,0.552,24.2,0.3
+2023-06-13,Mashonaland West,0.435,20.2,0.57
+2023-06-14,Mashonaland West,0.46,0.2,0.44
+2023-06-15,Mashonaland West,0.46,20.0,0.36
+2023-06-16,Mashonaland West,0.554,34.8,0.78
+2023-06-17,Mashonaland West,0.492,22.4,0.45
+2023-06-18,Mashonaland West,0.466,42.8,0.35
+2023-06-19,Mashonaland West,0.493,40.6,0.42
+2023-06-20,Mashonaland West,0.488,9.9,0.64
+2023-06-21,Mashonaland West,0.523,23.4,0.58
+2023-06-22,Mashonaland West,0.552,44.7,0.62
+2023-06-23,Mashonaland West,0.575,13.3,0.69
+2023-06-24,Mashonaland West,0.489,7.5,0.27
+2023-06-25,Mashonaland West,0.558,10.7,0.35
+2023-06-26,Mashonaland West,0.568,22.3,0.45
+2023-06-27,Mashonaland West,0.626,13.8,0.79
+2023-06-28,Mashonaland West,0.486,17.9,0.78
+2023-06-29,Mashonaland West,0.514,35.7,0.52
+2023-06-30,Mashonaland West,0.5,11.9,0.71
+2023-07-01,Mashonaland West,0.45,17.4,0.71
+2023-07-02,Mashonaland West,0.456,35.0,0.41
+2023-07-03,Mashonaland West,0.477,49.1,0.28
+2023-07-04,Mashonaland West,0.513,20.7,0.36
+2023-07-05,Mashonaland West,0.521,34.1,0.65
+2023-07-06,Mashonaland West,0.4,23.0,0.25
+2023-07-07,Mashonaland West,0.513,48.0,0.39
+2023-07-08,Mashonaland West,0.464,6.4,0.67
+2023-07-09,Mashonaland West,0.581,22.3,0.52
+2023-07-10,Mashonaland West,0.515,25.8,0.26
+2023-07-11,Mashonaland West,0.452,18.3,0.21
+2023-07-12,Mashonaland West,0.528,10.9,0.76
+2023-07-13,Mashonaland West,0.631,19.0,0.49
+2023-07-14,Mashonaland West,0.55,32.2,0.4
+2023-07-15,Mashonaland West,0.504,37.4,0.65
+2023-07-16,Mashonaland West,0.525,16.8,0.69
+2023-07-17,Mashonaland West,0.463,16.5,0.22
+2023-07-18,Mashonaland West,0.461,31.1,0.71
+2023-07-19,Mashonaland West,0.471,47.3,0.74
+2023-07-20,Mashonaland West,0.518,40.0,0.38
+2023-07-21,Mashonaland West,0.508,47.6,0.33
+2023-07-22,Mashonaland West,0.525,44.2,0.25
+2023-07-23,Mashonaland West,0.584,16.1,0.58
+2023-07-24,Mashonaland West,0.466,24.5,0.68
+2023-07-25,Mashonaland West,0.582,13.1,0.66
+2023-07-26,Mashonaland West,0.47,34.3,0.3
+2023-07-27,Mashonaland West,0.454,2.7,0.75
+2023-07-28,Mashonaland West,0.474,13.5,0.25
+2023-07-29,Mashonaland West,0.486,7.6,0.23
+2023-07-30,Mashonaland West,0.441,14.9,0.74
+2023-07-31,Mashonaland West,0.493,39.9,0.49
+2023-08-01,Mashonaland West,0.525,9.0,0.22
+2023-08-02,Mashonaland West,0.517,42.6,0.59
+2023-08-03,Mashonaland West,0.459,13.0,0.25
+2023-08-04,Mashonaland West,0.44,1.1,0.66
+2023-08-05,Mashonaland West,0.489,24.9,0.53
+2023-08-06,Mashonaland West,0.542,45.5,0.67
+2023-08-07,Mashonaland West,0.389,49.5,0.22
+2023-08-08,Mashonaland West,0.404,2.6,0.51
+2023-08-09,Mashonaland West,0.527,1.3,0.71
+2023-08-10,Mashonaland West,0.476,21.5,0.56
+2023-08-11,Mashonaland West,0.453,3.0,0.37
+2023-08-12,Mashonaland West,0.505,38.0,0.72
+2023-08-13,Mashonaland West,0.523,32.7,0.51
+2023-08-14,Mashonaland West,0.479,48.6,0.64
+2023-08-15,Mashonaland West,0.469,45.7,0.34
+2023-08-16,Mashonaland West,0.529,7.2,0.35
+2023-08-17,Mashonaland West,0.474,14.0,0.35
+2023-08-18,Mashonaland West,0.399,7.4,0.31
+2023-08-19,Mashonaland West,0.543,32.4,0.46
+2023-08-20,Mashonaland West,0.475,24.0,0.43
+2023-08-21,Mashonaland West,0.469,6.0,0.63
+2023-08-22,Mashonaland West,0.481,31.3,0.7
+2023-08-23,Mashonaland West,0.412,30.7,0.58
+2023-08-24,Mashonaland West,0.446,6.4,0.24
+2023-08-25,Mashonaland West,0.445,18.8,0.69
+2023-08-26,Mashonaland West,0.473,19.0,0.34
+2023-08-27,Mashonaland West,0.6,2.2,0.32
+2023-08-28,Mashonaland West,0.519,7.4,0.56
+2023-08-29,Mashonaland West,0.465,45.9,0.55
+2023-08-30,Mashonaland West,0.529,24.8,0.5
+2023-08-31,Mashonaland West,0.444,6.8,0.25
+2023-09-01,Mashonaland West,0.469,7.9,0.71
+2023-09-02,Mashonaland West,0.463,47.3,0.79
+2023-09-03,Mashonaland West,0.603,47.7,0.36
+2023-09-04,Mashonaland West,0.584,27.5,0.7
+2023-09-05,Mashonaland West,0.422,5.3,0.79
+2023-09-06,Mashonaland West,0.57,10.2,0.23
+2023-09-07,Mashonaland West,0.496,15.6,0.22
+2023-09-08,Mashonaland West,0.566,34.4,0.32
+2023-09-09,Mashonaland West,0.549,4.8,0.42
+2023-09-10,Mashonaland West,0.419,43.1,0.61
+2023-09-11,Mashonaland West,0.543,12.6,0.75
+2023-09-12,Mashonaland West,0.549,34.1,0.5
+2023-09-13,Mashonaland West,0.497,47.5,0.43
+2023-09-14,Mashonaland West,0.529,45.4,0.72
+2023-09-15,Mashonaland West,0.5,30.7,0.43
+2023-09-16,Mashonaland West,0.514,26.7,0.42
+2023-09-17,Mashonaland West,0.431,46.4,0.43
+2023-09-18,Mashonaland West,0.554,4.2,0.54
+2023-09-19,Mashonaland West,0.496,10.4,0.67
+2023-09-20,Mashonaland West,0.5,40.8,0.55
+2023-09-21,Mashonaland West,0.461,45.2,0.72
+2023-09-22,Mashonaland West,0.426,39.7,0.6
+2023-09-23,Mashonaland West,0.474,25.7,0.67
+2023-09-24,Mashonaland West,0.454,21.4,0.39
+2023-09-25,Mashonaland West,0.468,49.1,0.46
+2023-09-26,Mashonaland West,0.471,13.0,0.54
+2023-09-27,Mashonaland West,0.558,39.8,0.34
+2023-09-28,Mashonaland West,0.55,49.2,0.71
+2023-09-29,Mashonaland West,0.413,22.0,0.54
+2023-09-30,Mashonaland West,0.527,19.8,0.42
+2023-10-01,Mashonaland West,0.499,23.7,0.31
+2023-10-02,Mashonaland West,0.535,13.9,0.43
+2023-10-03,Mashonaland West,0.509,23.6,0.25
+2023-10-04,Mashonaland West,0.58,47.3,0.57
+2023-10-05,Mashonaland West,0.501,18.4,0.41
+2023-10-06,Mashonaland West,0.496,12.5,0.63
+2023-10-07,Mashonaland West,0.465,47.3,0.41
+2023-10-08,Mashonaland West,0.549,15.4,0.5
+2023-10-09,Mashonaland West,0.529,47.7,0.72
+2023-10-10,Mashonaland West,0.523,48.6,0.48
+2023-10-11,Mashonaland West,0.532,44.0,0.27
+2023-10-12,Mashonaland West,0.551,41.8,0.69
+2023-10-13,Mashonaland West,0.457,27.9,0.69
+2023-10-14,Mashonaland West,0.623,4.0,0.24
+2023-10-15,Mashonaland West,0.476,6.6,0.39
+2023-10-16,Mashonaland West,0.556,0.5,0.45
+2023-10-17,Mashonaland West,0.545,46.4,0.39
+2023-10-18,Mashonaland West,0.533,0.7,0.53
+2023-10-19,Mashonaland West,0.637,46.5,0.71
+2023-10-20,Mashonaland West,0.422,21.3,0.36
+2023-10-21,Mashonaland West,0.495,3.0,0.3
+2023-10-22,Mashonaland West,0.436,12.0,0.58
+2023-10-23,Mashonaland West,0.435,45.3,0.37
+2023-10-24,Mashonaland West,0.543,17.1,0.74
+2023-10-25,Mashonaland West,0.517,14.2,0.47
+2023-10-26,Mashonaland West,0.494,19.4,0.53
+2023-10-27,Mashonaland West,0.46,39.5,0.55
+2023-10-28,Mashonaland West,0.542,0.4,0.32
+2023-10-29,Mashonaland West,0.529,28.3,0.48
+2023-10-30,Mashonaland West,0.467,22.5,0.74
+2023-10-31,Mashonaland West,0.378,36.2,0.66
+2023-11-01,Mashonaland West,0.756,102.4,0.52
+2023-11-02,Mashonaland West,0.792,71.9,0.41
+2023-11-03,Mashonaland West,0.838,157.0,0.56
+2023-11-04,Mashonaland West,0.795,137.5,0.56
+2023-11-05,Mashonaland West,0.808,139.8,0.49
+2023-11-06,Mashonaland West,0.883,113.4,0.36
+2023-11-07,Mashonaland West,0.784,154.4,0.68
+2023-11-08,Mashonaland West,0.699,53.4,0.73
+2023-11-09,Mashonaland West,0.756,127.5,0.76
+2023-11-10,Mashonaland West,0.759,67.3,0.63
+2023-11-11,Mashonaland West,0.815,93.5,0.56
+2023-11-12,Mashonaland West,0.802,108.2,0.68
+2023-11-13,Mashonaland West,0.768,88.9,0.28
+2023-11-14,Mashonaland West,0.877,135.7,0.41
+2023-11-15,Mashonaland West,0.779,91.7,0.73
+2023-11-16,Mashonaland West,0.829,140.0,0.63
+2023-11-17,Mashonaland West,0.866,117.6,0.65
+2023-11-18,Mashonaland West,0.781,136.7,0.22
+2023-11-19,Mashonaland West,0.807,64.5,0.58
+2023-11-20,Mashonaland West,0.771,90.0,0.37
+2023-11-21,Mashonaland West,0.794,120.9,0.43
+2023-11-22,Mashonaland West,0.686,61.3,0.41
+2023-11-23,Mashonaland West,0.783,75.9,0.79
+2023-11-24,Mashonaland West,0.838,104.5,0.24
+2023-11-25,Mashonaland West,0.876,75.1,0.33
+2023-11-26,Mashonaland West,0.803,107.8,0.29
+2023-11-27,Mashonaland West,0.707,146.1,0.65
+2023-11-28,Mashonaland West,0.724,181.5,0.76
+2023-11-29,Mashonaland West,0.756,101.2,0.3
+2023-11-30,Mashonaland West,0.757,94.1,0.6
+2023-12-01,Mashonaland West,0.852,103.0,0.24
+2023-12-02,Mashonaland West,0.87,154.1,0.51
+2023-12-03,Mashonaland West,0.744,93.1,0.69
+2023-12-04,Mashonaland West,0.834,88.6,0.23
+2023-12-05,Mashonaland West,0.822,186.7,0.57
+2023-12-06,Mashonaland West,0.755,146.0,0.58
+2023-12-07,Mashonaland West,0.896,100.6,0.7
+2023-12-08,Mashonaland West,0.799,154.2,0.29
+2023-12-09,Mashonaland West,0.742,78.9,0.27
+2023-12-10,Mashonaland West,0.849,65.2,0.78
+2023-12-11,Mashonaland West,0.827,98.4,0.74
+2023-12-12,Mashonaland West,0.876,192.2,0.35
+2023-12-13,Mashonaland West,0.74,126.9,0.21
+2023-12-14,Mashonaland West,0.858,133.6,0.34
+2023-12-15,Mashonaland West,0.824,86.1,0.63
+2023-12-16,Mashonaland West,0.846,56.2,0.59
+2023-12-17,Mashonaland West,0.836,55.9,0.27
+2023-12-18,Mashonaland West,0.766,174.3,0.24
+2023-12-19,Mashonaland West,0.777,189.5,0.58
+2023-12-20,Mashonaland West,0.817,199.0,0.38
+2023-12-21,Mashonaland West,0.76,170.7,0.57
+2023-12-22,Mashonaland West,0.778,195.9,0.65
+2023-12-23,Mashonaland West,0.781,109.7,0.6
+2023-12-24,Mashonaland West,0.787,75.3,0.67
+2023-12-25,Mashonaland West,0.735,199.5,0.61
+2023-12-26,Mashonaland West,0.813,103.9,0.77
+2023-12-27,Mashonaland West,0.734,56.5,0.6
+2023-12-28,Mashonaland West,0.818,141.1,0.46
+2023-12-29,Mashonaland West,0.755,155.4,0.75
+2023-12-30,Mashonaland West,0.741,182.9,0.38
+2023-12-31,Mashonaland West,0.8,59.2,0.37
+2022-01-01,Masvingo,0.565,184.6,0.51
+2022-01-02,Masvingo,0.67,65.5,0.29
+2022-01-03,Masvingo,0.533,179.9,0.75
+2022-01-04,Masvingo,0.523,170.0,0.71
+2022-01-05,Masvingo,0.622,170.5,0.46
+2022-01-06,Masvingo,0.68,176.3,0.36
+2022-01-07,Masvingo,0.654,67.0,0.74
+2022-01-08,Masvingo,0.686,196.4,0.57
+2022-01-09,Masvingo,0.636,174.2,0.31
+2022-01-10,Masvingo,0.661,77.8,0.36
+2022-01-11,Masvingo,0.639,179.7,0.53
+2022-01-12,Masvingo,0.717,77.8,0.62
+2022-01-13,Masvingo,0.568,183.0,0.36
+2022-01-14,Masvingo,0.572,126.9,0.44
+2022-01-15,Masvingo,0.659,58.2,0.36
+2022-01-16,Masvingo,0.55,173.5,0.32
+2022-01-17,Masvingo,0.523,52.7,0.25
+2022-01-18,Masvingo,0.55,153.4,0.73
+2022-01-19,Masvingo,0.621,90.1,0.38
+2022-01-20,Masvingo,0.591,103.7,0.62
+2022-01-21,Masvingo,0.572,163.1,0.54
+2022-01-22,Masvingo,0.65,133.5,0.47
+2022-01-23,Masvingo,0.59,143.7,0.63
+2022-01-24,Masvingo,0.569,111.3,0.47
+2022-01-25,Masvingo,0.595,55.6,0.47
+2022-01-26,Masvingo,0.57,160.3,0.46
+2022-01-27,Masvingo,0.586,173.8,0.5
+2022-01-28,Masvingo,0.572,173.3,0.22
+2022-01-29,Masvingo,0.612,74.7,0.4
+2022-01-30,Masvingo,0.577,75.3,0.6
+2022-01-31,Masvingo,0.634,89.5,0.68
+2022-02-01,Masvingo,0.624,144.9,0.33
+2022-02-02,Masvingo,0.546,173.2,0.43
+2022-02-03,Masvingo,0.637,166.9,0.72
+2022-02-04,Masvingo,0.579,121.8,0.58
+2022-02-05,Masvingo,0.584,164.2,0.57
+2022-02-06,Masvingo,0.599,165.0,0.42
+2022-02-07,Masvingo,0.665,180.5,0.63
+2022-02-08,Masvingo,0.647,129.6,0.45
+2022-02-09,Masvingo,0.66,87.2,0.7
+2022-02-10,Masvingo,0.606,128.0,0.74
+2022-02-11,Masvingo,0.591,53.2,0.74
+2022-02-12,Masvingo,0.669,55.4,0.61
+2022-02-13,Masvingo,0.54,57.7,0.41
+2022-02-14,Masvingo,0.615,194.5,0.56
+2022-02-15,Masvingo,0.637,153.9,0.32
+2022-02-16,Masvingo,0.728,176.5,0.66
+2022-02-17,Masvingo,0.541,196.4,0.75
+2022-02-18,Masvingo,0.579,128.9,0.69
+2022-02-19,Masvingo,0.605,176.4,0.47
+2022-02-20,Masvingo,0.563,139.5,0.78
+2022-02-21,Masvingo,0.542,90.1,0.29
+2022-02-22,Masvingo,0.62,158.1,0.58
+2022-02-23,Masvingo,0.579,172.2,0.63
+2022-02-24,Masvingo,0.6,56.1,0.5
+2022-02-25,Masvingo,0.627,138.3,0.45
+2022-02-26,Masvingo,0.53,52.1,0.43
+2022-02-27,Masvingo,0.619,127.1,0.79
+2022-02-28,Masvingo,0.694,124.7,0.72
+2022-03-01,Masvingo,0.508,58.4,0.24
+2022-03-02,Masvingo,0.615,85.6,0.32
+2022-03-03,Masvingo,0.624,164.2,0.38
+2022-03-04,Masvingo,0.675,192.3,0.22
+2022-03-05,Masvingo,0.64,91.7,0.65
+2022-03-06,Masvingo,0.598,173.0,0.55
+2022-03-07,Masvingo,0.597,104.7,0.56
+2022-03-08,Masvingo,0.62,121.1,0.7
+2022-03-09,Masvingo,0.542,50.7,0.66
+2022-03-10,Masvingo,0.609,191.5,0.65
+2022-03-11,Masvingo,0.614,86.5,0.69
+2022-03-12,Masvingo,0.627,173.8,0.35
+2022-03-13,Masvingo,0.687,176.8,0.63
+2022-03-14,Masvingo,0.605,68.4,0.4
+2022-03-15,Masvingo,0.545,167.8,0.73
+2022-03-16,Masvingo,0.544,60.6,0.58
+2022-03-17,Masvingo,0.619,134.0,0.75
+2022-03-18,Masvingo,0.657,147.0,0.71
+2022-03-19,Masvingo,0.677,68.9,0.26
+2022-03-20,Masvingo,0.661,165.8,0.61
+2022-03-21,Masvingo,0.649,175.3,0.49
+2022-03-22,Masvingo,0.589,138.3,0.3
+2022-03-23,Masvingo,0.595,126.5,0.26
+2022-03-24,Masvingo,0.565,143.6,0.49
+2022-03-25,Masvingo,0.614,69.3,0.49
+2022-03-26,Masvingo,0.616,75.2,0.69
+2022-03-27,Masvingo,0.617,132.3,0.66
+2022-03-28,Masvingo,0.584,187.4,0.47
+2022-03-29,Masvingo,0.647,154.5,0.71
+2022-03-30,Masvingo,0.532,165.8,0.31
+2022-03-31,Masvingo,0.536,104.1,0.31
+2022-04-01,Masvingo,0.306,42.6,0.43
+2022-04-02,Masvingo,0.365,26.5,0.63
+2022-04-03,Masvingo,0.284,43.2,0.68
+2022-04-04,Masvingo,0.292,24.6,0.58
+2022-04-05,Masvingo,0.278,18.5,0.41
+2022-04-06,Masvingo,0.34,38.2,0.25
+2022-04-07,Masvingo,0.314,19.9,0.25
+2022-04-08,Masvingo,0.235,49.6,0.7
+2022-04-09,Masvingo,0.316,30.2,0.36
+2022-04-10,Masvingo,0.345,14.8,0.53
+2022-04-11,Masvingo,0.34,5.2,0.43
+2022-04-12,Masvingo,0.227,5.5,0.67
+2022-04-13,Masvingo,0.335,37.5,0.36
+2022-04-14,Masvingo,0.29,11.8,0.7
+2022-04-15,Masvingo,0.311,8.0,0.31
+2022-04-16,Masvingo,0.32,26.7,0.28
+2022-04-17,Masvingo,0.219,39.5,0.34
+2022-04-18,Masvingo,0.237,25.8,0.77
+2022-04-19,Masvingo,0.338,31.2,0.41
+2022-04-20,Masvingo,0.34,4.6,0.22
+2022-04-21,Masvingo,0.277,5.2,0.54
+2022-04-22,Masvingo,0.37,40.3,0.46
+2022-04-23,Masvingo,0.293,9.9,0.37
+2022-04-24,Masvingo,0.309,28.8,0.26
+2022-04-25,Masvingo,0.249,33.2,0.22
+2022-04-26,Masvingo,0.309,40.0,0.21
+2022-04-27,Masvingo,0.306,32.4,0.44
+2022-04-28,Masvingo,0.198,47.8,0.22
+2022-04-29,Masvingo,0.341,13.4,0.6
+2022-04-30,Masvingo,0.297,32.8,0.2
+2022-05-01,Masvingo,0.299,46.8,0.33
+2022-05-02,Masvingo,0.263,1.3,0.52
+2022-05-03,Masvingo,0.286,25.2,0.68
+2022-05-04,Masvingo,0.246,2.8,0.33
+2022-05-05,Masvingo,0.34,47.2,0.48
+2022-05-06,Masvingo,0.328,27.1,0.52
+2022-05-07,Masvingo,0.327,34.9,0.28
+2022-05-08,Masvingo,0.327,38.5,0.64
+2022-05-09,Masvingo,0.325,43.7,0.73
+2022-05-10,Masvingo,0.288,43.0,0.22
+2022-05-11,Masvingo,0.306,15.7,0.39
+2022-05-12,Masvingo,0.243,20.2,0.63
+2022-05-13,Masvingo,0.243,5.9,0.49
+2022-05-14,Masvingo,0.309,18.8,0.21
+2022-05-15,Masvingo,0.331,2.1,0.78
+2022-05-16,Masvingo,0.371,44.8,0.34
+2022-05-17,Masvingo,0.34,4.2,0.56
+2022-05-18,Masvingo,0.447,45.7,0.55
+2022-05-19,Masvingo,0.292,38.5,0.8
+2022-05-20,Masvingo,0.347,8.5,0.79
+2022-05-21,Masvingo,0.247,47.2,0.66
+2022-05-22,Masvingo,0.386,4.9,0.62
+2022-05-23,Masvingo,0.297,38.6,0.39
+2022-05-24,Masvingo,0.279,8.1,0.38
+2022-05-25,Masvingo,0.294,41.9,0.65
+2022-05-26,Masvingo,0.347,49.6,0.36
+2022-05-27,Masvingo,0.392,31.6,0.51
+2022-05-28,Masvingo,0.29,7.4,0.6
+2022-05-29,Masvingo,0.316,24.7,0.39
+2022-05-30,Masvingo,0.221,34.1,0.27
+2022-05-31,Masvingo,0.251,34.7,0.53
+2022-06-01,Masvingo,0.263,17.2,0.53
+2022-06-02,Masvingo,0.345,7.9,0.57
+2022-06-03,Masvingo,0.252,30.0,0.64
+2022-06-04,Masvingo,0.349,33.5,0.52
+2022-06-05,Masvingo,0.283,7.2,0.2
+2022-06-06,Masvingo,0.313,11.1,0.24
+2022-06-07,Masvingo,0.285,0.5,0.27
+2022-06-08,Masvingo,0.331,42.1,0.49
+2022-06-09,Masvingo,0.281,21.3,0.4
+2022-06-10,Masvingo,0.312,46.4,0.77
+2022-06-11,Masvingo,0.262,1.6,0.41
+2022-06-12,Masvingo,0.216,4.6,0.25
+2022-06-13,Masvingo,0.374,9.3,0.55
+2022-06-14,Masvingo,0.328,17.4,0.75
+2022-06-15,Masvingo,0.294,13.8,0.27
+2022-06-16,Masvingo,0.222,25.8,0.24
+2022-06-17,Masvingo,0.295,20.5,0.43
+2022-06-18,Masvingo,0.181,12.9,0.7
+2022-06-19,Masvingo,0.296,46.4,0.55
+2022-06-20,Masvingo,0.258,20.9,0.28
+2022-06-21,Masvingo,0.28,25.4,0.33
+2022-06-22,Masvingo,0.279,15.7,0.55
+2022-06-23,Masvingo,0.309,4.4,0.23
+2022-06-24,Masvingo,0.371,43.7,0.55
+2022-06-25,Masvingo,0.243,13.1,0.51
+2022-06-26,Masvingo,0.337,44.3,0.43
+2022-06-27,Masvingo,0.345,8.9,0.63
+2022-06-28,Masvingo,0.234,6.5,0.4
+2022-06-29,Masvingo,0.283,6.9,0.42
+2022-06-30,Masvingo,0.331,33.6,0.42
+2022-07-01,Masvingo,0.35,48.4,0.32
+2022-07-02,Masvingo,0.265,3.6,0.63
+2022-07-03,Masvingo,0.226,44.1,0.54
+2022-07-04,Masvingo,0.243,49.2,0.52
+2022-07-05,Masvingo,0.349,38.0,0.75
+2022-07-06,Masvingo,0.315,22.8,0.65
+2022-07-07,Masvingo,0.287,28.6,0.28
+2022-07-08,Masvingo,0.309,32.2,0.63
+2022-07-09,Masvingo,0.245,39.8,0.29
+2022-07-10,Masvingo,0.212,35.1,0.36
+2022-07-11,Masvingo,0.267,4.6,0.36
+2022-07-12,Masvingo,0.359,39.6,0.34
+2022-07-13,Masvingo,0.248,2.5,0.24
+2022-07-14,Masvingo,0.283,33.9,0.32
+2022-07-15,Masvingo,0.417,5.8,0.57
+2022-07-16,Masvingo,0.237,45.1,0.2
+2022-07-17,Masvingo,0.218,23.8,0.2
+2022-07-18,Masvingo,0.271,3.3,0.21
+2022-07-19,Masvingo,0.295,46.5,0.7
+2022-07-20,Masvingo,0.289,4.2,0.46
+2022-07-21,Masvingo,0.34,20.0,0.31
+2022-07-22,Masvingo,0.261,0.5,0.54
+2022-07-23,Masvingo,0.185,12.8,0.4
+2022-07-24,Masvingo,0.201,25.0,0.41
+2022-07-25,Masvingo,0.253,17.9,0.32
+2022-07-26,Masvingo,0.23,35.9,0.46
+2022-07-27,Masvingo,0.326,47.7,0.29
+2022-07-28,Masvingo,0.245,17.3,0.67
+2022-07-29,Masvingo,0.277,44.6,0.67
+2022-07-30,Masvingo,0.354,12.5,0.25
+2022-07-31,Masvingo,0.306,26.8,0.4
+2022-08-01,Masvingo,0.357,33.0,0.56
+2022-08-02,Masvingo,0.246,14.2,0.69
+2022-08-03,Masvingo,0.296,20.8,0.24
+2022-08-04,Masvingo,0.172,8.4,0.46
+2022-08-05,Masvingo,0.362,48.7,0.49
+2022-08-06,Masvingo,0.232,39.7,0.71
+2022-08-07,Masvingo,0.265,7.5,0.28
+2022-08-08,Masvingo,0.348,14.3,0.72
+2022-08-09,Masvingo,0.259,37.8,0.63
+2022-08-10,Masvingo,0.231,11.4,0.63
+2022-08-11,Masvingo,0.277,27.8,0.63
+2022-08-12,Masvingo,0.359,2.0,0.51
+2022-08-13,Masvingo,0.263,21.9,0.49
+2022-08-14,Masvingo,0.312,47.4,0.35
+2022-08-15,Masvingo,0.289,27.1,0.2
+2022-08-16,Masvingo,0.349,44.7,0.71
+2022-08-17,Masvingo,0.28,5.5,0.61
+2022-08-18,Masvingo,0.232,11.8,0.36
+2022-08-19,Masvingo,0.248,25.0,0.34
+2022-08-20,Masvingo,0.297,2.5,0.55
+2022-08-21,Masvingo,0.367,19.3,0.35
+2022-08-22,Masvingo,0.264,6.3,0.41
+2022-08-23,Masvingo,0.277,34.4,0.72
+2022-08-24,Masvingo,0.3,29.9,0.22
+2022-08-25,Masvingo,0.291,36.1,0.66
+2022-08-26,Masvingo,0.394,46.2,0.33
+2022-08-27,Masvingo,0.303,6.0,0.49
+2022-08-28,Masvingo,0.314,43.1,0.44
+2022-08-29,Masvingo,0.269,2.4,0.37
+2022-08-30,Masvingo,0.337,42.3,0.22
+2022-08-31,Masvingo,0.265,10.2,0.74
+2022-09-01,Masvingo,0.339,45.7,0.32
+2022-09-02,Masvingo,0.346,7.8,0.24
+2022-09-03,Masvingo,0.294,39.2,0.38
+2022-09-04,Masvingo,0.356,43.8,0.64
+2022-09-05,Masvingo,0.311,8.2,0.69
+2022-09-06,Masvingo,0.297,40.4,0.3
+2022-09-07,Masvingo,0.357,27.4,0.27
+2022-09-08,Masvingo,0.287,30.6,0.36
+2022-09-09,Masvingo,0.369,27.1,0.57
+2022-09-10,Masvingo,0.301,14.6,0.22
+2022-09-11,Masvingo,0.312,22.6,0.56
+2022-09-12,Masvingo,0.354,10.6,0.49
+2022-09-13,Masvingo,0.307,7.5,0.23
+2022-09-14,Masvingo,0.33,36.7,0.31
+2022-09-15,Masvingo,0.278,8.4,0.59
+2022-09-16,Masvingo,0.336,37.7,0.65
+2022-09-17,Masvingo,0.33,42.5,0.62
+2022-09-18,Masvingo,0.331,37.4,0.76
+2022-09-19,Masvingo,0.29,6.8,0.36
+2022-09-20,Masvingo,0.282,34.4,0.51
+2022-09-21,Masvingo,0.307,47.7,0.68
+2022-09-22,Masvingo,0.371,3.1,0.73
+2022-09-23,Masvingo,0.308,0.2,0.62
+2022-09-24,Masvingo,0.323,11.5,0.69
+2022-09-25,Masvingo,0.296,48.6,0.67
+2022-09-26,Masvingo,0.32,9.6,0.76
+2022-09-27,Masvingo,0.278,45.5,0.49
+2022-09-28,Masvingo,0.297,7.2,0.56
+2022-09-29,Masvingo,0.346,1.6,0.39
+2022-09-30,Masvingo,0.247,38.1,0.8
+2022-10-01,Masvingo,0.321,24.5,0.32
+2022-10-02,Masvingo,0.329,8.8,0.32
+2022-10-03,Masvingo,0.338,23.9,0.44
+2022-10-04,Masvingo,0.316,19.4,0.74
+2022-10-05,Masvingo,0.312,36.4,0.31
+2022-10-06,Masvingo,0.231,9.4,0.52
+2022-10-07,Masvingo,0.363,3.0,0.63
+2022-10-08,Masvingo,0.255,27.7,0.74
+2022-10-09,Masvingo,0.28,24.1,0.61
+2022-10-10,Masvingo,0.264,0.5,0.43
+2022-10-11,Masvingo,0.3,22.4,0.53
+2022-10-12,Masvingo,0.311,36.5,0.66
+2022-10-13,Masvingo,0.312,20.4,0.71
+2022-10-14,Masvingo,0.288,24.0,0.51
+2022-10-15,Masvingo,0.27,34.1,0.54
+2022-10-16,Masvingo,0.281,15.1,0.31
+2022-10-17,Masvingo,0.262,49.5,0.45
+2022-10-18,Masvingo,0.292,47.1,0.67
+2022-10-19,Masvingo,0.306,41.6,0.63
+2022-10-20,Masvingo,0.343,43.9,0.67
+2022-10-21,Masvingo,0.298,10.0,0.25
+2022-10-22,Masvingo,0.302,36.2,0.73
+2022-10-23,Masvingo,0.261,23.9,0.64
+2022-10-24,Masvingo,0.342,12.9,0.37
+2022-10-25,Masvingo,0.308,25.0,0.5
+2022-10-26,Masvingo,0.259,35.4,0.43
+2022-10-27,Masvingo,0.292,12.8,0.68
+2022-10-28,Masvingo,0.329,20.7,0.29
+2022-10-29,Masvingo,0.314,26.7,0.24
+2022-10-30,Masvingo,0.197,3.6,0.69
+2022-10-31,Masvingo,0.312,12.3,0.42
+2022-11-01,Masvingo,0.637,120.3,0.49
+2022-11-02,Masvingo,0.559,83.5,0.29
+2022-11-03,Masvingo,0.591,192.7,0.31
+2022-11-04,Masvingo,0.674,61.8,0.68
+2022-11-05,Masvingo,0.591,51.8,0.67
+2022-11-06,Masvingo,0.533,125.0,0.46
+2022-11-07,Masvingo,0.586,128.1,0.79
+2022-11-08,Masvingo,0.708,153.3,0.6
+2022-11-09,Masvingo,0.492,56.8,0.41
+2022-11-10,Masvingo,0.62,196.0,0.32
+2022-11-11,Masvingo,0.698,60.5,0.24
+2022-11-12,Masvingo,0.565,108.2,0.71
+2022-11-13,Masvingo,0.591,113.6,0.76
+2022-11-14,Masvingo,0.564,179.1,0.71
+2022-11-15,Masvingo,0.663,138.3,0.3
+2022-11-16,Masvingo,0.593,78.8,0.21
+2022-11-17,Masvingo,0.62,70.0,0.24
+2022-11-18,Masvingo,0.536,77.9,0.56
+2022-11-19,Masvingo,0.544,141.5,0.26
+2022-11-20,Masvingo,0.561,158.9,0.63
+2022-11-21,Masvingo,0.687,55.0,0.26
+2022-11-22,Masvingo,0.562,106.5,0.43
+2022-11-23,Masvingo,0.542,72.3,0.61
+2022-11-24,Masvingo,0.489,80.1,0.33
+2022-11-25,Masvingo,0.589,89.4,0.27
+2022-11-26,Masvingo,0.553,188.6,0.79
+2022-11-27,Masvingo,0.601,166.0,0.58
+2022-11-28,Masvingo,0.589,113.6,0.4
+2022-11-29,Masvingo,0.658,131.6,0.37
+2022-11-30,Masvingo,0.637,130.9,0.35
+2022-12-01,Masvingo,0.726,121.3,0.37
+2022-12-02,Masvingo,0.611,127.1,0.67
+2022-12-03,Masvingo,0.615,158.4,0.6
+2022-12-04,Masvingo,0.608,73.1,0.4
+2022-12-05,Masvingo,0.612,134.9,0.38
+2022-12-06,Masvingo,0.602,158.1,0.32
+2022-12-07,Masvingo,0.556,177.1,0.48
+2022-12-08,Masvingo,0.604,96.0,0.57
+2022-12-09,Masvingo,0.692,61.0,0.8
+2022-12-10,Masvingo,0.634,79.9,0.56
+2022-12-11,Masvingo,0.68,196.3,0.57
+2022-12-12,Masvingo,0.553,114.2,0.65
+2022-12-13,Masvingo,0.714,136.9,0.55
+2022-12-14,Masvingo,0.589,154.7,0.59
+2022-12-15,Masvingo,0.565,164.3,0.77
+2022-12-16,Masvingo,0.55,73.2,0.61
+2022-12-17,Masvingo,0.666,101.8,0.71
+2022-12-18,Masvingo,0.644,182.0,0.61
+2022-12-19,Masvingo,0.638,143.7,0.77
+2022-12-20,Masvingo,0.599,179.8,0.59
+2022-12-21,Masvingo,0.519,60.5,0.55
+2022-12-22,Masvingo,0.576,193.7,0.68
+2022-12-23,Masvingo,0.481,97.0,0.63
+2022-12-24,Masvingo,0.683,148.8,0.24
+2022-12-25,Masvingo,0.654,169.7,0.36
+2022-12-26,Masvingo,0.662,150.3,0.74
+2022-12-27,Masvingo,0.601,114.6,0.52
+2022-12-28,Masvingo,0.572,62.7,0.42
+2022-12-29,Masvingo,0.504,161.0,0.36
+2022-12-30,Masvingo,0.572,92.8,0.31
+2022-12-31,Masvingo,0.609,82.4,0.53
+2023-01-01,Masvingo,0.68,124.4,0.23
+2023-01-02,Masvingo,0.649,171.6,0.33
+2023-01-03,Masvingo,0.639,163.7,0.39
+2023-01-04,Masvingo,0.582,105.2,0.69
+2023-01-05,Masvingo,0.655,147.5,0.28
+2023-01-06,Masvingo,0.607,91.5,0.58
+2023-01-07,Masvingo,0.59,195.4,0.55
+2023-01-08,Masvingo,0.585,105.6,0.7
+2023-01-09,Masvingo,0.665,176.3,0.74
+2023-01-10,Masvingo,0.629,60.3,0.6
+2023-01-11,Masvingo,0.543,104.0,0.3
+2023-01-12,Masvingo,0.705,132.2,0.44
+2023-01-13,Masvingo,0.613,60.7,0.5
+2023-01-14,Masvingo,0.584,128.3,0.56
+2023-01-15,Masvingo,0.523,129.6,0.42
+2023-01-16,Masvingo,0.609,119.9,0.28
+2023-01-17,Masvingo,0.662,87.7,0.53
+2023-01-18,Masvingo,0.546,173.6,0.74
+2023-01-19,Masvingo,0.641,175.2,0.2
+2023-01-20,Masvingo,0.583,56.0,0.27
+2023-01-21,Masvingo,0.534,111.7,0.33
+2023-01-22,Masvingo,0.504,189.8,0.26
+2023-01-23,Masvingo,0.642,136.6,0.58
+2023-01-24,Masvingo,0.603,76.9,0.67
+2023-01-25,Masvingo,0.581,147.5,0.61
+2023-01-26,Masvingo,0.533,171.9,0.47
+2023-01-27,Masvingo,0.635,77.0,0.28
+2023-01-28,Masvingo,0.558,105.6,0.23
+2023-01-29,Masvingo,0.651,122.1,0.65
+2023-01-30,Masvingo,0.587,67.7,0.27
+2023-01-31,Masvingo,0.546,67.7,0.21
+2023-02-01,Masvingo,0.573,142.8,0.48
+2023-02-02,Masvingo,0.632,135.9,0.69
+2023-02-03,Masvingo,0.523,142.8,0.49
+2023-02-04,Masvingo,0.66,182.2,0.52
+2023-02-05,Masvingo,0.605,154.8,0.69
+2023-02-06,Masvingo,0.537,152.9,0.37
+2023-02-07,Masvingo,0.619,151.1,0.38
+2023-02-08,Masvingo,0.65,63.5,0.22
+2023-02-09,Masvingo,0.569,147.9,0.47
+2023-02-10,Masvingo,0.61,110.9,0.53
+2023-02-11,Masvingo,0.637,73.8,0.69
+2023-02-12,Masvingo,0.645,171.3,0.54
+2023-02-13,Masvingo,0.637,183.3,0.33
+2023-02-14,Masvingo,0.618,61.1,0.47
+2023-02-15,Masvingo,0.507,144.6,0.67
+2023-02-16,Masvingo,0.567,108.6,0.59
+2023-02-17,Masvingo,0.646,65.1,0.72
+2023-02-18,Masvingo,0.645,112.5,0.4
+2023-02-19,Masvingo,0.572,64.2,0.49
+2023-02-20,Masvingo,0.565,112.4,0.73
+2023-02-21,Masvingo,0.612,186.7,0.62
+2023-02-22,Masvingo,0.63,143.7,0.42
+2023-02-23,Masvingo,0.593,92.4,0.23
+2023-02-24,Masvingo,0.62,160.7,0.25
+2023-02-25,Masvingo,0.654,120.9,0.61
+2023-02-26,Masvingo,0.58,175.3,0.75
+2023-02-27,Masvingo,0.59,145.6,0.37
+2023-02-28,Masvingo,0.649,120.2,0.69
+2023-03-01,Masvingo,0.557,122.8,0.69
+2023-03-02,Masvingo,0.692,109.7,0.38
+2023-03-03,Masvingo,0.552,130.1,0.66
+2023-03-04,Masvingo,0.638,169.3,0.51
+2023-03-05,Masvingo,0.5,61.5,0.4
+2023-03-06,Masvingo,0.618,108.4,0.41
+2023-03-07,Masvingo,0.596,147.2,0.67
+2023-03-08,Masvingo,0.675,122.1,0.77
+2023-03-09,Masvingo,0.658,68.4,0.58
+2023-03-10,Masvingo,0.564,183.1,0.56
+2023-03-11,Masvingo,0.604,163.4,0.73
+2023-03-12,Masvingo,0.619,60.5,0.53
+2023-03-13,Masvingo,0.578,103.0,0.39
+2023-03-14,Masvingo,0.631,189.3,0.5
+2023-03-15,Masvingo,0.563,80.9,0.64
+2023-03-16,Masvingo,0.531,98.3,0.76
+2023-03-17,Masvingo,0.583,94.9,0.55
+2023-03-18,Masvingo,0.714,54.9,0.59
+2023-03-19,Masvingo,0.492,66.6,0.21
+2023-03-20,Masvingo,0.567,142.9,0.74
+2023-03-21,Masvingo,0.705,182.4,0.4
+2023-03-22,Masvingo,0.602,133.6,0.7
+2023-03-23,Masvingo,0.591,170.1,0.78
+2023-03-24,Masvingo,0.618,68.6,0.58
+2023-03-25,Masvingo,0.585,177.1,0.42
+2023-03-26,Masvingo,0.655,197.1,0.55
+2023-03-27,Masvingo,0.683,176.4,0.64
+2023-03-28,Masvingo,0.642,176.1,0.38
+2023-03-29,Masvingo,0.622,131.8,0.77
+2023-03-30,Masvingo,0.651,194.7,0.57
+2023-03-31,Masvingo,0.562,150.2,0.76
+2023-04-01,Masvingo,0.247,39.6,0.7
+2023-04-02,Masvingo,0.299,44.7,0.62
+2023-04-03,Masvingo,0.308,13.7,0.29
+2023-04-04,Masvingo,0.285,21.6,0.76
+2023-04-05,Masvingo,0.282,12.4,0.45
+2023-04-06,Masvingo,0.332,25.1,0.76
+2023-04-07,Masvingo,0.241,24.4,0.35
+2023-04-08,Masvingo,0.234,13.1,0.77
+2023-04-09,Masvingo,0.277,10.1,0.47
+2023-04-10,Masvingo,0.324,47.2,0.49
+2023-04-11,Masvingo,0.261,22.9,0.25
+2023-04-12,Masvingo,0.299,33.3,0.27
+2023-04-13,Masvingo,0.351,9.0,0.74
+2023-04-14,Masvingo,0.257,2.9,0.5
+2023-04-15,Masvingo,0.248,14.2,0.45
+2023-04-16,Masvingo,0.288,41.0,0.29
+2023-04-17,Masvingo,0.334,2.3,0.54
+2023-04-18,Masvingo,0.328,24.2,0.76
+2023-04-19,Masvingo,0.255,26.5,0.22
+2023-04-20,Masvingo,0.368,10.3,0.69
+2023-04-21,Masvingo,0.262,13.0,0.68
+2023-04-22,Masvingo,0.309,45.9,0.27
+2023-04-23,Masvingo,0.331,40.8,0.24
+2023-04-24,Masvingo,0.293,12.2,0.45
+2023-04-25,Masvingo,0.254,34.1,0.59
+2023-04-26,Masvingo,0.23,0.4,0.38
+2023-04-27,Masvingo,0.27,2.7,0.31
+2023-04-28,Masvingo,0.234,45.2,0.65
+2023-04-29,Masvingo,0.279,49.1,0.2
+2023-04-30,Masvingo,0.189,27.5,0.43
+2023-05-01,Masvingo,0.39,17.0,0.25
+2023-05-02,Masvingo,0.275,5.3,0.6
+2023-05-03,Masvingo,0.319,40.6,0.5
+2023-05-04,Masvingo,0.32,45.8,0.58
+2023-05-05,Masvingo,0.248,24.5,0.25
+2023-05-06,Masvingo,0.311,9.0,0.23
+2023-05-07,Masvingo,0.299,34.6,0.71
+2023-05-08,Masvingo,0.226,21.7,0.48
+2023-05-09,Masvingo,0.294,30.4,0.4
+2023-05-10,Masvingo,0.384,48.8,0.42
+2023-05-11,Masvingo,0.292,27.0,0.72
+2023-05-12,Masvingo,0.324,49.1,0.59
+2023-05-13,Masvingo,0.268,8.9,0.54
+2023-05-14,Masvingo,0.334,44.8,0.56
+2023-05-15,Masvingo,0.265,17.8,0.68
+2023-05-16,Masvingo,0.338,40.6,0.74
+2023-05-17,Masvingo,0.299,16.3,0.57
+2023-05-18,Masvingo,0.365,14.4,0.5
+2023-05-19,Masvingo,0.391,43.3,0.6
+2023-05-20,Masvingo,0.298,2.7,0.45
+2023-05-21,Masvingo,0.295,30.0,0.51
+2023-05-22,Masvingo,0.323,15.5,0.33
+2023-05-23,Masvingo,0.292,16.3,0.73
+2023-05-24,Masvingo,0.253,29.6,0.3
+2023-05-25,Masvingo,0.289,27.4,0.47
+2023-05-26,Masvingo,0.25,8.9,0.56
+2023-05-27,Masvingo,0.298,7.5,0.44
+2023-05-28,Masvingo,0.305,12.6,0.51
+2023-05-29,Masvingo,0.281,37.4,0.76
+2023-05-30,Masvingo,0.219,49.3,0.49
+2023-05-31,Masvingo,0.3,30.7,0.36
+2023-06-01,Masvingo,0.279,26.5,0.5
+2023-06-02,Masvingo,0.311,47.8,0.54
+2023-06-03,Masvingo,0.308,22.8,0.69
+2023-06-04,Masvingo,0.394,42.1,0.75
+2023-06-05,Masvingo,0.334,17.7,0.3
+2023-06-06,Masvingo,0.282,10.0,0.54
+2023-06-07,Masvingo,0.3,5.1,0.6
+2023-06-08,Masvingo,0.392,37.7,0.31
+2023-06-09,Masvingo,0.237,25.5,0.21
+2023-06-10,Masvingo,0.295,21.7,0.79
+2023-06-11,Masvingo,0.312,24.9,0.5
+2023-06-12,Masvingo,0.338,16.5,0.63
+2023-06-13,Masvingo,0.329,46.6,0.38
+2023-06-14,Masvingo,0.237,7.5,0.68
+2023-06-15,Masvingo,0.271,32.7,0.33
+2023-06-16,Masvingo,0.246,32.9,0.25
+2023-06-17,Masvingo,0.285,19.4,0.28
+2023-06-18,Masvingo,0.243,13.6,0.35
+2023-06-19,Masvingo,0.298,19.4,0.69
+2023-06-20,Masvingo,0.377,41.8,0.57
+2023-06-21,Masvingo,0.323,2.3,0.68
+2023-06-22,Masvingo,0.274,22.2,0.38
+2023-06-23,Masvingo,0.457,42.2,0.58
+2023-06-24,Masvingo,0.269,17.3,0.39
+2023-06-25,Masvingo,0.293,23.9,0.72
+2023-06-26,Masvingo,0.3,32.2,0.64
+2023-06-27,Masvingo,0.412,17.7,0.5
+2023-06-28,Masvingo,0.347,39.2,0.74
+2023-06-29,Masvingo,0.326,7.5,0.49
+2023-06-30,Masvingo,0.245,21.4,0.57
+2023-07-01,Masvingo,0.37,31.6,0.34
+2023-07-02,Masvingo,0.379,20.2,0.27
+2023-07-03,Masvingo,0.281,10.5,0.57
+2023-07-04,Masvingo,0.317,35.2,0.52
+2023-07-05,Masvingo,0.374,46.3,0.41
+2023-07-06,Masvingo,0.26,42.2,0.72
+2023-07-07,Masvingo,0.28,42.3,0.74
+2023-07-08,Masvingo,0.305,24.5,0.54
+2023-07-09,Masvingo,0.353,13.0,0.23
+2023-07-10,Masvingo,0.341,38.3,0.57
+2023-07-11,Masvingo,0.229,25.5,0.61
+2023-07-12,Masvingo,0.411,45.4,0.36
+2023-07-13,Masvingo,0.286,11.8,0.32
+2023-07-14,Masvingo,0.334,32.8,0.78
+2023-07-15,Masvingo,0.258,28.5,0.47
+2023-07-16,Masvingo,0.26,21.7,0.28
+2023-07-17,Masvingo,0.329,49.1,0.66
+2023-07-18,Masvingo,0.346,28.5,0.48
+2023-07-19,Masvingo,0.324,14.1,0.59
+2023-07-20,Masvingo,0.348,13.8,0.69
+2023-07-21,Masvingo,0.266,15.0,0.54
+2023-07-22,Masvingo,0.296,20.4,0.39
+2023-07-23,Masvingo,0.377,13.3,0.69
+2023-07-24,Masvingo,0.299,7.1,0.22
+2023-07-25,Masvingo,0.258,36.2,0.5
+2023-07-26,Masvingo,0.319,19.7,0.64
+2023-07-27,Masvingo,0.339,26.0,0.45
+2023-07-28,Masvingo,0.309,49.0,0.36
+2023-07-29,Masvingo,0.239,3.7,0.32
+2023-07-30,Masvingo,0.279,8.2,0.28
+2023-07-31,Masvingo,0.328,30.6,0.48
+2023-08-01,Masvingo,0.315,11.6,0.34
+2023-08-02,Masvingo,0.269,19.3,0.26
+2023-08-03,Masvingo,0.268,14.1,0.48
+2023-08-04,Masvingo,0.391,41.5,0.58
+2023-08-05,Masvingo,0.232,42.0,0.31
+2023-08-06,Masvingo,0.266,36.0,0.41
+2023-08-07,Masvingo,0.28,30.6,0.57
+2023-08-08,Masvingo,0.305,15.6,0.42
+2023-08-09,Masvingo,0.399,12.6,0.39
+2023-08-10,Masvingo,0.307,15.7,0.55
+2023-08-11,Masvingo,0.178,9.0,0.79
+2023-08-12,Masvingo,0.332,27.2,0.23
+2023-08-13,Masvingo,0.35,3.7,0.58
+2023-08-14,Masvingo,0.324,35.0,0.42
+2023-08-15,Masvingo,0.416,6.2,0.76
+2023-08-16,Masvingo,0.297,30.0,0.68
+2023-08-17,Masvingo,0.302,15.4,0.74
+2023-08-18,Masvingo,0.292,2.5,0.29
+2023-08-19,Masvingo,0.315,26.0,0.32
+2023-08-20,Masvingo,0.315,1.8,0.32
+2023-08-21,Masvingo,0.31,47.1,0.66
+2023-08-22,Masvingo,0.44,23.0,0.49
+2023-08-23,Masvingo,0.419,27.6,0.33
+2023-08-24,Masvingo,0.3,11.0,0.78
+2023-08-25,Masvingo,0.237,35.5,0.66
+2023-08-26,Masvingo,0.396,33.4,0.6
+2023-08-27,Masvingo,0.282,25.3,0.56
+2023-08-28,Masvingo,0.396,45.7,0.42
+2023-08-29,Masvingo,0.269,26.6,0.24
+2023-08-30,Masvingo,0.35,41.0,0.49
+2023-08-31,Masvingo,0.292,39.9,0.7
+2023-09-01,Masvingo,0.255,10.4,0.55
+2023-09-02,Masvingo,0.31,4.3,0.67
+2023-09-03,Masvingo,0.336,47.0,0.23
+2023-09-04,Masvingo,0.251,29.2,0.37
+2023-09-05,Masvingo,0.317,42.2,0.5
+2023-09-06,Masvingo,0.315,14.7,0.3
+2023-09-07,Masvingo,0.315,22.1,0.56
+2023-09-08,Masvingo,0.209,4.3,0.65
+2023-09-09,Masvingo,0.332,33.7,0.49
+2023-09-10,Masvingo,0.383,16.9,0.69
+2023-09-11,Masvingo,0.317,35.9,0.42
+2023-09-12,Masvingo,0.254,12.7,0.41
+2023-09-13,Masvingo,0.301,38.7,0.76
+2023-09-14,Masvingo,0.28,35.0,0.64
+2023-09-15,Masvingo,0.256,31.8,0.23
+2023-09-16,Masvingo,0.299,38.2,0.58
+2023-09-17,Masvingo,0.254,27.9,0.37
+2023-09-18,Masvingo,0.259,47.0,0.76
+2023-09-19,Masvingo,0.267,19.8,0.26
+2023-09-20,Masvingo,0.352,36.7,0.5
+2023-09-21,Masvingo,0.228,38.4,0.35
+2023-09-22,Masvingo,0.296,38.9,0.74
+2023-09-23,Masvingo,0.284,30.8,0.25
+2023-09-24,Masvingo,0.305,40.1,0.48
+2023-09-25,Masvingo,0.303,33.7,0.67
+2023-09-26,Masvingo,0.342,9.1,0.36
+2023-09-27,Masvingo,0.297,36.6,0.38
+2023-09-28,Masvingo,0.183,28.3,0.42
+2023-09-29,Masvingo,0.316,39.2,0.3
+2023-09-30,Masvingo,0.333,27.0,0.31
+2023-10-01,Masvingo,0.26,33.0,0.71
+2023-10-02,Masvingo,0.243,21.8,0.76
+2023-10-03,Masvingo,0.289,7.9,0.56
+2023-10-04,Masvingo,0.266,20.6,0.59
+2023-10-05,Masvingo,0.231,3.4,0.49
+2023-10-06,Masvingo,0.236,16.4,0.66
+2023-10-07,Masvingo,0.321,38.1,0.35
+2023-10-08,Masvingo,0.207,23.0,0.35
+2023-10-09,Masvingo,0.265,1.8,0.57
+2023-10-10,Masvingo,0.223,29.0,0.77
+2023-10-11,Masvingo,0.39,31.9,0.25
+2023-10-12,Masvingo,0.238,23.0,0.58
+2023-10-13,Masvingo,0.331,7.9,0.68
+2023-10-14,Masvingo,0.216,33.7,0.74
+2023-10-15,Masvingo,0.344,23.3,0.42
+2023-10-16,Masvingo,0.203,18.9,0.75
+2023-10-17,Masvingo,0.322,15.0,0.78
+2023-10-18,Masvingo,0.183,27.3,0.25
+2023-10-19,Masvingo,0.334,18.9,0.67
+2023-10-20,Masvingo,0.322,24.9,0.64
+2023-10-21,Masvingo,0.297,45.1,0.36
+2023-10-22,Masvingo,0.342,23.0,0.43
+2023-10-23,Masvingo,0.33,32.7,0.66
+2023-10-24,Masvingo,0.229,28.1,0.72
+2023-10-25,Masvingo,0.273,5.9,0.79
+2023-10-26,Masvingo,0.225,18.2,0.56
+2023-10-27,Masvingo,0.266,10.7,0.71
+2023-10-28,Masvingo,0.294,29.4,0.37
+2023-10-29,Masvingo,0.279,49.7,0.65
+2023-10-30,Masvingo,0.329,45.3,0.23
+2023-10-31,Masvingo,0.281,9.2,0.38
+2023-11-01,Masvingo,0.693,84.3,0.73
+2023-11-02,Masvingo,0.681,195.8,0.78
+2023-11-03,Masvingo,0.627,158.6,0.21
+2023-11-04,Masvingo,0.627,57.0,0.23
+2023-11-05,Masvingo,0.684,165.5,0.69
+2023-11-06,Masvingo,0.585,160.4,0.66
+2023-11-07,Masvingo,0.567,103.2,0.41
+2023-11-08,Masvingo,0.625,70.8,0.62
+2023-11-09,Masvingo,0.58,68.5,0.74
+2023-11-10,Masvingo,0.653,178.0,0.21
+2023-11-11,Masvingo,0.563,97.7,0.21
+2023-11-12,Masvingo,0.591,83.5,0.38
+2023-11-13,Masvingo,0.625,169.4,0.78
+2023-11-14,Masvingo,0.595,160.9,0.48
+2023-11-15,Masvingo,0.634,96.5,0.53
+2023-11-16,Masvingo,0.568,194.6,0.66
+2023-11-17,Masvingo,0.61,142.4,0.38
+2023-11-18,Masvingo,0.577,143.7,0.78
+2023-11-19,Masvingo,0.569,153.5,0.65
+2023-11-20,Masvingo,0.541,189.7,0.62
+2023-11-21,Masvingo,0.645,154.5,0.43
+2023-11-22,Masvingo,0.632,139.5,0.34
+2023-11-23,Masvingo,0.538,157.3,0.72
+2023-11-24,Masvingo,0.561,166.3,0.49
+2023-11-25,Masvingo,0.67,149.8,0.76
+2023-11-26,Masvingo,0.593,157.5,0.69
+2023-11-27,Masvingo,0.691,183.8,0.68
+2023-11-28,Masvingo,0.642,149.2,0.51
+2023-11-29,Masvingo,0.582,160.9,0.74
+2023-11-30,Masvingo,0.623,103.8,0.5
+2023-12-01,Masvingo,0.571,176.7,0.22
+2023-12-02,Masvingo,0.552,126.2,0.35
+2023-12-03,Masvingo,0.59,76.7,0.62
+2023-12-04,Masvingo,0.6,76.1,0.41
+2023-12-05,Masvingo,0.631,150.8,0.51
+2023-12-06,Masvingo,0.534,106.3,0.25
+2023-12-07,Masvingo,0.527,171.0,0.64
+2023-12-08,Masvingo,0.612,94.1,0.38
+2023-12-09,Masvingo,0.609,96.1,0.24
+2023-12-10,Masvingo,0.636,77.8,0.29
+2023-12-11,Masvingo,0.625,199.8,0.73
+2023-12-12,Masvingo,0.58,117.9,0.36
+2023-12-13,Masvingo,0.59,86.5,0.38
+2023-12-14,Masvingo,0.727,155.4,0.73
+2023-12-15,Masvingo,0.587,91.1,0.35
+2023-12-16,Masvingo,0.587,149.8,0.53
+2023-12-17,Masvingo,0.663,125.4,0.36
+2023-12-18,Masvingo,0.562,196.1,0.27
+2023-12-19,Masvingo,0.583,76.6,0.51
+2023-12-20,Masvingo,0.592,163.6,0.57
+2023-12-21,Masvingo,0.628,165.7,0.61
+2023-12-22,Masvingo,0.574,93.2,0.31
+2023-12-23,Masvingo,0.603,126.6,0.65
+2023-12-24,Masvingo,0.609,176.7,0.73
+2023-12-25,Masvingo,0.594,183.7,0.4
+2023-12-26,Masvingo,0.656,164.2,0.23
+2023-12-27,Masvingo,0.588,66.8,0.4
+2023-12-28,Masvingo,0.574,156.9,0.61
+2023-12-29,Masvingo,0.595,184.6,0.53
+2023-12-30,Masvingo,0.603,91.7,0.62
+2023-12-31,Masvingo,0.636,183.6,0.62
+2022-01-01,Manicaland,0.731,131.8,0.73
+2022-01-02,Manicaland,0.781,193.2,0.52
+2022-01-03,Manicaland,0.689,142.4,0.47
+2022-01-04,Manicaland,0.687,75.6,0.7
+2022-01-05,Manicaland,0.721,104.5,0.59
+2022-01-06,Manicaland,0.745,171.0,0.23
+2022-01-07,Manicaland,0.673,127.4,0.39
+2022-01-08,Manicaland,0.681,125.1,0.31
+2022-01-09,Manicaland,0.73,71.2,0.24
+2022-01-10,Manicaland,0.797,175.8,0.45
+2022-01-11,Manicaland,0.652,61.0,0.32
+2022-01-12,Manicaland,0.683,126.6,0.63
+2022-01-13,Manicaland,0.609,112.5,0.33
+2022-01-14,Manicaland,0.664,62.0,0.54
+2022-01-15,Manicaland,0.709,67.0,0.47
+2022-01-16,Manicaland,0.781,156.0,0.74
+2022-01-17,Manicaland,0.756,111.7,0.8
+2022-01-18,Manicaland,0.754,82.0,0.25
+2022-01-19,Manicaland,0.661,95.2,0.36
+2022-01-20,Manicaland,0.669,138.1,0.41
+2022-01-21,Manicaland,0.591,155.4,0.56
+2022-01-22,Manicaland,0.725,190.7,0.69
+2022-01-23,Manicaland,0.61,160.8,0.21
+2022-01-24,Manicaland,0.687,128.4,0.47
+2022-01-25,Manicaland,0.718,115.1,0.51
+2022-01-26,Manicaland,0.709,64.9,0.29
+2022-01-27,Manicaland,0.709,66.1,0.68
+2022-01-28,Manicaland,0.706,52.4,0.25
+2022-01-29,Manicaland,0.659,102.3,0.29
+2022-01-30,Manicaland,0.78,80.4,0.46
+2022-01-31,Manicaland,0.701,182.0,0.4
+2022-02-01,Manicaland,0.744,97.0,0.49
+2022-02-02,Manicaland,0.708,165.0,0.27
+2022-02-03,Manicaland,0.675,110.1,0.62
+2022-02-04,Manicaland,0.726,97.6,0.21
+2022-02-05,Manicaland,0.708,79.9,0.4
+2022-02-06,Manicaland,0.777,134.7,0.39
+2022-02-07,Manicaland,0.635,126.4,0.76
+2022-02-08,Manicaland,0.776,191.8,0.57
+2022-02-09,Manicaland,0.64,64.2,0.47
+2022-02-10,Manicaland,0.734,170.8,0.38
+2022-02-11,Manicaland,0.656,127.3,0.6
+2022-02-12,Manicaland,0.786,85.7,0.42
+2022-02-13,Manicaland,0.713,183.7,0.4
+2022-02-14,Manicaland,0.616,129.2,0.76
+2022-02-15,Manicaland,0.775,104.4,0.67
+2022-02-16,Manicaland,0.691,191.5,0.33
+2022-02-17,Manicaland,0.644,144.7,0.71
+2022-02-18,Manicaland,0.716,91.6,0.55
+2022-02-19,Manicaland,0.685,113.4,0.39
+2022-02-20,Manicaland,0.774,198.3,0.23
+2022-02-21,Manicaland,0.751,77.6,0.39
+2022-02-22,Manicaland,0.694,66.4,0.52
+2022-02-23,Manicaland,0.761,100.5,0.61
+2022-02-24,Manicaland,0.702,79.6,0.56
+2022-02-25,Manicaland,0.64,79.0,0.35
+2022-02-26,Manicaland,0.703,118.4,0.67
+2022-02-27,Manicaland,0.652,151.1,0.27
+2022-02-28,Manicaland,0.727,127.1,0.4
+2022-03-01,Manicaland,0.714,136.2,0.67
+2022-03-02,Manicaland,0.762,96.4,0.65
+2022-03-03,Manicaland,0.712,133.0,0.6
+2022-03-04,Manicaland,0.724,91.4,0.77
+2022-03-05,Manicaland,0.682,176.7,0.49
+2022-03-06,Manicaland,0.724,173.5,0.33
+2022-03-07,Manicaland,0.69,196.9,0.35
+2022-03-08,Manicaland,0.67,132.4,0.54
+2022-03-09,Manicaland,0.824,198.1,0.7
+2022-03-10,Manicaland,0.782,153.3,0.51
+2022-03-11,Manicaland,0.644,66.3,0.69
+2022-03-12,Manicaland,0.732,194.9,0.21
+2022-03-13,Manicaland,0.802,134.3,0.42
+2022-03-14,Manicaland,0.642,125.5,0.46
+2022-03-15,Manicaland,0.735,135.0,0.68
+2022-03-16,Manicaland,0.643,106.9,0.6
+2022-03-17,Manicaland,0.636,178.2,0.62
+2022-03-18,Manicaland,0.695,187.3,0.6
+2022-03-19,Manicaland,0.72,62.8,0.33
+2022-03-20,Manicaland,0.625,147.9,0.37
+2022-03-21,Manicaland,0.683,80.2,0.26
+2022-03-22,Manicaland,0.778,79.5,0.54
+2022-03-23,Manicaland,0.74,156.0,0.25
+2022-03-24,Manicaland,0.787,145.2,0.42
+2022-03-25,Manicaland,0.649,198.7,0.69
+2022-03-26,Manicaland,0.671,78.2,0.78
+2022-03-27,Manicaland,0.784,184.5,0.55
+2022-03-28,Manicaland,0.698,64.6,0.69
+2022-03-29,Manicaland,0.691,187.4,0.41
+2022-03-30,Manicaland,0.662,105.3,0.79
+2022-03-31,Manicaland,0.743,51.9,0.28
+2022-04-01,Manicaland,0.428,45.5,0.55
+2022-04-02,Manicaland,0.331,49.2,0.54
+2022-04-03,Manicaland,0.355,33.7,0.37
+2022-04-04,Manicaland,0.422,11.7,0.68
+2022-04-05,Manicaland,0.457,1.3,0.72
+2022-04-06,Manicaland,0.423,45.3,0.37
+2022-04-07,Manicaland,0.349,38.9,0.63
+2022-04-08,Manicaland,0.392,46.1,0.59
+2022-04-09,Manicaland,0.447,36.8,0.56
+2022-04-10,Manicaland,0.32,48.1,0.78
+2022-04-11,Manicaland,0.391,12.4,0.35
+2022-04-12,Manicaland,0.326,28.2,0.25
+2022-04-13,Manicaland,0.439,13.3,0.28
+2022-04-14,Manicaland,0.41,38.9,0.71
+2022-04-15,Manicaland,0.396,46.4,0.55
+2022-04-16,Manicaland,0.47,32.2,0.44
+2022-04-17,Manicaland,0.508,24.7,0.5
+2022-04-18,Manicaland,0.44,40.8,0.7
+2022-04-19,Manicaland,0.346,19.1,0.23
+2022-04-20,Manicaland,0.42,7.2,0.26
+2022-04-21,Manicaland,0.398,9.8,0.74
+2022-04-22,Manicaland,0.298,9.1,0.38
+2022-04-23,Manicaland,0.385,22.8,0.77
+2022-04-24,Manicaland,0.476,47.1,0.26
+2022-04-25,Manicaland,0.43,14.8,0.62
+2022-04-26,Manicaland,0.373,3.3,0.26
+2022-04-27,Manicaland,0.388,37.7,0.35
+2022-04-28,Manicaland,0.405,13.1,0.51
+2022-04-29,Manicaland,0.384,24.3,0.79
+2022-04-30,Manicaland,0.437,49.6,0.76
+2022-05-01,Manicaland,0.481,25.5,0.48
+2022-05-02,Manicaland,0.342,32.6,0.39
+2022-05-03,Manicaland,0.434,3.1,0.5
+2022-05-04,Manicaland,0.403,29.0,0.21
+2022-05-05,Manicaland,0.414,48.0,0.31
+2022-05-06,Manicaland,0.465,39.4,0.74
+2022-05-07,Manicaland,0.412,38.5,0.49
+2022-05-08,Manicaland,0.408,43.0,0.47
+2022-05-09,Manicaland,0.418,40.4,0.58
+2022-05-10,Manicaland,0.339,14.6,0.28
+2022-05-11,Manicaland,0.3,5.2,0.67
+2022-05-12,Manicaland,0.455,11.3,0.5
+2022-05-13,Manicaland,0.321,22.4,0.39
+2022-05-14,Manicaland,0.416,14.6,0.5
+2022-05-15,Manicaland,0.373,12.8,0.73
+2022-05-16,Manicaland,0.472,14.2,0.26
+2022-05-17,Manicaland,0.513,7.2,0.61
+2022-05-18,Manicaland,0.395,46.4,0.51
+2022-05-19,Manicaland,0.406,34.5,0.27
+2022-05-20,Manicaland,0.427,15.6,0.55
+2022-05-21,Manicaland,0.297,32.9,0.68
+2022-05-22,Manicaland,0.415,38.7,0.76
+2022-05-23,Manicaland,0.413,3.6,0.42
+2022-05-24,Manicaland,0.441,19.0,0.56
+2022-05-25,Manicaland,0.369,44.5,0.4
+2022-05-26,Manicaland,0.403,45.2,0.45
+2022-05-27,Manicaland,0.403,16.9,0.77
+2022-05-28,Manicaland,0.382,6.5,0.76
+2022-05-29,Manicaland,0.37,34.6,0.7
+2022-05-30,Manicaland,0.434,22.5,0.4
+2022-05-31,Manicaland,0.434,1.2,0.74
+2022-06-01,Manicaland,0.498,25.9,0.48
+2022-06-02,Manicaland,0.361,3.6,0.62
+2022-06-03,Manicaland,0.376,14.7,0.53
+2022-06-04,Manicaland,0.398,2.4,0.42
+2022-06-05,Manicaland,0.432,18.2,0.76
+2022-06-06,Manicaland,0.48,17.9,0.61
+2022-06-07,Manicaland,0.413,1.2,0.54
+2022-06-08,Manicaland,0.366,28.1,0.39
+2022-06-09,Manicaland,0.342,35.8,0.48
+2022-06-10,Manicaland,0.426,33.0,0.39
+2022-06-11,Manicaland,0.384,18.6,0.56
+2022-06-12,Manicaland,0.429,4.7,0.54
+2022-06-13,Manicaland,0.484,35.3,0.52
+2022-06-14,Manicaland,0.42,10.5,0.24
+2022-06-15,Manicaland,0.361,45.3,0.78
+2022-06-16,Manicaland,0.426,48.4,0.44
+2022-06-17,Manicaland,0.354,16.2,0.4
+2022-06-18,Manicaland,0.371,17.3,0.24
+2022-06-19,Manicaland,0.545,36.1,0.52
+2022-06-20,Manicaland,0.417,43.4,0.38
+2022-06-21,Manicaland,0.387,6.3,0.56
+2022-06-22,Manicaland,0.437,0.8,0.25
+2022-06-23,Manicaland,0.373,35.0,0.75
+2022-06-24,Manicaland,0.442,11.4,0.63
+2022-06-25,Manicaland,0.331,43.0,0.63
+2022-06-26,Manicaland,0.353,16.6,0.65
+2022-06-27,Manicaland,0.427,27.7,0.24
+2022-06-28,Manicaland,0.425,7.5,0.29
+2022-06-29,Manicaland,0.428,21.8,0.73
+2022-06-30,Manicaland,0.368,30.6,0.43
+2022-07-01,Manicaland,0.374,34.4,0.38
+2022-07-02,Manicaland,0.363,11.9,0.58
+2022-07-03,Manicaland,0.377,22.0,0.45
+2022-07-04,Manicaland,0.356,14.8,0.76
+2022-07-05,Manicaland,0.381,17.0,0.29
+2022-07-06,Manicaland,0.341,40.2,0.62
+2022-07-07,Manicaland,0.399,44.0,0.42
+2022-07-08,Manicaland,0.408,28.5,0.55
+2022-07-09,Manicaland,0.375,39.0,0.56
+2022-07-10,Manicaland,0.325,2.7,0.69
+2022-07-11,Manicaland,0.463,27.6,0.5
+2022-07-12,Manicaland,0.335,8.2,0.32
+2022-07-13,Manicaland,0.37,2.5,0.52
+2022-07-14,Manicaland,0.36,15.6,0.24
+2022-07-15,Manicaland,0.386,38.3,0.61
+2022-07-16,Manicaland,0.392,8.0,0.34
+2022-07-17,Manicaland,0.411,8.4,0.69
+2022-07-18,Manicaland,0.364,2.4,0.4
+2022-07-19,Manicaland,0.442,25.5,0.42
+2022-07-20,Manicaland,0.333,41.0,0.22
+2022-07-21,Manicaland,0.377,5.1,0.71
+2022-07-22,Manicaland,0.314,45.4,0.23
+2022-07-23,Manicaland,0.356,10.3,0.58
+2022-07-24,Manicaland,0.409,12.5,0.23
+2022-07-25,Manicaland,0.361,40.9,0.64
+2022-07-26,Manicaland,0.394,38.2,0.73
+2022-07-27,Manicaland,0.459,15.5,0.8
+2022-07-28,Manicaland,0.422,47.0,0.46
+2022-07-29,Manicaland,0.53,4.4,0.52
+2022-07-30,Manicaland,0.377,13.4,0.54
+2022-07-31,Manicaland,0.397,17.5,0.47
+2022-08-01,Manicaland,0.345,20.9,0.78
+2022-08-02,Manicaland,0.367,1.3,0.2
+2022-08-03,Manicaland,0.316,28.5,0.48
+2022-08-04,Manicaland,0.342,38.8,0.55
+2022-08-05,Manicaland,0.413,39.1,0.28
+2022-08-06,Manicaland,0.461,39.7,0.36
+2022-08-07,Manicaland,0.397,17.5,0.49
+2022-08-08,Manicaland,0.42,16.7,0.74
+2022-08-09,Manicaland,0.319,5.0,0.7
+2022-08-10,Manicaland,0.382,44.6,0.57
+2022-08-11,Manicaland,0.428,28.0,0.58
+2022-08-12,Manicaland,0.371,1.4,0.45
+2022-08-13,Manicaland,0.396,2.0,0.45
+2022-08-14,Manicaland,0.455,0.6,0.49
+2022-08-15,Manicaland,0.359,35.4,0.4
+2022-08-16,Manicaland,0.38,22.2,0.77
+2022-08-17,Manicaland,0.358,39.0,0.68
+2022-08-18,Manicaland,0.445,18.7,0.23
+2022-08-19,Manicaland,0.368,21.8,0.73
+2022-08-20,Manicaland,0.458,37.2,0.51
+2022-08-21,Manicaland,0.297,15.1,0.21
+2022-08-22,Manicaland,0.533,34.5,0.45
+2022-08-23,Manicaland,0.376,22.0,0.24
+2022-08-24,Manicaland,0.386,49.6,0.56
+2022-08-25,Manicaland,0.412,43.0,0.79
+2022-08-26,Manicaland,0.381,38.4,0.61
+2022-08-27,Manicaland,0.43,31.8,0.55
+2022-08-28,Manicaland,0.454,45.2,0.39
+2022-08-29,Manicaland,0.474,24.8,0.8
+2022-08-30,Manicaland,0.367,17.6,0.77
+2022-08-31,Manicaland,0.457,11.9,0.32
+2022-09-01,Manicaland,0.485,2.0,0.25
+2022-09-02,Manicaland,0.282,26.5,0.72
+2022-09-03,Manicaland,0.464,44.8,0.73
+2022-09-04,Manicaland,0.314,5.1,0.2
+2022-09-05,Manicaland,0.385,26.4,0.23
+2022-09-06,Manicaland,0.352,34.6,0.6
+2022-09-07,Manicaland,0.45,8.1,0.21
+2022-09-08,Manicaland,0.488,47.4,0.35
+2022-09-09,Manicaland,0.35,36.4,0.43
+2022-09-10,Manicaland,0.373,16.7,0.26
+2022-09-11,Manicaland,0.276,9.3,0.29
+2022-09-12,Manicaland,0.403,38.6,0.4
+2022-09-13,Manicaland,0.382,47.6,0.68
+2022-09-14,Manicaland,0.322,14.9,0.55
+2022-09-15,Manicaland,0.426,27.3,0.73
+2022-09-16,Manicaland,0.355,24.7,0.26
+2022-09-17,Manicaland,0.517,38.2,0.27
+2022-09-18,Manicaland,0.352,2.9,0.44
+2022-09-19,Manicaland,0.449,20.5,0.31
+2022-09-20,Manicaland,0.368,29.7,0.43
+2022-09-21,Manicaland,0.323,11.4,0.43
+2022-09-22,Manicaland,0.386,21.0,0.23
+2022-09-23,Manicaland,0.312,11.4,0.46
+2022-09-24,Manicaland,0.366,4.5,0.53
+2022-09-25,Manicaland,0.373,40.6,0.75
+2022-09-26,Manicaland,0.475,1.9,0.24
+2022-09-27,Manicaland,0.386,23.6,0.47
+2022-09-28,Manicaland,0.387,49.3,0.41
+2022-09-29,Manicaland,0.447,46.8,0.5
+2022-09-30,Manicaland,0.427,2.2,0.75
+2022-10-01,Manicaland,0.382,27.1,0.21
+2022-10-02,Manicaland,0.462,10.2,0.75
+2022-10-03,Manicaland,0.351,27.0,0.7
+2022-10-04,Manicaland,0.484,46.8,0.36
+2022-10-05,Manicaland,0.404,11.5,0.42
+2022-10-06,Manicaland,0.355,38.1,0.25
+2022-10-07,Manicaland,0.459,21.9,0.67
+2022-10-08,Manicaland,0.338,4.0,0.62
+2022-10-09,Manicaland,0.482,11.2,0.51
+2022-10-10,Manicaland,0.373,20.3,0.66
+2022-10-11,Manicaland,0.429,10.0,0.59
+2022-10-12,Manicaland,0.4,30.1,0.72
+2022-10-13,Manicaland,0.458,48.2,0.22
+2022-10-14,Manicaland,0.4,30.1,0.3
+2022-10-15,Manicaland,0.317,8.6,0.6
+2022-10-16,Manicaland,0.448,5.6,0.34
+2022-10-17,Manicaland,0.428,24.1,0.32
+2022-10-18,Manicaland,0.374,3.5,0.57
+2022-10-19,Manicaland,0.333,28.3,0.52
+2022-10-20,Manicaland,0.449,44.9,0.33
+2022-10-21,Manicaland,0.425,40.2,0.69
+2022-10-22,Manicaland,0.498,23.8,0.25
+2022-10-23,Manicaland,0.406,0.0,0.41
+2022-10-24,Manicaland,0.434,41.9,0.77
+2022-10-25,Manicaland,0.362,21.0,0.67
+2022-10-26,Manicaland,0.408,42.4,0.71
+2022-10-27,Manicaland,0.435,40.1,0.66
+2022-10-28,Manicaland,0.407,35.4,0.55
+2022-10-29,Manicaland,0.439,9.4,0.23
+2022-10-30,Manicaland,0.366,35.5,0.34
+2022-10-31,Manicaland,0.488,9.7,0.51
+2022-11-01,Manicaland,0.679,55.5,0.38
+2022-11-02,Manicaland,0.735,187.5,0.25
+2022-11-03,Manicaland,0.606,96.2,0.77
+2022-11-04,Manicaland,0.658,164.6,0.28
+2022-11-05,Manicaland,0.74,181.8,0.43
+2022-11-06,Manicaland,0.709,146.8,0.77
+2022-11-07,Manicaland,0.649,161.3,0.39
+2022-11-08,Manicaland,0.58,81.2,0.25
+2022-11-09,Manicaland,0.796,115.4,0.64
+2022-11-10,Manicaland,0.704,178.4,0.39
+2022-11-11,Manicaland,0.655,116.2,0.47
+2022-11-12,Manicaland,0.694,119.1,0.29
+2022-11-13,Manicaland,0.687,178.5,0.35
+2022-11-14,Manicaland,0.65,84.6,0.43
+2022-11-15,Manicaland,0.675,163.0,0.3
+2022-11-16,Manicaland,0.593,154.5,0.49
+2022-11-17,Manicaland,0.74,79.4,0.7
+2022-11-18,Manicaland,0.792,135.4,0.35
+2022-11-19,Manicaland,0.774,50.2,0.21
+2022-11-20,Manicaland,0.683,146.9,0.33
+2022-11-21,Manicaland,0.633,166.4,0.56
+2022-11-22,Manicaland,0.717,129.6,0.71
+2022-11-23,Manicaland,0.709,157.5,0.77
+2022-11-24,Manicaland,0.793,92.8,0.52
+2022-11-25,Manicaland,0.744,194.3,0.47
+2022-11-26,Manicaland,0.709,57.5,0.46
+2022-11-27,Manicaland,0.717,161.0,0.57
+2022-11-28,Manicaland,0.66,106.1,0.53
+2022-11-29,Manicaland,0.662,189.9,0.78
+2022-11-30,Manicaland,0.707,167.8,0.52
+2022-12-01,Manicaland,0.701,66.5,0.58
+2022-12-02,Manicaland,0.718,146.5,0.69
+2022-12-03,Manicaland,0.743,54.9,0.64
+2022-12-04,Manicaland,0.739,54.5,0.41
+2022-12-05,Manicaland,0.666,174.7,0.3
+2022-12-06,Manicaland,0.711,65.4,0.44
+2022-12-07,Manicaland,0.687,98.9,0.67
+2022-12-08,Manicaland,0.718,68.6,0.58
+2022-12-09,Manicaland,0.757,192.4,0.68
+2022-12-10,Manicaland,0.796,137.6,0.23
+2022-12-11,Manicaland,0.721,175.2,0.46
+2022-12-12,Manicaland,0.766,159.2,0.33
+2022-12-13,Manicaland,0.603,99.1,0.75
+2022-12-14,Manicaland,0.655,156.1,0.23
+2022-12-15,Manicaland,0.653,138.4,0.29
+2022-12-16,Manicaland,0.73,174.5,0.6
+2022-12-17,Manicaland,0.803,65.2,0.74
+2022-12-18,Manicaland,0.638,122.5,0.21
+2022-12-19,Manicaland,0.721,123.5,0.42
+2022-12-20,Manicaland,0.728,145.7,0.34
+2022-12-21,Manicaland,0.747,86.9,0.61
+2022-12-22,Manicaland,0.729,84.8,0.6
+2022-12-23,Manicaland,0.685,82.5,0.65
+2022-12-24,Manicaland,0.724,113.4,0.74
+2022-12-25,Manicaland,0.761,101.4,0.59
+2022-12-26,Manicaland,0.647,152.8,0.22
+2022-12-27,Manicaland,0.74,77.9,0.54
+2022-12-28,Manicaland,0.734,134.2,0.49
+2022-12-29,Manicaland,0.754,131.6,0.51
+2022-12-30,Manicaland,0.667,162.1,0.65
+2022-12-31,Manicaland,0.717,72.8,0.54
+2023-01-01,Manicaland,0.708,181.7,0.45
+2023-01-02,Manicaland,0.665,173.8,0.72
+2023-01-03,Manicaland,0.708,138.3,0.61
+2023-01-04,Manicaland,0.62,170.8,0.58
+2023-01-05,Manicaland,0.698,58.8,0.3
+2023-01-06,Manicaland,0.656,172.1,0.56
+2023-01-07,Manicaland,0.784,113.1,0.25
+2023-01-08,Manicaland,0.664,52.9,0.66
+2023-01-09,Manicaland,0.722,136.2,0.47
+2023-01-10,Manicaland,0.715,196.3,0.52
+2023-01-11,Manicaland,0.687,61.4,0.27
+2023-01-12,Manicaland,0.746,93.1,0.2
+2023-01-13,Manicaland,0.659,149.9,0.38
+2023-01-14,Manicaland,0.672,192.8,0.22
+2023-01-15,Manicaland,0.721,137.6,0.29
+2023-01-16,Manicaland,0.726,162.6,0.46
+2023-01-17,Manicaland,0.682,137.6,0.74
+2023-01-18,Manicaland,0.762,124.4,0.69
+2023-01-19,Manicaland,0.71,184.2,0.66
+2023-01-20,Manicaland,0.765,95.5,0.77
+2023-01-21,Manicaland,0.659,196.5,0.79
+2023-01-22,Manicaland,0.694,70.8,0.77
+2023-01-23,Manicaland,0.701,187.7,0.5
+2023-01-24,Manicaland,0.774,131.9,0.71
+2023-01-25,Manicaland,0.746,102.2,0.38
+2023-01-26,Manicaland,0.782,162.0,0.52
+2023-01-27,Manicaland,0.654,87.8,0.5
+2023-01-28,Manicaland,0.608,186.9,0.72
+2023-01-29,Manicaland,0.606,185.5,0.44
+2023-01-30,Manicaland,0.709,147.1,0.5
+2023-01-31,Manicaland,0.81,148.2,0.27
+2023-02-01,Manicaland,0.783,194.9,0.68
+2023-02-02,Manicaland,0.749,118.7,0.77
+2023-02-03,Manicaland,0.751,88.3,0.79
+2023-02-04,Manicaland,0.758,194.0,0.7
+2023-02-05,Manicaland,0.743,142.5,0.31
+2023-02-06,Manicaland,0.684,121.3,0.71
+2023-02-07,Manicaland,0.676,50.8,0.52
+2023-02-08,Manicaland,0.691,158.8,0.55
+2023-02-09,Manicaland,0.701,131.7,0.47
+2023-02-10,Manicaland,0.777,107.9,0.71
+2023-02-11,Manicaland,0.696,84.2,0.66
+2023-02-12,Manicaland,0.694,145.1,0.74
+2023-02-13,Manicaland,0.727,63.5,0.23
+2023-02-14,Manicaland,0.641,63.8,0.35
+2023-02-15,Manicaland,0.672,80.7,0.41
+2023-02-16,Manicaland,0.623,91.2,0.42
+2023-02-17,Manicaland,0.653,161.1,0.24
+2023-02-18,Manicaland,0.665,135.2,0.23
+2023-02-19,Manicaland,0.759,87.6,0.22
+2023-02-20,Manicaland,0.681,185.9,0.37
+2023-02-21,Manicaland,0.725,55.9,0.35
+2023-02-22,Manicaland,0.697,99.0,0.79
+2023-02-23,Manicaland,0.584,72.4,0.28
+2023-02-24,Manicaland,0.758,76.3,0.5
+2023-02-25,Manicaland,0.725,121.5,0.59
+2023-02-26,Manicaland,0.786,159.4,0.33
+2023-02-27,Manicaland,0.794,104.4,0.71
+2023-02-28,Manicaland,0.737,58.4,0.64
+2023-03-01,Manicaland,0.68,129.8,0.41
+2023-03-02,Manicaland,0.74,199.0,0.65
+2023-03-03,Manicaland,0.715,132.5,0.21
+2023-03-04,Manicaland,0.73,63.5,0.76
+2023-03-05,Manicaland,0.69,62.7,0.72
+2023-03-06,Manicaland,0.629,81.7,0.78
+2023-03-07,Manicaland,0.779,58.0,0.61
+2023-03-08,Manicaland,0.667,61.1,0.39
+2023-03-09,Manicaland,0.774,68.8,0.21
+2023-03-10,Manicaland,0.766,51.8,0.42
+2023-03-11,Manicaland,0.692,57.3,0.62
+2023-03-12,Manicaland,0.687,169.6,0.55
+2023-03-13,Manicaland,0.751,187.9,0.28
+2023-03-14,Manicaland,0.717,183.4,0.8
+2023-03-15,Manicaland,0.684,76.2,0.59
+2023-03-16,Manicaland,0.715,154.5,0.54
+2023-03-17,Manicaland,0.756,93.6,0.32
+2023-03-18,Manicaland,0.578,67.7,0.48
+2023-03-19,Manicaland,0.707,54.1,0.57
+2023-03-20,Manicaland,0.704,116.4,0.6
+2023-03-21,Manicaland,0.645,97.5,0.75
+2023-03-22,Manicaland,0.704,57.4,0.25
+2023-03-23,Manicaland,0.699,143.4,0.56
+2023-03-24,Manicaland,0.71,177.5,0.21
+2023-03-25,Manicaland,0.759,127.2,0.64
+2023-03-26,Manicaland,0.733,111.0,0.62
+2023-03-27,Manicaland,0.733,57.6,0.75
+2023-03-28,Manicaland,0.593,67.0,0.65
+2023-03-29,Manicaland,0.7,140.9,0.58
+2023-03-30,Manicaland,0.735,104.1,0.32
+2023-03-31,Manicaland,0.703,93.6,0.56
+2023-04-01,Manicaland,0.448,7.8,0.53
+2023-04-02,Manicaland,0.432,37.4,0.37
+2023-04-03,Manicaland,0.348,38.4,0.47
+2023-04-04,Manicaland,0.314,48.2,0.79
+2023-04-05,Manicaland,0.32,27.5,0.21
+2023-04-06,Manicaland,0.404,44.4,0.72
+2023-04-07,Manicaland,0.414,6.2,0.26
+2023-04-08,Manicaland,0.367,27.3,0.71
+2023-04-09,Manicaland,0.373,7.5,0.47
+2023-04-10,Manicaland,0.421,16.7,0.2
+2023-04-11,Manicaland,0.475,26.8,0.43
+2023-04-12,Manicaland,0.363,18.9,0.22
+2023-04-13,Manicaland,0.363,19.0,0.24
+2023-04-14,Manicaland,0.357,49.5,0.55
+2023-04-15,Manicaland,0.41,26.6,0.79
+2023-04-16,Manicaland,0.409,17.3,0.51
+2023-04-17,Manicaland,0.354,17.0,0.51
+2023-04-18,Manicaland,0.448,25.4,0.64
+2023-04-19,Manicaland,0.439,27.3,0.74
+2023-04-20,Manicaland,0.466,40.1,0.6
+2023-04-21,Manicaland,0.342,2.0,0.66
+2023-04-22,Manicaland,0.431,16.9,0.56
+2023-04-23,Manicaland,0.418,0.8,0.34
+2023-04-24,Manicaland,0.408,31.2,0.32
+2023-04-25,Manicaland,0.343,35.9,0.35
+2023-04-26,Manicaland,0.402,6.0,0.61
+2023-04-27,Manicaland,0.365,48.8,0.23
+2023-04-28,Manicaland,0.312,0.4,0.44
+2023-04-29,Manicaland,0.394,36.3,0.26
+2023-04-30,Manicaland,0.408,27.6,0.44
+2023-05-01,Manicaland,0.412,17.1,0.53
+2023-05-02,Manicaland,0.411,24.0,0.49
+2023-05-03,Manicaland,0.352,7.4,0.41
+2023-05-04,Manicaland,0.382,22.7,0.72
+2023-05-05,Manicaland,0.495,23.9,0.6
+2023-05-06,Manicaland,0.355,42.3,0.38
+2023-05-07,Manicaland,0.345,37.3,0.5
+2023-05-08,Manicaland,0.434,30.8,0.32
+2023-05-09,Manicaland,0.336,10.4,0.79
+2023-05-10,Manicaland,0.378,49.6,0.27
+2023-05-11,Manicaland,0.438,5.4,0.74
+2023-05-12,Manicaland,0.361,25.9,0.22
+2023-05-13,Manicaland,0.408,48.0,0.23
+2023-05-14,Manicaland,0.379,27.6,0.29
+2023-05-15,Manicaland,0.441,8.0,0.38
+2023-05-16,Manicaland,0.353,14.1,0.33
+2023-05-17,Manicaland,0.438,44.6,0.35
+2023-05-18,Manicaland,0.456,26.3,0.44
+2023-05-19,Manicaland,0.432,28.6,0.66
+2023-05-20,Manicaland,0.427,13.5,0.41
+2023-05-21,Manicaland,0.374,1.0,0.37
+2023-05-22,Manicaland,0.369,37.2,0.68
+2023-05-23,Manicaland,0.351,28.9,0.29
+2023-05-24,Manicaland,0.265,10.9,0.61
+2023-05-25,Manicaland,0.325,42.8,0.28
+2023-05-26,Manicaland,0.418,43.3,0.54
+2023-05-27,Manicaland,0.401,9.2,0.31
+2023-05-28,Manicaland,0.411,12.7,0.65
+2023-05-29,Manicaland,0.371,20.6,0.48
+2023-05-30,Manicaland,0.388,13.1,0.41
+2023-05-31,Manicaland,0.396,8.0,0.33
+2023-06-01,Manicaland,0.472,43.7,0.62
+2023-06-02,Manicaland,0.366,23.5,0.61
+2023-06-03,Manicaland,0.312,27.3,0.33
+2023-06-04,Manicaland,0.393,13.1,0.56
+2023-06-05,Manicaland,0.426,34.2,0.48
+2023-06-06,Manicaland,0.426,36.4,0.51
+2023-06-07,Manicaland,0.352,8.4,0.76
+2023-06-08,Manicaland,0.441,35.4,0.27
+2023-06-09,Manicaland,0.402,1.0,0.53
+2023-06-10,Manicaland,0.474,4.0,0.41
+2023-06-11,Manicaland,0.444,3.5,0.68
+2023-06-12,Manicaland,0.412,43.0,0.69
+2023-06-13,Manicaland,0.392,14.6,0.48
+2023-06-14,Manicaland,0.432,27.4,0.75
+2023-06-15,Manicaland,0.43,3.1,0.79
+2023-06-16,Manicaland,0.338,46.7,0.75
+2023-06-17,Manicaland,0.421,46.2,0.32
+2023-06-18,Manicaland,0.377,5.5,0.53
+2023-06-19,Manicaland,0.425,47.1,0.71
+2023-06-20,Manicaland,0.427,40.4,0.41
+2023-06-21,Manicaland,0.427,20.2,0.32
+2023-06-22,Manicaland,0.414,18.8,0.25
+2023-06-23,Manicaland,0.433,27.3,0.69
+2023-06-24,Manicaland,0.432,29.2,0.43
+2023-06-25,Manicaland,0.463,14.7,0.72
+2023-06-26,Manicaland,0.419,15.3,0.45
+2023-06-27,Manicaland,0.436,15.4,0.7
+2023-06-28,Manicaland,0.43,39.0,0.71
+2023-06-29,Manicaland,0.418,1.2,0.45
+2023-06-30,Manicaland,0.436,36.7,0.52
+2023-07-01,Manicaland,0.461,46.7,0.39
+2023-07-02,Manicaland,0.441,45.3,0.68
+2023-07-03,Manicaland,0.459,3.6,0.34
+2023-07-04,Manicaland,0.353,15.1,0.68
+2023-07-05,Manicaland,0.362,23.7,0.48
+2023-07-06,Manicaland,0.367,0.4,0.48
+2023-07-07,Manicaland,0.435,41.1,0.26
+2023-07-08,Manicaland,0.434,39.8,0.23
+2023-07-09,Manicaland,0.452,28.5,0.66
+2023-07-10,Manicaland,0.446,27.2,0.59
+2023-07-11,Manicaland,0.415,39.9,0.64
+2023-07-12,Manicaland,0.423,31.4,0.69
+2023-07-13,Manicaland,0.379,22.2,0.28
+2023-07-14,Manicaland,0.414,26.5,0.54
+2023-07-15,Manicaland,0.478,49.8,0.25
+2023-07-16,Manicaland,0.492,42.3,0.26
+2023-07-17,Manicaland,0.389,38.8,0.39
+2023-07-18,Manicaland,0.44,8.3,0.49
+2023-07-19,Manicaland,0.447,37.9,0.67
+2023-07-20,Manicaland,0.514,35.4,0.78
+2023-07-21,Manicaland,0.286,15.4,0.41
+2023-07-22,Manicaland,0.384,3.4,0.65
+2023-07-23,Manicaland,0.441,29.8,0.78
+2023-07-24,Manicaland,0.37,19.0,0.72
+2023-07-25,Manicaland,0.473,33.2,0.35
+2023-07-26,Manicaland,0.367,21.9,0.7
+2023-07-27,Manicaland,0.39,10.3,0.76
+2023-07-28,Manicaland,0.493,19.5,0.72
+2023-07-29,Manicaland,0.368,32.6,0.26
+2023-07-30,Manicaland,0.53,33.2,0.67
+2023-07-31,Manicaland,0.358,37.2,0.71
+2023-08-01,Manicaland,0.443,41.4,0.3
+2023-08-02,Manicaland,0.415,42.1,0.43
+2023-08-03,Manicaland,0.424,3.0,0.27
+2023-08-04,Manicaland,0.356,36.7,0.77
+2023-08-05,Manicaland,0.443,5.1,0.35
+2023-08-06,Manicaland,0.36,14.0,0.44
+2023-08-07,Manicaland,0.302,22.8,0.42
+2023-08-08,Manicaland,0.403,40.0,0.39
+2023-08-09,Manicaland,0.397,46.8,0.59
+2023-08-10,Manicaland,0.365,4.8,0.5
+2023-08-11,Manicaland,0.421,7.5,0.32
+2023-08-12,Manicaland,0.388,29.8,0.77
+2023-08-13,Manicaland,0.373,14.4,0.3
+2023-08-14,Manicaland,0.394,25.3,0.29
+2023-08-15,Manicaland,0.324,33.6,0.75
+2023-08-16,Manicaland,0.404,14.4,0.24
+2023-08-17,Manicaland,0.383,25.9,0.57
+2023-08-18,Manicaland,0.426,11.3,0.45
+2023-08-19,Manicaland,0.382,32.3,0.41
+2023-08-20,Manicaland,0.389,36.8,0.7
+2023-08-21,Manicaland,0.519,17.5,0.75
+2023-08-22,Manicaland,0.443,8.5,0.22
+2023-08-23,Manicaland,0.428,6.7,0.47
+2023-08-24,Manicaland,0.406,31.7,0.76
+2023-08-25,Manicaland,0.343,22.0,0.44
+2023-08-26,Manicaland,0.366,44.1,0.62
+2023-08-27,Manicaland,0.367,22.3,0.4
+2023-08-28,Manicaland,0.35,36.5,0.54
+2023-08-29,Manicaland,0.476,9.5,0.32
+2023-08-30,Manicaland,0.304,13.8,0.2
+2023-08-31,Manicaland,0.416,16.8,0.5
+2023-09-01,Manicaland,0.327,44.9,0.72
+2023-09-02,Manicaland,0.389,21.1,0.33
+2023-09-03,Manicaland,0.344,15.0,0.43
+2023-09-04,Manicaland,0.352,4.6,0.52
+2023-09-05,Manicaland,0.425,6.8,0.61
+2023-09-06,Manicaland,0.496,44.2,0.24
+2023-09-07,Manicaland,0.482,7.0,0.79
+2023-09-08,Manicaland,0.469,37.7,0.51
+2023-09-09,Manicaland,0.448,32.7,0.7
+2023-09-10,Manicaland,0.388,29.0,0.55
+2023-09-11,Manicaland,0.388,13.2,0.36
+2023-09-12,Manicaland,0.42,20.2,0.42
+2023-09-13,Manicaland,0.353,7.9,0.67
+2023-09-14,Manicaland,0.468,20.9,0.28
+2023-09-15,Manicaland,0.365,34.0,0.2
+2023-09-16,Manicaland,0.453,9.7,0.63
+2023-09-17,Manicaland,0.365,6.6,0.38
+2023-09-18,Manicaland,0.378,25.9,0.42
+2023-09-19,Manicaland,0.396,33.3,0.48
+2023-09-20,Manicaland,0.427,17.5,0.41
+2023-09-21,Manicaland,0.413,35.5,0.41
+2023-09-22,Manicaland,0.425,33.3,0.24
+2023-09-23,Manicaland,0.368,1.6,0.72
+2023-09-24,Manicaland,0.429,21.2,0.59
+2023-09-25,Manicaland,0.39,43.8,0.52
+2023-09-26,Manicaland,0.402,4.5,0.56
+2023-09-27,Manicaland,0.287,48.9,0.54
+2023-09-28,Manicaland,0.403,2.9,0.76
+2023-09-29,Manicaland,0.419,48.9,0.62
+2023-09-30,Manicaland,0.417,33.0,0.8
+2023-10-01,Manicaland,0.453,0.8,0.77
+2023-10-02,Manicaland,0.411,39.0,0.41
+2023-10-03,Manicaland,0.366,7.0,0.2
+2023-10-04,Manicaland,0.38,16.5,0.5
+2023-10-05,Manicaland,0.408,35.5,0.7
+2023-10-06,Manicaland,0.36,6.8,0.68
+2023-10-07,Manicaland,0.474,38.3,0.76
+2023-10-08,Manicaland,0.345,14.9,0.52
+2023-10-09,Manicaland,0.364,29.5,0.32
+2023-10-10,Manicaland,0.418,35.0,0.41
+2023-10-11,Manicaland,0.363,25.7,0.64
+2023-10-12,Manicaland,0.359,21.8,0.47
+2023-10-13,Manicaland,0.501,16.8,0.2
+2023-10-14,Manicaland,0.403,0.7,0.56
+2023-10-15,Manicaland,0.418,4.7,0.26
+2023-10-16,Manicaland,0.517,5.4,0.68
+2023-10-17,Manicaland,0.484,33.7,0.36
+2023-10-18,Manicaland,0.408,10.9,0.73
+2023-10-19,Manicaland,0.459,22.5,0.31
+2023-10-20,Manicaland,0.407,27.8,0.46
+2023-10-21,Manicaland,0.44,38.1,0.29
+2023-10-22,Manicaland,0.447,17.8,0.43
+2023-10-23,Manicaland,0.354,44.4,0.31
+2023-10-24,Manicaland,0.309,6.4,0.28
+2023-10-25,Manicaland,0.299,2.8,0.41
+2023-10-26,Manicaland,0.384,0.0,0.21
+2023-10-27,Manicaland,0.422,21.6,0.6
+2023-10-28,Manicaland,0.305,1.0,0.72
+2023-10-29,Manicaland,0.425,30.3,0.26
+2023-10-30,Manicaland,0.358,15.9,0.77
+2023-10-31,Manicaland,0.337,26.2,0.29
+2023-11-01,Manicaland,0.772,171.0,0.61
+2023-11-02,Manicaland,0.67,77.4,0.71
+2023-11-03,Manicaland,0.673,138.8,0.44
+2023-11-04,Manicaland,0.667,55.6,0.24
+2023-11-05,Manicaland,0.631,103.1,0.65
+2023-11-06,Manicaland,0.677,91.3,0.33
+2023-11-07,Manicaland,0.774,192.7,0.34
+2023-11-08,Manicaland,0.687,196.9,0.57
+2023-11-09,Manicaland,0.713,62.7,0.75
+2023-11-10,Manicaland,0.631,144.2,0.46
+2023-11-11,Manicaland,0.692,127.0,0.57
+2023-11-12,Manicaland,0.697,102.3,0.3
+2023-11-13,Manicaland,0.723,129.6,0.71
+2023-11-14,Manicaland,0.713,95.2,0.68
+2023-11-15,Manicaland,0.69,103.3,0.51
+2023-11-16,Manicaland,0.691,90.1,0.45
+2023-11-17,Manicaland,0.743,186.2,0.55
+2023-11-18,Manicaland,0.806,56.7,0.47
+2023-11-19,Manicaland,0.631,137.8,0.45
+2023-11-20,Manicaland,0.683,69.7,0.74
+2023-11-21,Manicaland,0.699,73.0,0.42
+2023-11-22,Manicaland,0.622,145.3,0.68
+2023-11-23,Manicaland,0.639,90.8,0.31
+2023-11-24,Manicaland,0.726,139.6,0.66
+2023-11-25,Manicaland,0.715,58.6,0.48
+2023-11-26,Manicaland,0.692,149.8,0.68
+2023-11-27,Manicaland,0.767,192.0,0.79
+2023-11-28,Manicaland,0.68,157.9,0.49
+2023-11-29,Manicaland,0.681,152.4,0.75
+2023-11-30,Manicaland,0.731,157.3,0.34
+2023-12-01,Manicaland,0.64,126.4,0.59
+2023-12-02,Manicaland,0.726,72.0,0.29
+2023-12-03,Manicaland,0.772,124.2,0.69
+2023-12-04,Manicaland,0.692,81.8,0.46
+2023-12-05,Manicaland,0.632,124.3,0.46
+2023-12-06,Manicaland,0.663,177.6,0.65
+2023-12-07,Manicaland,0.757,139.2,0.59
+2023-12-08,Manicaland,0.708,160.0,0.78
+2023-12-09,Manicaland,0.723,197.8,0.77
+2023-12-10,Manicaland,0.684,55.7,0.47
+2023-12-11,Manicaland,0.65,69.2,0.22
+2023-12-12,Manicaland,0.741,186.0,0.77
+2023-12-13,Manicaland,0.684,52.4,0.38
+2023-12-14,Manicaland,0.736,146.3,0.55
+2023-12-15,Manicaland,0.734,170.9,0.26
+2023-12-16,Manicaland,0.685,162.5,0.34
+2023-12-17,Manicaland,0.696,103.1,0.42
+2023-12-18,Manicaland,0.728,120.8,0.23
+2023-12-19,Manicaland,0.705,79.2,0.57
+2023-12-20,Manicaland,0.727,65.2,0.32
+2023-12-21,Manicaland,0.693,150.3,0.48
+2023-12-22,Manicaland,0.714,152.3,0.45
+2023-12-23,Manicaland,0.618,166.5,0.78
+2023-12-24,Manicaland,0.755,135.2,0.77
+2023-12-25,Manicaland,0.618,59.2,0.35
+2023-12-26,Manicaland,0.622,194.3,0.74
+2023-12-27,Manicaland,0.759,70.7,0.31
+2023-12-28,Manicaland,0.607,188.9,0.47
+2023-12-29,Manicaland,0.69,87.2,0.7
+2023-12-30,Manicaland,0.714,74.9,0.47
+2023-12-31,Manicaland,0.724,193.6,0.21
+2022-01-01,Midlands,0.633,50.6,0.53
+2022-01-02,Midlands,0.637,192.4,0.31
+2022-01-03,Midlands,0.63,171.4,0.8
+2022-01-04,Midlands,0.788,118.6,0.36
+2022-01-05,Midlands,0.717,114.7,0.5
+2022-01-06,Midlands,0.626,165.0,0.62
+2022-01-07,Midlands,0.718,83.0,0.69
+2022-01-08,Midlands,0.607,96.2,0.54
+2022-01-09,Midlands,0.729,52.3,0.26
+2022-01-10,Midlands,0.702,68.3,0.33
+2022-01-11,Midlands,0.643,157.2,0.47
+2022-01-12,Midlands,0.707,131.8,0.74
+2022-01-13,Midlands,0.649,57.0,0.35
+2022-01-14,Midlands,0.772,175.2,0.57
+2022-01-15,Midlands,0.65,175.6,0.45
+2022-01-16,Midlands,0.742,55.1,0.46
+2022-01-17,Midlands,0.721,112.9,0.5
+2022-01-18,Midlands,0.566,199.1,0.41
+2022-01-19,Midlands,0.77,165.9,0.51
+2022-01-20,Midlands,0.715,60.5,0.54
+2022-01-21,Midlands,0.7,88.4,0.69
+2022-01-22,Midlands,0.674,187.9,0.32
+2022-01-23,Midlands,0.7,155.7,0.27
+2022-01-24,Midlands,0.645,154.8,0.4
+2022-01-25,Midlands,0.77,143.5,0.63
+2022-01-26,Midlands,0.659,116.7,0.38
+2022-01-27,Midlands,0.725,99.2,0.24
+2022-01-28,Midlands,0.687,169.5,0.64
+2022-01-29,Midlands,0.729,96.2,0.73
+2022-01-30,Midlands,0.722,115.1,0.24
+2022-01-31,Midlands,0.619,108.8,0.45
+2022-02-01,Midlands,0.694,157.1,0.76
+2022-02-02,Midlands,0.722,93.1,0.66
+2022-02-03,Midlands,0.706,78.3,0.35
+2022-02-04,Midlands,0.676,61.9,0.38
+2022-02-05,Midlands,0.708,108.5,0.72
+2022-02-06,Midlands,0.755,113.8,0.52
+2022-02-07,Midlands,0.717,95.4,0.7
+2022-02-08,Midlands,0.64,173.1,0.44
+2022-02-09,Midlands,0.722,125.1,0.51
+2022-02-10,Midlands,0.709,107.1,0.52
+2022-02-11,Midlands,0.768,65.4,0.79
+2022-02-12,Midlands,0.687,154.3,0.25
+2022-02-13,Midlands,0.553,109.6,0.74
+2022-02-14,Midlands,0.654,91.2,0.32
+2022-02-15,Midlands,0.63,182.2,0.28
+2022-02-16,Midlands,0.653,158.8,0.72
+2022-02-17,Midlands,0.702,183.1,0.38
+2022-02-18,Midlands,0.726,71.6,0.52
+2022-02-19,Midlands,0.672,187.0,0.64
+2022-02-20,Midlands,0.66,136.0,0.29
+2022-02-21,Midlands,0.676,196.8,0.74
+2022-02-22,Midlands,0.744,101.1,0.3
+2022-02-23,Midlands,0.634,91.5,0.64
+2022-02-24,Midlands,0.665,157.6,0.62
+2022-02-25,Midlands,0.689,151.4,0.77
+2022-02-26,Midlands,0.686,167.5,0.34
+2022-02-27,Midlands,0.734,146.6,0.57
+2022-02-28,Midlands,0.709,153.5,0.37
+2022-03-01,Midlands,0.727,75.8,0.63
+2022-03-02,Midlands,0.624,90.0,0.31
+2022-03-03,Midlands,0.707,69.6,0.42
+2022-03-04,Midlands,0.597,155.9,0.62
+2022-03-05,Midlands,0.761,63.7,0.51
+2022-03-06,Midlands,0.679,104.4,0.56
+2022-03-07,Midlands,0.694,85.0,0.3
+2022-03-08,Midlands,0.722,142.3,0.25
+2022-03-09,Midlands,0.722,78.0,0.39
+2022-03-10,Midlands,0.69,167.8,0.36
+2022-03-11,Midlands,0.713,160.5,0.61
+2022-03-12,Midlands,0.754,83.4,0.45
+2022-03-13,Midlands,0.73,111.2,0.76
+2022-03-14,Midlands,0.691,149.1,0.36
+2022-03-15,Midlands,0.709,172.3,0.75
+2022-03-16,Midlands,0.638,161.0,0.42
+2022-03-17,Midlands,0.714,188.2,0.61
+2022-03-18,Midlands,0.736,93.8,0.41
+2022-03-19,Midlands,0.702,85.7,0.67
+2022-03-20,Midlands,0.604,149.5,0.25
+2022-03-21,Midlands,0.678,145.7,0.74
+2022-03-22,Midlands,0.721,104.4,0.55
+2022-03-23,Midlands,0.645,157.7,0.66
+2022-03-24,Midlands,0.756,147.5,0.76
+2022-03-25,Midlands,0.679,59.2,0.5
+2022-03-26,Midlands,0.68,57.9,0.4
+2022-03-27,Midlands,0.767,124.1,0.26
+2022-03-28,Midlands,0.717,109.7,0.78
+2022-03-29,Midlands,0.62,126.6,0.79
+2022-03-30,Midlands,0.747,84.2,0.32
+2022-03-31,Midlands,0.667,155.5,0.39
+2022-04-01,Midlands,0.453,5.2,0.24
+2022-04-02,Midlands,0.425,36.3,0.32
+2022-04-03,Midlands,0.404,41.1,0.79
+2022-04-04,Midlands,0.392,31.2,0.28
+2022-04-05,Midlands,0.502,22.0,0.43
+2022-04-06,Midlands,0.397,47.2,0.2
+2022-04-07,Midlands,0.417,21.2,0.51
+2022-04-08,Midlands,0.321,39.7,0.58
+2022-04-09,Midlands,0.329,9.7,0.66
+2022-04-10,Midlands,0.345,26.4,0.49
+2022-04-11,Midlands,0.356,16.8,0.34
+2022-04-12,Midlands,0.462,15.4,0.32
+2022-04-13,Midlands,0.398,31.4,0.71
+2022-04-14,Midlands,0.404,27.3,0.6
+2022-04-15,Midlands,0.441,49.2,0.7
+2022-04-16,Midlands,0.378,0.3,0.79
+2022-04-17,Midlands,0.409,49.3,0.78
+2022-04-18,Midlands,0.424,35.5,0.38
+2022-04-19,Midlands,0.43,6.2,0.79
+2022-04-20,Midlands,0.366,28.7,0.46
+2022-04-21,Midlands,0.446,34.4,0.58
+2022-04-22,Midlands,0.403,16.3,0.68
+2022-04-23,Midlands,0.463,46.5,0.51
+2022-04-24,Midlands,0.408,22.2,0.53
+2022-04-25,Midlands,0.291,40.9,0.71
+2022-04-26,Midlands,0.398,46.8,0.79
+2022-04-27,Midlands,0.413,36.0,0.76
+2022-04-28,Midlands,0.412,44.3,0.61
+2022-04-29,Midlands,0.471,23.4,0.61
+2022-04-30,Midlands,0.472,10.2,0.77
+2022-05-01,Midlands,0.397,30.9,0.65
+2022-05-02,Midlands,0.429,49.3,0.77
+2022-05-03,Midlands,0.416,45.5,0.27
+2022-05-04,Midlands,0.48,25.1,0.3
+2022-05-05,Midlands,0.447,37.1,0.76
+2022-05-06,Midlands,0.354,27.9,0.44
+2022-05-07,Midlands,0.481,20.9,0.78
+2022-05-08,Midlands,0.379,17.4,0.7
+2022-05-09,Midlands,0.395,34.1,0.77
+2022-05-10,Midlands,0.422,4.5,0.49
+2022-05-11,Midlands,0.415,44.4,0.31
+2022-05-12,Midlands,0.38,14.7,0.77
+2022-05-13,Midlands,0.414,18.8,0.52
+2022-05-14,Midlands,0.402,3.6,0.5
+2022-05-15,Midlands,0.444,25.4,0.75
+2022-05-16,Midlands,0.301,24.7,0.37
+2022-05-17,Midlands,0.505,43.6,0.22
+2022-05-18,Midlands,0.353,25.3,0.24
+2022-05-19,Midlands,0.381,41.5,0.67
+2022-05-20,Midlands,0.42,14.0,0.65
+2022-05-21,Midlands,0.331,4.2,0.44
+2022-05-22,Midlands,0.369,34.8,0.73
+2022-05-23,Midlands,0.392,3.2,0.44
+2022-05-24,Midlands,0.328,4.2,0.59
+2022-05-25,Midlands,0.419,30.1,0.46
+2022-05-26,Midlands,0.389,28.6,0.5
+2022-05-27,Midlands,0.368,9.5,0.74
+2022-05-28,Midlands,0.456,11.3,0.69
+2022-05-29,Midlands,0.353,41.4,0.42
+2022-05-30,Midlands,0.52,0.7,0.22
+2022-05-31,Midlands,0.314,41.1,0.38
+2022-06-01,Midlands,0.326,23.3,0.34
+2022-06-02,Midlands,0.412,14.6,0.7
+2022-06-03,Midlands,0.511,26.1,0.71
+2022-06-04,Midlands,0.349,24.0,0.21
+2022-06-05,Midlands,0.377,22.1,0.36
+2022-06-06,Midlands,0.395,2.3,0.28
+2022-06-07,Midlands,0.429,8.6,0.3
+2022-06-08,Midlands,0.468,49.1,0.21
+2022-06-09,Midlands,0.277,1.7,0.27
+2022-06-10,Midlands,0.341,38.4,0.77
+2022-06-11,Midlands,0.392,23.9,0.45
+2022-06-12,Midlands,0.398,12.6,0.53
+2022-06-13,Midlands,0.337,33.6,0.21
+2022-06-14,Midlands,0.4,4.7,0.58
+2022-06-15,Midlands,0.425,17.2,0.53
+2022-06-16,Midlands,0.415,7.6,0.66
+2022-06-17,Midlands,0.409,17.2,0.33
+2022-06-18,Midlands,0.366,31.2,0.51
+2022-06-19,Midlands,0.421,26.7,0.4
+2022-06-20,Midlands,0.423,13.7,0.35
+2022-06-21,Midlands,0.441,21.5,0.21
+2022-06-22,Midlands,0.298,37.2,0.3
+2022-06-23,Midlands,0.34,47.9,0.54
+2022-06-24,Midlands,0.4,10.3,0.57
+2022-06-25,Midlands,0.479,1.7,0.57
+2022-06-26,Midlands,0.387,27.5,0.7
+2022-06-27,Midlands,0.435,12.9,0.68
+2022-06-28,Midlands,0.48,24.4,0.52
+2022-06-29,Midlands,0.447,4.2,0.39
+2022-06-30,Midlands,0.382,45.2,0.24
+2022-07-01,Midlands,0.447,22.8,0.24
+2022-07-02,Midlands,0.383,6.7,0.2
+2022-07-03,Midlands,0.399,20.7,0.64
+2022-07-04,Midlands,0.424,27.8,0.27
+2022-07-05,Midlands,0.349,27.0,0.79
+2022-07-06,Midlands,0.399,43.2,0.25
+2022-07-07,Midlands,0.373,42.1,0.23
+2022-07-08,Midlands,0.485,22.2,0.51
+2022-07-09,Midlands,0.387,0.4,0.38
+2022-07-10,Midlands,0.359,21.8,0.74
+2022-07-11,Midlands,0.366,36.2,0.44
+2022-07-12,Midlands,0.427,3.9,0.35
+2022-07-13,Midlands,0.433,18.1,0.27
+2022-07-14,Midlands,0.35,24.2,0.47
+2022-07-15,Midlands,0.463,25.2,0.52
+2022-07-16,Midlands,0.43,19.1,0.39
+2022-07-17,Midlands,0.314,44.8,0.71
+2022-07-18,Midlands,0.4,18.0,0.24
+2022-07-19,Midlands,0.386,16.6,0.34
+2022-07-20,Midlands,0.446,39.3,0.23
+2022-07-21,Midlands,0.37,15.5,0.5
+2022-07-22,Midlands,0.319,21.6,0.42
+2022-07-23,Midlands,0.393,37.3,0.23
+2022-07-24,Midlands,0.332,45.1,0.21
+2022-07-25,Midlands,0.464,29.9,0.42
+2022-07-26,Midlands,0.37,2.8,0.35
+2022-07-27,Midlands,0.415,34.1,0.45
+2022-07-28,Midlands,0.415,15.8,0.25
+2022-07-29,Midlands,0.356,28.6,0.62
+2022-07-30,Midlands,0.416,7.5,0.7
+2022-07-31,Midlands,0.408,7.6,0.32
+2022-08-01,Midlands,0.398,40.0,0.27
+2022-08-02,Midlands,0.456,20.6,0.61
+2022-08-03,Midlands,0.496,2.2,0.33
+2022-08-04,Midlands,0.382,19.1,0.5
+2022-08-05,Midlands,0.392,41.9,0.77
+2022-08-06,Midlands,0.388,22.1,0.75
+2022-08-07,Midlands,0.337,4.2,0.44
+2022-08-08,Midlands,0.37,45.6,0.24
+2022-08-09,Midlands,0.48,25.6,0.55
+2022-08-10,Midlands,0.415,43.8,0.74
+2022-08-11,Midlands,0.34,45.9,0.27
+2022-08-12,Midlands,0.399,21.0,0.67
+2022-08-13,Midlands,0.425,34.2,0.71
+2022-08-14,Midlands,0.436,46.2,0.79
+2022-08-15,Midlands,0.278,11.2,0.44
+2022-08-16,Midlands,0.424,48.3,0.65
+2022-08-17,Midlands,0.303,37.5,0.76
+2022-08-18,Midlands,0.447,46.2,0.56
+2022-08-19,Midlands,0.48,25.0,0.21
+2022-08-20,Midlands,0.353,32.9,0.43
+2022-08-21,Midlands,0.429,17.0,0.26
+2022-08-22,Midlands,0.352,31.6,0.54
+2022-08-23,Midlands,0.424,37.6,0.72
+2022-08-24,Midlands,0.395,37.7,0.57
+2022-08-25,Midlands,0.395,9.0,0.32
+2022-08-26,Midlands,0.402,23.6,0.56
+2022-08-27,Midlands,0.429,10.3,0.49
+2022-08-28,Midlands,0.426,13.0,0.76
+2022-08-29,Midlands,0.41,12.0,0.33
+2022-08-30,Midlands,0.331,10.4,0.55
+2022-08-31,Midlands,0.349,17.4,0.29
+2022-09-01,Midlands,0.401,49.8,0.71
+2022-09-02,Midlands,0.39,16.3,0.65
+2022-09-03,Midlands,0.438,34.5,0.37
+2022-09-04,Midlands,0.395,5.4,0.77
+2022-09-05,Midlands,0.469,4.5,0.77
+2022-09-06,Midlands,0.41,22.2,0.35
+2022-09-07,Midlands,0.394,47.7,0.36
+2022-09-08,Midlands,0.304,3.4,0.68
+2022-09-09,Midlands,0.381,44.0,0.56
+2022-09-10,Midlands,0.322,46.9,0.51
+2022-09-11,Midlands,0.354,29.2,0.58
+2022-09-12,Midlands,0.311,5.9,0.38
+2022-09-13,Midlands,0.468,24.6,0.54
+2022-09-14,Midlands,0.328,31.4,0.26
+2022-09-15,Midlands,0.425,17.1,0.34
+2022-09-16,Midlands,0.402,35.3,0.65
+2022-09-17,Midlands,0.343,11.7,0.27
+2022-09-18,Midlands,0.376,29.8,0.5
+2022-09-19,Midlands,0.494,5.2,0.39
+2022-09-20,Midlands,0.436,24.5,0.73
+2022-09-21,Midlands,0.452,19.8,0.74
+2022-09-22,Midlands,0.391,27.5,0.61
+2022-09-23,Midlands,0.391,41.3,0.71
+2022-09-24,Midlands,0.439,45.6,0.27
+2022-09-25,Midlands,0.408,40.0,0.28
+2022-09-26,Midlands,0.324,21.0,0.39
+2022-09-27,Midlands,0.363,14.3,0.72
+2022-09-28,Midlands,0.43,34.0,0.52
+2022-09-29,Midlands,0.459,15.7,0.49
+2022-09-30,Midlands,0.458,38.1,0.79
+2022-10-01,Midlands,0.377,39.7,0.57
+2022-10-02,Midlands,0.385,14.1,0.65
+2022-10-03,Midlands,0.412,32.4,0.71
+2022-10-04,Midlands,0.449,17.0,0.57
+2022-10-05,Midlands,0.383,29.1,0.68
+2022-10-06,Midlands,0.314,8.2,0.72
+2022-10-07,Midlands,0.401,32.9,0.42
+2022-10-08,Midlands,0.497,20.0,0.74
+2022-10-09,Midlands,0.448,31.6,0.42
+2022-10-10,Midlands,0.433,8.4,0.79
+2022-10-11,Midlands,0.508,13.4,0.46
+2022-10-12,Midlands,0.377,40.6,0.76
+2022-10-13,Midlands,0.357,6.2,0.54
+2022-10-14,Midlands,0.507,2.2,0.74
+2022-10-15,Midlands,0.461,18.6,0.22
+2022-10-16,Midlands,0.4,44.6,0.39
+2022-10-17,Midlands,0.341,42.3,0.48
+2022-10-18,Midlands,0.377,22.3,0.31
+2022-10-19,Midlands,0.402,42.0,0.76
+2022-10-20,Midlands,0.416,14.1,0.63
+2022-10-21,Midlands,0.397,29.6,0.53
+2022-10-22,Midlands,0.439,27.4,0.6
+2022-10-23,Midlands,0.474,47.9,0.63
+2022-10-24,Midlands,0.416,25.7,0.44
+2022-10-25,Midlands,0.374,21.5,0.24
+2022-10-26,Midlands,0.388,42.9,0.77
+2022-10-27,Midlands,0.34,36.4,0.6
+2022-10-28,Midlands,0.391,23.1,0.32
+2022-10-29,Midlands,0.408,32.2,0.38
+2022-10-30,Midlands,0.348,32.4,0.57
+2022-10-31,Midlands,0.396,43.0,0.37
+2022-11-01,Midlands,0.652,55.8,0.31
+2022-11-02,Midlands,0.773,172.5,0.46
+2022-11-03,Midlands,0.741,167.8,0.76
+2022-11-04,Midlands,0.684,63.9,0.25
+2022-11-05,Midlands,0.612,105.8,0.78
+2022-11-06,Midlands,0.643,96.6,0.3
+2022-11-07,Midlands,0.603,121.2,0.62
+2022-11-08,Midlands,0.638,87.8,0.3
+2022-11-09,Midlands,0.658,152.2,0.6
+2022-11-10,Midlands,0.707,170.0,0.37
+2022-11-11,Midlands,0.682,104.5,0.3
+2022-11-12,Midlands,0.639,187.0,0.54
+2022-11-13,Midlands,0.678,169.7,0.74
+2022-11-14,Midlands,0.671,94.3,0.67
+2022-11-15,Midlands,0.683,61.5,0.57
+2022-11-16,Midlands,0.701,180.8,0.26
+2022-11-17,Midlands,0.726,188.1,0.68
+2022-11-18,Midlands,0.733,159.4,0.76
+2022-11-19,Midlands,0.736,187.6,0.47
+2022-11-20,Midlands,0.752,180.4,0.63
+2022-11-21,Midlands,0.716,70.1,0.73
+2022-11-22,Midlands,0.729,75.9,0.46
+2022-11-23,Midlands,0.724,187.4,0.65
+2022-11-24,Midlands,0.725,190.1,0.23
+2022-11-25,Midlands,0.708,87.6,0.55
+2022-11-26,Midlands,0.675,196.1,0.42
+2022-11-27,Midlands,0.793,126.0,0.55
+2022-11-28,Midlands,0.611,132.2,0.36
+2022-11-29,Midlands,0.75,94.9,0.31
+2022-11-30,Midlands,0.739,171.1,0.38
+2022-12-01,Midlands,0.702,75.1,0.69
+2022-12-02,Midlands,0.719,158.6,0.61
+2022-12-03,Midlands,0.691,57.5,0.69
+2022-12-04,Midlands,0.701,165.7,0.68
+2022-12-05,Midlands,0.676,150.3,0.47
+2022-12-06,Midlands,0.781,187.7,0.61
+2022-12-07,Midlands,0.753,174.0,0.48
+2022-12-08,Midlands,0.715,77.9,0.4
+2022-12-09,Midlands,0.697,181.1,0.46
+2022-12-10,Midlands,0.735,113.0,0.27
+2022-12-11,Midlands,0.785,174.8,0.43
+2022-12-12,Midlands,0.763,134.4,0.41
+2022-12-13,Midlands,0.729,187.5,0.22
+2022-12-14,Midlands,0.656,70.8,0.22
+2022-12-15,Midlands,0.66,80.3,0.79
+2022-12-16,Midlands,0.659,164.5,0.79
+2022-12-17,Midlands,0.762,96.6,0.62
+2022-12-18,Midlands,0.669,65.4,0.33
+2022-12-19,Midlands,0.707,95.1,0.68
+2022-12-20,Midlands,0.682,198.0,0.71
+2022-12-21,Midlands,0.693,128.1,0.27
+2022-12-22,Midlands,0.704,112.5,0.59
+2022-12-23,Midlands,0.631,62.4,0.61
+2022-12-24,Midlands,0.753,105.9,0.5
+2022-12-25,Midlands,0.628,90.8,0.34
+2022-12-26,Midlands,0.728,99.2,0.8
+2022-12-27,Midlands,0.514,166.8,0.64
+2022-12-28,Midlands,0.73,154.8,0.78
+2022-12-29,Midlands,0.686,68.5,0.72
+2022-12-30,Midlands,0.758,127.9,0.75
+2022-12-31,Midlands,0.737,153.1,0.69
+2023-01-01,Midlands,0.726,106.2,0.64
+2023-01-02,Midlands,0.647,165.4,0.25
+2023-01-03,Midlands,0.65,175.4,0.34
+2023-01-04,Midlands,0.756,53.8,0.46
+2023-01-05,Midlands,0.696,76.1,0.41
+2023-01-06,Midlands,0.688,121.0,0.49
+2023-01-07,Midlands,0.768,139.1,0.29
+2023-01-08,Midlands,0.682,80.4,0.4
+2023-01-09,Midlands,0.722,174.4,0.36
+2023-01-10,Midlands,0.602,172.7,0.42
+2023-01-11,Midlands,0.737,79.0,0.25
+2023-01-12,Midlands,0.704,53.0,0.35
+2023-01-13,Midlands,0.743,125.1,0.23
+2023-01-14,Midlands,0.686,66.6,0.74
+2023-01-15,Midlands,0.764,116.7,0.62
+2023-01-16,Midlands,0.679,63.3,0.3
+2023-01-17,Midlands,0.74,189.8,0.41
+2023-01-18,Midlands,0.712,163.4,0.6
+2023-01-19,Midlands,0.74,160.2,0.43
+2023-01-20,Midlands,0.769,158.9,0.7
+2023-01-21,Midlands,0.56,122.0,0.6
+2023-01-22,Midlands,0.655,125.4,0.76
+2023-01-23,Midlands,0.7,94.3,0.32
+2023-01-24,Midlands,0.716,66.8,0.6
+2023-01-25,Midlands,0.622,186.3,0.3
+2023-01-26,Midlands,0.682,182.5,0.46
+2023-01-27,Midlands,0.667,56.7,0.39
+2023-01-28,Midlands,0.724,120.2,0.32
+2023-01-29,Midlands,0.664,100.5,0.5
+2023-01-30,Midlands,0.742,168.3,0.74
+2023-01-31,Midlands,0.72,54.2,0.43
+2023-02-01,Midlands,0.734,165.2,0.36
+2023-02-02,Midlands,0.69,171.1,0.55
+2023-02-03,Midlands,0.761,171.5,0.64
+2023-02-04,Midlands,0.741,146.8,0.33
+2023-02-05,Midlands,0.62,138.0,0.76
+2023-02-06,Midlands,0.655,161.1,0.48
+2023-02-07,Midlands,0.679,102.5,0.55
+2023-02-08,Midlands,0.672,65.8,0.75
+2023-02-09,Midlands,0.757,194.0,0.48
+2023-02-10,Midlands,0.651,58.1,0.78
+2023-02-11,Midlands,0.694,50.0,0.77
+2023-02-12,Midlands,0.732,193.4,0.37
+2023-02-13,Midlands,0.667,112.1,0.69
+2023-02-14,Midlands,0.727,185.7,0.55
+2023-02-15,Midlands,0.766,77.1,0.21
+2023-02-16,Midlands,0.707,64.7,0.74
+2023-02-17,Midlands,0.699,80.9,0.28
+2023-02-18,Midlands,0.75,110.3,0.28
+2023-02-19,Midlands,0.621,109.3,0.74
+2023-02-20,Midlands,0.756,140.2,0.24
+2023-02-21,Midlands,0.712,94.5,0.43
+2023-02-22,Midlands,0.725,141.0,0.79
+2023-02-23,Midlands,0.731,154.4,0.44
+2023-02-24,Midlands,0.681,66.1,0.58
+2023-02-25,Midlands,0.663,148.1,0.28
+2023-02-26,Midlands,0.682,132.6,0.48
+2023-02-27,Midlands,0.656,176.3,0.34
+2023-02-28,Midlands,0.693,65.4,0.78
+2023-03-01,Midlands,0.712,165.7,0.35
+2023-03-02,Midlands,0.713,171.4,0.24
+2023-03-03,Midlands,0.661,58.5,0.75
+2023-03-04,Midlands,0.682,70.4,0.67
+2023-03-05,Midlands,0.684,102.3,0.79
+2023-03-06,Midlands,0.686,60.6,0.41
+2023-03-07,Midlands,0.693,119.5,0.24
+2023-03-08,Midlands,0.666,86.8,0.56
+2023-03-09,Midlands,0.743,109.1,0.32
+2023-03-10,Midlands,0.757,168.3,0.33
+2023-03-11,Midlands,0.723,153.1,0.28
+2023-03-12,Midlands,0.725,142.7,0.58
+2023-03-13,Midlands,0.705,114.6,0.47
+2023-03-14,Midlands,0.75,190.4,0.76
+2023-03-15,Midlands,0.679,128.3,0.53
+2023-03-16,Midlands,0.693,77.8,0.5
+2023-03-17,Midlands,0.803,75.8,0.56
+2023-03-18,Midlands,0.689,194.1,0.69
+2023-03-19,Midlands,0.684,145.2,0.69
+2023-03-20,Midlands,0.687,137.2,0.72
+2023-03-21,Midlands,0.718,109.9,0.63
+2023-03-22,Midlands,0.552,171.7,0.66
+2023-03-23,Midlands,0.718,171.2,0.26
+2023-03-24,Midlands,0.705,108.3,0.58
+2023-03-25,Midlands,0.623,167.6,0.67
+2023-03-26,Midlands,0.673,104.7,0.44
+2023-03-27,Midlands,0.656,92.8,0.56
+2023-03-28,Midlands,0.688,143.7,0.49
+2023-03-29,Midlands,0.696,189.1,0.54
+2023-03-30,Midlands,0.7,137.6,0.4
+2023-03-31,Midlands,0.687,99.4,0.73
+2023-04-01,Midlands,0.416,7.7,0.31
+2023-04-02,Midlands,0.417,23.6,0.74
+2023-04-03,Midlands,0.414,7.1,0.59
+2023-04-04,Midlands,0.394,34.3,0.63
+2023-04-05,Midlands,0.409,30.4,0.34
+2023-04-06,Midlands,0.429,26.8,0.76
+2023-04-07,Midlands,0.468,20.4,0.27
+2023-04-08,Midlands,0.38,30.0,0.56
+2023-04-09,Midlands,0.369,29.2,0.33
+2023-04-10,Midlands,0.451,41.8,0.35
+2023-04-11,Midlands,0.321,22.8,0.23
+2023-04-12,Midlands,0.459,48.1,0.78
+2023-04-13,Midlands,0.411,18.3,0.24
+2023-04-14,Midlands,0.415,16.3,0.71
+2023-04-15,Midlands,0.34,46.4,0.58
+2023-04-16,Midlands,0.439,10.7,0.54
+2023-04-17,Midlands,0.473,20.2,0.56
+2023-04-18,Midlands,0.389,26.3,0.6
+2023-04-19,Midlands,0.477,44.8,0.23
+2023-04-20,Midlands,0.414,39.3,0.76
+2023-04-21,Midlands,0.457,10.7,0.29
+2023-04-22,Midlands,0.459,37.3,0.7
+2023-04-23,Midlands,0.396,4.4,0.5
+2023-04-24,Midlands,0.352,5.9,0.39
+2023-04-25,Midlands,0.452,23.4,0.69
+2023-04-26,Midlands,0.451,22.2,0.74
+2023-04-27,Midlands,0.404,10.7,0.79
+2023-04-28,Midlands,0.378,41.4,0.49
+2023-04-29,Midlands,0.326,41.4,0.29
+2023-04-30,Midlands,0.413,15.3,0.66
+2023-05-01,Midlands,0.442,15.4,0.78
+2023-05-02,Midlands,0.347,35.7,0.66
+2023-05-03,Midlands,0.37,28.0,0.55
+2023-05-04,Midlands,0.271,12.2,0.23
+2023-05-05,Midlands,0.295,23.7,0.25
+2023-05-06,Midlands,0.375,41.5,0.52
+2023-05-07,Midlands,0.377,30.9,0.78
+2023-05-08,Midlands,0.373,22.8,0.43
+2023-05-09,Midlands,0.433,41.7,0.5
+2023-05-10,Midlands,0.275,19.6,0.28
+2023-05-11,Midlands,0.438,12.5,0.38
+2023-05-12,Midlands,0.361,11.6,0.32
+2023-05-13,Midlands,0.42,5.1,0.31
+2023-05-14,Midlands,0.369,20.5,0.8
+2023-05-15,Midlands,0.412,45.3,0.7
+2023-05-16,Midlands,0.359,49.4,0.52
+2023-05-17,Midlands,0.398,7.6,0.31
+2023-05-18,Midlands,0.38,25.4,0.74
+2023-05-19,Midlands,0.425,43.9,0.53
+2023-05-20,Midlands,0.46,27.3,0.29
+2023-05-21,Midlands,0.337,37.1,0.65
+2023-05-22,Midlands,0.403,23.2,0.78
+2023-05-23,Midlands,0.405,40.3,0.34
+2023-05-24,Midlands,0.451,11.9,0.49
+2023-05-25,Midlands,0.382,5.4,0.39
+2023-05-26,Midlands,0.326,1.9,0.29
+2023-05-27,Midlands,0.424,46.6,0.41
+2023-05-28,Midlands,0.438,26.4,0.45
+2023-05-29,Midlands,0.405,17.2,0.72
+2023-05-30,Midlands,0.458,13.5,0.49
+2023-05-31,Midlands,0.319,16.0,0.49
+2023-06-01,Midlands,0.411,39.7,0.27
+2023-06-02,Midlands,0.363,26.4,0.24
+2023-06-03,Midlands,0.399,7.9,0.34
+2023-06-04,Midlands,0.406,35.8,0.38
+2023-06-05,Midlands,0.483,5.8,0.23
+2023-06-06,Midlands,0.38,19.8,0.25
+2023-06-07,Midlands,0.452,48.6,0.65
+2023-06-08,Midlands,0.37,49.9,0.67
+2023-06-09,Midlands,0.355,40.6,0.35
+2023-06-10,Midlands,0.463,49.6,0.61
+2023-06-11,Midlands,0.317,47.5,0.38
+2023-06-12,Midlands,0.424,46.7,0.29
+2023-06-13,Midlands,0.405,34.6,0.44
+2023-06-14,Midlands,0.474,20.7,0.48
+2023-06-15,Midlands,0.486,1.7,0.52
+2023-06-16,Midlands,0.34,36.1,0.26
+2023-06-17,Midlands,0.468,16.8,0.32
+2023-06-18,Midlands,0.304,43.0,0.35
+2023-06-19,Midlands,0.342,12.5,0.77
+2023-06-20,Midlands,0.468,12.6,0.3
+2023-06-21,Midlands,0.488,42.2,0.55
+2023-06-22,Midlands,0.34,12.2,0.5
+2023-06-23,Midlands,0.423,21.3,0.21
+2023-06-24,Midlands,0.492,18.1,0.37
+2023-06-25,Midlands,0.477,30.2,0.55
+2023-06-26,Midlands,0.379,43.2,0.36
+2023-06-27,Midlands,0.38,26.8,0.32
+2023-06-28,Midlands,0.33,38.6,0.75
+2023-06-29,Midlands,0.323,31.2,0.56
+2023-06-30,Midlands,0.439,49.0,0.33
+2023-07-01,Midlands,0.333,46.9,0.59
+2023-07-02,Midlands,0.477,10.2,0.37
+2023-07-03,Midlands,0.308,22.9,0.74
+2023-07-04,Midlands,0.378,7.3,0.62
+2023-07-05,Midlands,0.468,10.7,0.66
+2023-07-06,Midlands,0.375,40.2,0.72
+2023-07-07,Midlands,0.384,27.3,0.22
+2023-07-08,Midlands,0.364,38.7,0.79
+2023-07-09,Midlands,0.425,25.0,0.46
+2023-07-10,Midlands,0.422,9.9,0.41
+2023-07-11,Midlands,0.454,35.8,0.25
+2023-07-12,Midlands,0.377,31.3,0.67
+2023-07-13,Midlands,0.484,43.4,0.23
+2023-07-14,Midlands,0.43,27.6,0.38
+2023-07-15,Midlands,0.264,28.3,0.23
+2023-07-16,Midlands,0.446,27.3,0.22
+2023-07-17,Midlands,0.445,10.9,0.61
+2023-07-18,Midlands,0.406,49.9,0.76
+2023-07-19,Midlands,0.399,10.2,0.47
+2023-07-20,Midlands,0.422,18.1,0.48
+2023-07-21,Midlands,0.387,49.7,0.41
+2023-07-22,Midlands,0.357,5.5,0.36
+2023-07-23,Midlands,0.385,16.9,0.42
+2023-07-24,Midlands,0.433,5.2,0.41
+2023-07-25,Midlands,0.397,42.8,0.57
+2023-07-26,Midlands,0.392,31.5,0.65
+2023-07-27,Midlands,0.399,15.9,0.48
+2023-07-28,Midlands,0.303,25.0,0.26
+2023-07-29,Midlands,0.355,37.3,0.51
+2023-07-30,Midlands,0.407,45.4,0.57
+2023-07-31,Midlands,0.375,3.2,0.57
+2023-08-01,Midlands,0.431,33.3,0.65
+2023-08-02,Midlands,0.437,49.4,0.44
+2023-08-03,Midlands,0.531,2.3,0.4
+2023-08-04,Midlands,0.366,8.9,0.52
+2023-08-05,Midlands,0.381,38.1,0.8
+2023-08-06,Midlands,0.316,7.5,0.79
+2023-08-07,Midlands,0.378,3.2,0.4
+2023-08-08,Midlands,0.444,12.1,0.53
+2023-08-09,Midlands,0.469,31.8,0.64
+2023-08-10,Midlands,0.341,26.9,0.38
+2023-08-11,Midlands,0.359,44.3,0.35
+2023-08-12,Midlands,0.349,24.6,0.58
+2023-08-13,Midlands,0.354,5.3,0.51
+2023-08-14,Midlands,0.428,43.8,0.31
+2023-08-15,Midlands,0.355,11.4,0.46
+2023-08-16,Midlands,0.309,16.9,0.48
+2023-08-17,Midlands,0.417,17.5,0.32
+2023-08-18,Midlands,0.443,20.4,0.52
+2023-08-19,Midlands,0.473,2.9,0.49
+2023-08-20,Midlands,0.399,24.6,0.32
+2023-08-21,Midlands,0.419,33.0,0.5
+2023-08-22,Midlands,0.422,14.4,0.78
+2023-08-23,Midlands,0.478,32.7,0.64
+2023-08-24,Midlands,0.426,25.6,0.76
+2023-08-25,Midlands,0.419,3.8,0.71
+2023-08-26,Midlands,0.447,41.5,0.42
+2023-08-27,Midlands,0.383,14.1,0.39
+2023-08-28,Midlands,0.465,36.2,0.46
+2023-08-29,Midlands,0.327,31.1,0.35
+2023-08-30,Midlands,0.524,42.5,0.51
+2023-08-31,Midlands,0.378,8.5,0.65
+2023-09-01,Midlands,0.368,16.4,0.59
+2023-09-02,Midlands,0.418,8.6,0.41
+2023-09-03,Midlands,0.425,41.9,0.35
+2023-09-04,Midlands,0.333,24.0,0.65
+2023-09-05,Midlands,0.373,23.5,0.71
+2023-09-06,Midlands,0.413,26.6,0.47
+2023-09-07,Midlands,0.426,9.3,0.49
+2023-09-08,Midlands,0.443,6.3,0.58
+2023-09-09,Midlands,0.377,30.6,0.35
+2023-09-10,Midlands,0.409,38.6,0.33
+2023-09-11,Midlands,0.519,31.5,0.79
+2023-09-12,Midlands,0.461,35.8,0.5
+2023-09-13,Midlands,0.423,40.6,0.21
+2023-09-14,Midlands,0.419,45.7,0.59
+2023-09-15,Midlands,0.327,40.9,0.44
+2023-09-16,Midlands,0.382,6.6,0.3
+2023-09-17,Midlands,0.411,27.7,0.6
+2023-09-18,Midlands,0.381,28.8,0.58
+2023-09-19,Midlands,0.364,26.0,0.4
+2023-09-20,Midlands,0.396,15.3,0.38
+2023-09-21,Midlands,0.343,38.3,0.63
+2023-09-22,Midlands,0.373,13.5,0.78
+2023-09-23,Midlands,0.325,17.6,0.51
+2023-09-24,Midlands,0.483,10.3,0.53
+2023-09-25,Midlands,0.361,25.4,0.56
+2023-09-26,Midlands,0.423,45.4,0.49
+2023-09-27,Midlands,0.38,29.3,0.54
+2023-09-28,Midlands,0.338,33.6,0.35
+2023-09-29,Midlands,0.389,26.2,0.52
+2023-09-30,Midlands,0.377,50.0,0.78
+2023-10-01,Midlands,0.318,42.2,0.38
+2023-10-02,Midlands,0.303,29.6,0.21
+2023-10-03,Midlands,0.377,37.6,0.3
+2023-10-04,Midlands,0.345,22.8,0.56
+2023-10-05,Midlands,0.34,29.3,0.47
+2023-10-06,Midlands,0.35,25.6,0.49
+2023-10-07,Midlands,0.29,3.8,0.78
+2023-10-08,Midlands,0.438,40.2,0.79
+2023-10-09,Midlands,0.39,12.0,0.2
+2023-10-10,Midlands,0.401,12.5,0.64
+2023-10-11,Midlands,0.378,15.2,0.64
+2023-10-12,Midlands,0.402,48.9,0.69
+2023-10-13,Midlands,0.413,24.6,0.36
+2023-10-14,Midlands,0.423,27.2,0.43
+2023-10-15,Midlands,0.351,35.2,0.44
+2023-10-16,Midlands,0.396,37.0,0.72
+2023-10-17,Midlands,0.371,23.2,0.49
+2023-10-18,Midlands,0.36,24.8,0.41
+2023-10-19,Midlands,0.445,16.1,0.56
+2023-10-20,Midlands,0.497,27.5,0.75
+2023-10-21,Midlands,0.366,12.3,0.33
+2023-10-22,Midlands,0.398,15.9,0.51
+2023-10-23,Midlands,0.339,1.7,0.28
+2023-10-24,Midlands,0.374,27.6,0.7
+2023-10-25,Midlands,0.452,5.1,0.57
+2023-10-26,Midlands,0.406,22.7,0.74
+2023-10-27,Midlands,0.38,17.0,0.68
+2023-10-28,Midlands,0.444,12.8,0.61
+2023-10-29,Midlands,0.367,33.2,0.59
+2023-10-30,Midlands,0.409,29.9,0.5
+2023-10-31,Midlands,0.365,8.7,0.55
+2023-11-01,Midlands,0.74,198.9,0.71
+2023-11-02,Midlands,0.766,72.0,0.31
+2023-11-03,Midlands,0.693,111.8,0.37
+2023-11-04,Midlands,0.743,162.5,0.75
+2023-11-05,Midlands,0.722,97.1,0.6
+2023-11-06,Midlands,0.732,107.0,0.6
+2023-11-07,Midlands,0.713,64.0,0.47
+2023-11-08,Midlands,0.675,120.3,0.38
+2023-11-09,Midlands,0.702,157.1,0.79
+2023-11-10,Midlands,0.637,131.9,0.61
+2023-11-11,Midlands,0.692,80.9,0.62
+2023-11-12,Midlands,0.741,92.1,0.65
+2023-11-13,Midlands,0.763,101.4,0.56
+2023-11-14,Midlands,0.627,190.4,0.25
+2023-11-15,Midlands,0.657,97.8,0.38
+2023-11-16,Midlands,0.813,166.1,0.47
+2023-11-17,Midlands,0.675,191.7,0.42
+2023-11-18,Midlands,0.673,54.3,0.45
+2023-11-19,Midlands,0.707,170.6,0.29
+2023-11-20,Midlands,0.657,108.3,0.22
+2023-11-21,Midlands,0.708,104.5,0.77
+2023-11-22,Midlands,0.709,146.1,0.75
+2023-11-23,Midlands,0.681,130.7,0.3
+2023-11-24,Midlands,0.79,128.2,0.26
+2023-11-25,Midlands,0.652,106.3,0.52
+2023-11-26,Midlands,0.625,73.5,0.78
+2023-11-27,Midlands,0.669,195.8,0.51
+2023-11-28,Midlands,0.705,73.8,0.77
+2023-11-29,Midlands,0.642,195.7,0.29
+2023-11-30,Midlands,0.728,134.5,0.24
+2023-12-01,Midlands,0.677,176.1,0.65
+2023-12-02,Midlands,0.755,185.3,0.69
+2023-12-03,Midlands,0.746,163.9,0.46
+2023-12-04,Midlands,0.78,86.6,0.33
+2023-12-05,Midlands,0.613,111.7,0.47
+2023-12-06,Midlands,0.704,189.1,0.2
+2023-12-07,Midlands,0.717,163.3,0.29
+2023-12-08,Midlands,0.708,184.4,0.37
+2023-12-09,Midlands,0.719,171.3,0.29
+2023-12-10,Midlands,0.689,61.6,0.75
+2023-12-11,Midlands,0.73,79.6,0.44
+2023-12-12,Midlands,0.695,71.0,0.36
+2023-12-13,Midlands,0.763,122.7,0.2
+2023-12-14,Midlands,0.613,72.1,0.64
+2023-12-15,Midlands,0.755,50.6,0.49
+2023-12-16,Midlands,0.772,147.3,0.54
+2023-12-17,Midlands,0.707,142.6,0.4
+2023-12-18,Midlands,0.751,148.5,0.61
+2023-12-19,Midlands,0.754,170.3,0.79
+2023-12-20,Midlands,0.609,194.8,0.76
+2023-12-21,Midlands,0.692,144.9,0.62
+2023-12-22,Midlands,0.698,109.7,0.66
+2023-12-23,Midlands,0.738,114.0,0.79
+2023-12-24,Midlands,0.636,82.4,0.37
+2023-12-25,Midlands,0.727,175.0,0.68
+2023-12-26,Midlands,0.671,92.3,0.65
+2023-12-27,Midlands,0.723,149.4,0.48
+2023-12-28,Midlands,0.7,190.4,0.24
+2023-12-29,Midlands,0.747,104.8,0.24
+2023-12-30,Midlands,0.741,52.7,0.21
+2023-12-31,Midlands,0.724,63.2,0.65
